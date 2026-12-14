@@ -1,0 +1,1868 @@
+{
+  "article": {
+    "id": "2194675",
+    "title": "Fish-oil esters of plant sterols differ from vegetable-oil sterol esters in triglycerides lowering, carotenoid bioavailability and impact on plasminogen activator inhibitor-1 (PAI-1) concentrations in hypercholesterolemic subjects",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2194675/",
+    "doi": "10.1186/1476-511X-6-28",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Jones PJH, Demonty I, Chan YM, Herzog Y, Pelled D. Lipids in Health and Disease 6,28(2007). DOI:10.1186/1476-511X-6-28. CC BY2.0. Canonical text adapted through ERASER Evidence Inference; punctuation/line breaks differ from publisher.",
+    "text": "TITLE : Fish-oil esters of plant sterols differ from vegetable-oil sterol esters in triglycerides lowering , carotenoid bioavailability and impact on plasminogen activator inhibitor-1 ( PAI-1 ) concentrations in hypercholesterolemic subjects ABSTRACT.BACKGROUND : Consumption of plant sterol ( PS ) esters lower low-density lipoprotein (LDL)-cholesterol levels by suppressing intestinal absorption of cholesterol .\nCommercially available PS are mainly esterified to omega-6 fatty acid ( FA ) , such as sunflower oil ( SO ) FA .\nEmerging trends include using other sources such as olive oil ( OO ) or omega-3 FA from fish oil ( FO ) , known to exert potent hypotriglyceridemic effects .\nOur objective was to compare the actions of different FA esterified to PS on blood lipids , carotenoid bioavailability as well as inflammatory and coagulation markers .\nABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .\nDiets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .\nAll PS treatments contained an equivalent of 1.7 PS g/d , and the PS-FO provided a total of 5.4 g/d FO FA ( eicosapentaenoic and docosahexaenoic acids ) .\nABSTRACT.RESULTS : There were no differences between PS-containing diet effects on total cholesterol , LDL-cholesterol , or high-density lipoprotein (HDL)-cholesterol levels .\nHowever , PS-FO consumption resulted in markedly lower ( P < 0.0001 ) fasting and postprandial triglyceride concentrations compared with PS-SO and PS-OO .\nThese treatments affected plasma β-carotene ( P = 0.0169 ) and retinol ( P = 0.0244 ) , but not tocopherol ( P = 0.2108 ) concentrations .\nConsumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively .\nPlasma TNF-α , IL-6 , C-reactive protein , prostate specific antigen , and fibrinogen concentrations were unaffected by the PS-interventions .\nIn contrast , plasminogen activator inhibitor 1 ( PAI-1 ) concentrations were lower ( P = 0.0282 ) in the PS-FO-fed than the PS-SO , but not the PS-OO ( P = 0.7487 ) groups .\nABSTRACT.CONCLUSION : Our findings suggest that , in hypercholesterolemic subjects consuming an OO-based diet , PS-FO results in lowered blood triglyceride and PAI-1 concentrations , and higher fat-soluble vitamin levels in comparison to the vegetable oil FA esters of PS ( PS-SO and PS-OO ) .\nThus , PS-FO may offer hyperlipidemic subjects a more comprehensive lipid lowering approach while reducing the potential risk of decreased plasma carotenoid concentrations .\nBODY.BACKGROUND : Complications of atherosclerosis are considered the leading cause of death in Western societies and have an extremely high incidence in type 2 diabetes mellitus patients [ 1 ] .\nIt is well established that elevated serum low-density lipoprotein (LDL)-cholesterol concentrations are a major risk factor for atherosclerotic disease [ 2 ] .\nRecent reports favored LDL-cholesterol lowering not only in individuals with coronary artery disease or severely elevated blood cholesterol concentrations , but also in healthy persons with only mild-to-moderate hypercholesterolemia [ 3 - 5 ] .\nPlant sterols ( PS ) or phytosterols such as β-sitosterol , campesterol , and stigmasterol occur naturally and are structurally similar to cholesterol , but an additional hydrocarbon chain at carbon 24 and a double bond on the side chain [ 6 ] .\nPS intake in Western diets is estimated to be equivalent to that of dietary cholesterol , i.e. below 500 mg/d .\nRecently , consumption of 2 g/d of PS for LDL-cholesterol lowering was recommended by the National Cholesterol Education Program [ 3 ] as part of the standard therapy to reduce the risk for coronary heart disease ( CHD ) .\nThe exact mechanism by which dietary PS consumption affect blood cholesterol level is not fully understood ; however , it has been suggested that their greater hydrophobicity result in higher affinity for micelles than cholesterol [ 7 ] .\nTherefore , digested PS may displace intestinal cholesterol from the micelles , thus reducing intestinal cholesterol absorption and reabsorption [ 8 ] .\nSuch a reduction results in compensatory increases in endogenous cholesterol synthesis [ 8 ] and higher LDL-receptor expression [ 9 ] .\nThe net overall effect is that circulating LDL-cholesterol concentrations are lowered .\nHowever , PS intervention could also lead to a small reduction in plasma concentrations of lipophilic carotenoids including β-carotene as well as vitamin A and possibly vitamin E [ 10 - 12 ] .\nAccumulated evidence has associated dietary PS impact on circulating LDL-cholesterol with their solubilization in the provided preparations [ see review in [ 13 ] ] .\nIn several reports , emulsification of PS with lecithin , sucrose esters , DAG or in different food matrices was suggested as increasing their bioavailability into the intestinal micelles [ 14 ] .\nNonetheless , PS esterification to long-chain fatty acid ( FA ) is the most common solubilization method in food preparations [ 10,15 ] and dietary supplements [ 16,17 ] .\nEsterifying PS to vegetable oils FA from sunflower , soybean , or rapeseed increases their incorporation into fat-containing products by 10-fold while maintaining their cholesterol absorption inhibiting functions [ 10,15 ] .\nIn contrast to the current practice in the food industry , recent studies used animal fat , such as beef tallow [ 18 ] or fish oil ( FO ) [ 19 - 22 ] , as the FA source for PS esterification .\nConsumption of the latter was reported to favorably affect other key and independent risk factors associated with CHD , such as elevated plasma triglyceride levels [ 23 ] .\nIndeed , PS esters of fish-oil FA provided to animal models favorably altered both non-high density lipoprotein (HDL)-cholesterol and triglyceride serum concentrations [ 20 - 22 ] .\nMost of the randomized clinical trials testing food matrices containing PS in normo- to hyper-cholesterolemic individuals [ 10,15 ] have focus on their cholesterol lowering properties .\nAdditionally , several studies have further examined the impact of these PS preparations on lipid peroxidation [ 24 - 26 ] , endothelial markers [ 26,27 ] , inflammation markers [ 16,26,28 - 30 ] , as well as their anti-cancer effects [ see review in [ 31 ] ] .\nHowever , systematic investigation of the impact of different FA classes esterified to PS on plasma cholesterol concentrations or other risk factors has not yet been carried out in human .\nOur objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .\nBODY.RESULTS.SUBJECTS : The study was initiated with 11 males and 13 females who met the trial criteria .\nThere were three dropouts due to personal reasons ( n = 2 ) and FO-associated gastrointestinal discomfort ( n = 1 ) .\nBaseline characteristics of the 21 subjects who completed the study are shown in Table 1 .\nMean baseline body weight , as well as the indicated plasma lipids , did not differ between the PS containing treatments ( data not shown ) .\nTable 1 Baseline characteristics of the study subjects ( n = 11 males , 10 females )\nAge ( y ) 54.19 ± 1.62 1 Weight ( kg ) 73.69 ± 2.72 BMI ( kg/m 2 ) 25.93 ± 0.62 Total cholesterol ( mmol/L ) 6.09 ± 0.18 LDL-cholesterol ( mmol/L ) 3.91 ± 0.12 HDL-cholesterol ( mmol/L ) 1.28 ± 0.07 Triacylglycerol ( mmol/L ) 1.77 ± 0.25 1 Values are means ± SEs .\nBODY.RESULTS.PLASMA LIPID LEVELS : Plasma lipid concentrations at the end of the different PS ester treatments are shown in Table 2 .\nNo differences were detected in total cholesterol or LDL-cholesterol concentrations following supplementation of OO-based diet with PS esterified to SO , OO , or FO FA ( Table 2 ) .\nNonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .\nA tendency towards a reduction ( Table 2 ) in HDL-cholesterol concentrations was also observed , albeit the overall impact was fairly small .\nEffects of these PS containing supplements on fasting and postprandial triglycerides plasma concentrations differed significantly ( Table 2 ) .\nPS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) .\nSimilar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) .\nConsumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations .\nTable 2 Endpoint fasting and postprandial plasma lipid concentrations ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Cholesterol Total ( mmol/L ) 5.61 ± 0.21 1 5.49 ± 0.25 5.48 ± 0.23 0.5793 LDL ( mmol/L ) 3.59 ± 0.16 3.48 ± 0.19 3.73 ± 0.17 0.2704 HDL ( mmol/L ) 1.29 ± 0.07 1.23 ± 0.07 1.30 ± 0.07 0.0767 † Triacylglycerols Fasting ( mmol/L ) 1.62 ± 0.19 a 1.75 ± 0.25 a 0.99 ± 0.12 b < 0.0001 Postprandial ( mmol/L ) 2.56 ± 0.23 a 2.70 ± 0.23 a 1.53 ± 0.15 b < 0.0001 1 Values are means ± SEs .\n2 PS-SO : plant sterols esterified with sunflower oil fatty acids ; PS-OO : plant sterols esterified with olive oil fatty acids ; PS-FO : plant sterols esterified with fish oil fatty acids 3 P values obtained by repeated-measures ANOVA with † baseline concentrations included in the model as covariates .\nValues of plasma triglyceride concentrations were normalized using a log transformation .\na , b Values not sharing a common superscript letter are significantly different at P < 0.05 .\nBODY.RESULTS.FAT-SOLUBLE VITAMINS : Consumption of the various PS containing preparations had different effects on plasma concentrations of retinol and β-carotene , but not α-tocopherol ( Table 3 ) .\nSpecifically , the PS-FO-fed group exhibited higher retinol concentrations as compared with the PS-OO ( P = 0.0425 ) but not the PS-SO ( P = 0.0638 ) groups .\nIn addition , plasma β-carotene concentrations following PS-FO feeding were elevated in comparison with PS-SO ( P = 0.0139 ) , but not PS-OO ( P = 0.2376 ) .\nNo differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .\nTable 3 Endpoint serum fat-soluble vitamin concentrations ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Retinol ( μg/dL ) 65.0 ± 2.3 1 , ab 64.7 ± 2.1 a 70.2 ± 2.3 b 0.0244 β-carotenes ( μg/dL ) 36.2 ± 3.4 a 35.8 ± 3.3 ab 42.0 ± 4.5 b 0.0169 α-tocopherol ( μg/dL ) 1773 ± 138 1901 ± 117 1764 ± 142 0.2108 1 Values are mean ± SEs .\n2 PS-SO : plant sterols esterified with sunflower oil fatty acids ; PS-OO : plant sterols esterified with olive oil fatty acids ; PS-FO : plant sterols esterified with fish oil fatty acids 3 P values obtained by repeated-measures ANOVA .\na , b Values not sharing a common superscript letter are significantly different at P < 0.05 .\nBODY.RESULTS.CIRCULATING INFLAMMATORY MARKERS AND BLOOD COAGULATION MARKERS : Effects of different PS esters containing treatments on plasma inflammatory and coagulation markers are shown in Table 4 .\nPlasma tumor necrosis factor – α ( TNF-α ) , interleukin-6 ( IL-6 ) , C-reactive protein ( CRP ) , prostate specific antigen ( PSA ) , and fibrinogen concentrations were unaffected by the consumption of the different dietary treatments ( Table 4 ) .\nHowever , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) .\nThere were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations .\nTable 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's .\n2 CRP : C-reactive protein ; IL-6 : Interleukin-6 ; PAI-1 : Plasminogen Activator Inhibitor 1 ; PSA : prostate specific antigen ; PS-SO : plant sterols esterified with sunflower oil fatty acids ; PS-OO : plant sterols esterified with olive oil fatty acids ; PS-FO : plant sterols esterified with fish oil fatty acids ; TNF-α : Tumor necrosis factor – α 3 P values obtained by repeated-measures ANOVA .\na , b Values not sharing a common superscript letter are significantly different at P < 0.05 .\n4 Chronic inflammation was suggested to play a role in the pathogenesis and progression of benign prostatic hyperplasia [ 54 ] , which is associated with elevated PSA levels ; n = 10 BODY.DISCUSSION : The present findings show that in healthy mildly overweight hypercholesterolemic subjects consumption of PS-FO differs from PS-OO and PS-SO in its impact on plasma triglyceride and fat-soluble vitamin levels .\nIn addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO .\nTaken together , these observations suggest that the PS carriers may play , at least in part , a role in the exerted effects of various PS-preparations .\nTo date , PS esters provided as food matrices , mostly as spreads or in soft gel capsules , have been shown to affect LDL-cholesterol concentrations in both normo- and hypercholesterolemic individuals [ 10,15 - 17,32 ] However , the influence of the FA esterified to PS on the overall PS ester effect remains poorly studied .\nWe have compared the cholesterol-lowering abilities of PS esterified to different FA .\nNo differences between these treatments on blood cholesterol were detected .\nIt has been previously shown that consumption of commercial PS ester spreads , such as PS-SO spread , has an impact on LDL-cholesterol concentrations comparable to that of PS-FO [ 19,28 ] or PS-OO [ 25 ] .\nPreliminary observations have linked the type of food matrix enriched with PS esters to different cholesterol-lowering effects [ 33 ] .\nIn contrast , PS esterified to stearic acid were recently shown to be more effective than PS-SO in lowering both blood and liver cholesterol concentrations in hamsters [ 18 ] .\nThe exact mechanism by which these supplements elicit differential effects on blood cholesterol concentrations remained unclear ; nevertheless , the authors speculated that these findings may be associated with the combined effects of free PS and stearic acid .\nThese observations may suggest that the cholesterol-lowering properties of PS esters of long-chain unsaturated FA differ from that of long-chain saturated FA .\nIn the current study , the PS-FO-fed group exhibited lowered fasting and postprandial triglyceride concentrations beyond that observed with PS-SO and PS-OO .\nThe hypotriglyceridemic effect of omega-3 FA consumption is well-established [ 34 ] .\nRecently , we reported that PS-FO administration results in a greater reduction in triglyceride concentrations in comparison to FO consumption [ 19 ] .\nIn recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] .\nThis effect was associated with decreased very-low density lipoprotein production rates and apolipoprotein CII and apolipoprotein CIII concentrations .\nThese findings suggest that the obtained PS-FO triglyceride-lowering effect may involve multiple mechanisms of both free PS and omega-3 FA .\nElucidating the exact metabolic pathway by which PS-FO affect circulating lipids warrants further study .\nIn addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] .\nHowever , it was reported that the consumption of a controlled diet [ 36 ] , or increasing dietary carotenoid intake [ 37 ] , may minimize this effect .\nIn our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) .\nNonetheless , no differences were detected between the PS-SO and PS-OO groups .\nDietary β-carotene absorption in the intestine was shown to be mediated via its solubilization in mixed micelles with bile components , lecithin and hydrolyzates of dietary lipids [ 38 ] .\nIt was previously speculated that depletion of carotenoids from these micelles in the presence of PS was dependent on the PS dosage , the background diet , and the vehicle in which PS were solubilized [ 13 ] .\nWhen spreads containing sitostanol esters of soybean , sheanut , or rice bran oil FA were compared , all reduced lipid-standardized carotenoids albeit to a variable extent ( 9–43 % ) [ 39 ] .\nIt has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS .\nIn the PS-FO treatment the proportion of PS-esters to free PS ( ~22%:5 % ) was somewhat lower in compare to the PS-SO and PS-OO ( ~28%:1.5 % ) supplements , but it is unlikely that the obtained results in such a short intervention are associated with these differences .\nFurthermore , enhanced β-carotene bioavailability and its conversion into vitamin A were reported in animals consuming micelles enriched with omega-9 and omega-3 rather than omega-6 FA [ 40 ] .\nOur findings , as well as those of others , suggest that solubilization of dietary carotenoids in mixed micelles is affected by the PS vehicle , and that its characteristics contribute , at least in part , to their bioavailability .\nSeveral reports are favoring PS consumption for additional properties aside from their cholesterol-lowering characteristics , including anti-oxidation , anti-inflammation , and anti-cancer [ 25,31,41,42 ] effects .\nThe impact of PS containing matrices on key risk factors for CHD , such as CRP and other inflammation markers , is still controversial [ 16,26,28 - 30 ] .\nConversely , accumulated in vitro data suggest that β-sitosterol may affect prostate cancer development [ 43 - 46 ] .\nIn our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels .\nPrevious observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 .\nOne possibility to explain this discrepancy might be the presence of DAG in both PS-FO and PS-OO treatments ( 1.4 g/d ; 7:2 1,3:1,2-DAG ) in the current study .\nIndeed , 3-month DAG ingestion by Japanese patients with type 2 diabetes resulted in lowered PAI-1 concentrations compared with the triacylglycerol oil group [ 49 ] .\nThough the dosage of DAG in the present study was considerably lower than in other clinical investigations [ 50 ] , its consumption might have contributed to the observed action on PAI-1 concentrations .\nBODY.CONCLUSION : Present data show that the effects of PS esters of omega-3 FA on circulating lipids , hydrocarbon carotenoids bioavailability and PAI-1 concentrations differ from those of PS-SO and PS-OO in mildly overweight , hypercholesterolemic subjects .\nThese findings may suggest that the FA moiety of PS esters and the other preparation components , such as DAG , may provide an additional contribution to the overall beneficial impact .\nTherefore , in the context of a Mediterranean-like diet , consumption of PS-FO could exert in hyperlipidemic subjects a more comprehensive lipid lowering effect than vegetable oil esters of PS while reducing the risk of decreases in plasma carotenoid concentrations .\nBODY.METHODS.SUBJECTS : The study protocol and the informed consent were reviewed and approved by the Human Ethical Review Committee of the Faculty of Agriculture and Environmental Sciences for the School of Dietetics and Human Nutrition at McGill University ( protocol number REB # 808 - 0403 ) .\nAll subjects received explanations about the protocol and signed consent forms were obtained from each participant .\nSubjects were recruited by newspaper advertisement in Montreal , Canada , and the surrounding areas .\nPotential candidates were screened according to the following criteria at Mary Emily Clinical Nutrition Research Unit of McGill University .\nInclusion criteria included men and women , baseline LDL-cholesterol 2.6 mmol/l ( 100 mg/dl ) , BMI ranging from 24 to30 kg/m2 and aged 30–65 years .\nCandidates were excluded from the study if they had taken medications known to affect lipid metabolism , such as cholestyramine , colestipol , gemfibrozil , probucol , HMG-CoA reductase inhibitors ; consumed FO capsules and/or supplements containing PS during the previous 3 months ; diagnosed with diabetes mellitus , kidney disease or liver disease ; were smokers ; consumed more than two glasses per day of alcoholic beverages ; or took two or more doses per week of laxatives or concentrated sources of fibres .\nPower calculation , based on a 0.56 mmol/l ( standard deviation of 0.84 mmol/l ) change in the primary outcome , LDL-cholesterol levels [ 51 ] , at the 0.05 level of significance and 80 % power suggested that at least twenty subjects would be required .\nTwenty-four volunteers , eleven males , thirteen postmenopausal females , were recruited according to the study protocol .\nTable 1 summarizes the baseline characteristics of the twenty-one participants that completed the study .\nBODY.METHODS.PS PREPARATIONS : The low-fat PS-SO margarine ( Take control ® ) was kindly donated by Unilever Bestfoods NA ( Baltimore , MD ) .\nBoth the PS-OO and PS-FO oil supplements were manufactured by Enzymotec LTD ( Migdal HaEmeq , Israel ) .\nThese PS esters matrices were synthesized by a novel process in which PS were esterified to OO- or FO-FA while producing DAG [ 52 ] .\nTable 5 lists the composition of the different treatments .\nThe FA composition of the PS-matrices were identified according to American Oil Chemist ' Society official method and recommended practice Ce 1–62 ( Champaign , IL ) .\nBriefly , the FA profiles were analyzed by methanolysis of the FA in a sample of margarine or oils extracted with a methanolic NaOH solution using BF3 as catalyst .\nThe methyl esters were extracted with n-heptane and analyzed with a gas chromatograph ( Agilent ; Agilent Technologies , Palo Alto , CA ) equipped with CP-Sil 88 column ( Supelco , Bellefonte , PA ) and a flame ionization detector on the basis of comparison of retention times equal to those of authentic standards .\nAll PS supplementations : 21.4 g low-fat PS-SO margarine , 9.1 g PS-OO oil , and 9.6 g PS-FO oil provided an equivalent of 1.7 g soyabean sterols per day .\nPS-OO and PS-FO contained 1.4 g/d DAG ( 7:2 of 1,3:1,2-DAG ) as well , and PS-FO provided a total of 1.7 g/d eicosapentaenoic acid and 3.7 g/d docosahexaenoic acid .\nTocopherol mixtures ( 0.2 % ( w/w ) ) were added to the base stock FO used as a source of FA for the esterification of PS in the PS-FO preparation .\nNo further antioxidant beyond the original formulation was introduced to the tested PS-FO or to other PS-matrices .\nTable 5 Fatty acid and plant sterol composition of study formulations PS-SO 2 PS-OO PS-FO Plant sterol esters ( g/100 g of oil or margarine ) 12.1 1 28.6 22.1 Free plant sterol equivalents ( g/100 g of oil or margarine ) β-sitosterol 3.7 8.4 8.1 Campesterol 1.9 4.6 4.9 Stigmasterol 1.4 3.9 3.3 Brassicasterol 0.2 0.5 0.8 Others 0.5 1.0 1.1 Total 7.8 18.3 18.2 Fatty acids ( % by weight of total fatty acids ) 12:0 0.2 ND ND 14:0 0.2 ND 0 .\n5 16:0 8.3 12.8 1.1 16:1 0.1 0.9 0.7 17:0 0.1 ND 0.2 18:0 6.2 3.0 0.5\n18:1 41.8 70.6 7.5 18:2 36.4 10.7 1.2 18:3 n-3\n5.5 0.8 1.3\n18:4 ND ND 4.0 20:0 0.5 0.5 0.1 20:1 0.3 0.2 3.1 20:4 n-6 ND ND 0.7 20:4 n-3 ND ND 2.6 20:5 n-3 ND ND 14.8 22:0 0.4 0.2 ND 22:1 ND ND 0.7 22:5 n-3 ND ND 4.6 22:6 n-3 ND ND 49.0 24:0 0.2 0.1 0.6 24:1 ND ND 0.2 Other fatty acids ND 0.1 0.6 1 Typical values ; provided by Unilever and analyzed as previously described [ 39 ] .\n2 PS-SO : plant sterols esterified with sunflower oil fatty acids ; PS-OO : plant sterols esterified with olive oil fatty acids ; PS-FO : plant sterols esterified with fish oil fatty acids ; ND , not detected .\nBODY.METHODS.EXPERIMENTAL DESIGN : The study was a semi-randomized , crossover , double blind clinical trial using a Latin square sequence .\nIt consisted of three phases of 28 d separated by a 4-week washout interval .\nDuring each supplementation phase , the subjects were provided by the clinic with an OO-based , weight-maintaining , North-American diet , and throughout the washout period , they consumed their own habitual diets .\nThis OO-based diet contained approximately 15 % energy as protein , 55 % energy as carbohydrates , 30 % energy as fat , of which approximately 70 % was provided by OO , 80 mg cholesterol per 1000 kcal , and 12 g fibre per 1000 kcal .\nThree isoenergetic meals ( breakfast , lunch and supper ) were prepared according to a 3-d cycle menu in the metabolic kitchen of the clinic , where the foods were weighed precisely to 0.5 g during meal preparation .\nSupplements were ingested at breakfast under supervision to monitor compliance .\nThe subjects were instructed to consume only foods and beverages provided by the clinic , and were encouraged to keep a constant exercise level throughout the study to ensure that bodyweights remained unchanged .\nFasting blood samples were collected from the subjects on days 1 , 2 , 28 and 29 of each phase .\nOn the 28th day of each phase , plasma postprandial triglyceride concentrations were measured 4 h after breakfast .\nBODY.METHODS.PLASMA LIPID ANALYSIS : Serum total cholesterol , HDL-cholesterol , and triglyceride concentrations were measured by automated methods on the multianalyzer Dimension RxL Max utilizing enzymatic reagents Flex ( Dade Behring Diagnostic , Marburg , Germany ) .\nLDL-cholesterol concentrations were calculated using the Friedewald equation , unless the triglyceride concentrations were > 4.5 mmol/l , in which case the LDL- cholesterol concentrations were measured directly .\nBODY.METHODS.PLASMA INFLAMMATION AND COAGULATION MARKERS : The serum TNF-α ( Quantikine HS , R&D Systems Inc. , Minneapolis , MN ) and IL-6 ( Quantikine HS , R&D Systems Inc. ) , and the plasma CRP ( Roche Diagnostics Co. , Indianapolis , IN ) , PSA ( Abbott IMX , Montreal , Quebec , Canada ) , and PAI-1 ( PAI-1 Asserachrom , Diagnostica Stago , Asnieres sur Seine , France ) concentrations were determined using the respective enzyme immunoassay kits , according to the manufacturer 's instructions .\nFibrinogen levels were measured on citrated plasma aliquot by automated clot-rate assay based on the original method of Clauss using the ACLAdvance instrument ( Beckman Coulter , Fullerton , CA ) .\nBODY.METHODS.PLASMA FAT-SOLUBLE VITAMIN CONCENTRATIONS : Plasma concentrations of the fat-soluble vitamins , retinol , α-tocopherol , and β-carotene were measured by using light-protected , reverse-phase HPLC as described elsewhere [ 19,53 ] .\nBriefly , the fat-soluble components were extracted from plasma using methanol and hexane ( 1:5 v : v ) in the presence of internal standards ( Sigma-Aldrich , St Louis , MO ) ; retinol acetate for retinol and tocopherol acetate for α-tocopherol and β-carotene .\nThe organic layer was then transferred , dried , dissolved in methanol , and injected into an HPLC column ( JASCO , Dunmow , United Kingdom ) equipped with an ultraviolet detector and an auto-injector system .\nThe fat-soluble vitamins were identified and quantified using authentic standards ( Sigma-Aldrich ) , the corresponding standard curves , and multi-wavelength detection .\nBODY.METHODS.STATISTICAL ANALYSES : All data were expressed as means and their standard errors ( SE ) .\nStatistical significance was set at α = 0.05 for all analyses .\nDifferences in plasma variables were tested by repeated-measures ANOVA with the type of dietary matrix in each intervention arm as the within-subject factor and with endpoint values as the dependent variable .\nBaseline values were inserted into the model as covariates if their interaction with dietary matrices was found to be statistically significant .\nSubsequently , contrast analyses were used to identify differences between pairs of diets .\nFurthermore , a modified Cohen 's effect size was calculated for plasma lipid endpoint values to evaluate changes from the baseline values .\nData were analyzed using SAS software ( version 8.0 ; SAS Institute Inc , Cary , NC , USA ) .\nBODY.ABBREVIATIONS : CHD = Coronary heart disease CRP = C-reactive protein DAG = Diacylglycerol FA = Fatty acid FO = Fish oil HDL = High density lipoprotein IL-6 = Interleukin-6 LDL = Low-density lipoprotein OO = Olive oil PAI-1 = Plasminogen activator inhibitor 1 PS = Plant sterols PSA = Prostate specific antigen PS-FO = Plant sterols esterified to fish oil fatty acids PS-OO = Plant sterols esterified to olive oil fatty acids PS-SO = Plant sterols esterified to sunflower oil fatty acids SE = Standard error SO = Sunflower oil TNF-α = Tumor necrosis factor – α BODY.COMPETING INTERESTS : DP and YH are Director of Clinical Studies and Project Manager at Enzymotec LTD , respectively ; PJHJ , ID , and YMC have no competing interests .\nID was partially supported by a Post-Doctoral Industrial Research Fellowship from the Natural Sciences and Engineering Research Council of Canada .\nThis study was funded by Enzymotec LTD , Israel .\nBODY.AUTHORS ' CONTRIBUTIONS : Peter J. H. Jones , Ph.D. designed the study .\nIsabelle Demonty , Ph.D. acted as the study coordinator .\nYen-Ming Chan provided assistance for study coordination .\nYael Herzog , Ph.D. was responsible for the fat-soluble vitamin analyses .\nDori Pelled , Ph.D. was responsible for the statistical analyses .\nAll authors participated in data interpretation , and manuscript preparation .\nAll authors have read and approved this manuscript .",
+    "sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+    "mode": "Saved real local14B extraction; not fresh GMI inference",
+    "source_mapping": "Code-point offsets refer to this immutable ERASER canonical text, not publisher PDF pages."
+  },
+  "records": [
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "outcome": {
+        "name": "fasting and postprandial triglyceride concentrations",
+        "source": {
+          "quote": "However , PS-FO consumption resulted in markedly lower ( P < 0.0001 ) fasting and postprandial triglyceride concentrations compared with PS-SO and PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1533,
+          "end": 1687,
+          "quote": "However , PS-FO consumption resulted in markedly lower ( P < 0.0001 ) fasting and postprandial triglyceride concentrations compared with PS-SO and PS-OO ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "However , PS-FO consumption resulted in markedly lower ( P < 0.0001 ) fasting and postprandial triglyceride concentrations compared with PS-SO and PS-OO .",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "population",
+          "value": "moderately overweight, hypercholesterolemic subjects",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        },
+        {
+          "kind": "timepoint",
+          "value": "28-day",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        }
+      ],
+      "citation": {
+        "docid": "2194675",
+        "start": 1533,
+        "end": 1687,
+        "quote": "However , PS-FO consumption resulted in markedly lower ( P < 0.0001 ) fasting and postprandial triglyceride concentrations compared with PS-SO and PS-OO ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:c970c7ffbdff3228302c02c6b960514f"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "outcome": {
+        "name": "β-carotene concentrations",
+        "source": {
+          "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1827,
+          "end": 1964,
+          "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively ."
+        }
+      },
+      "reported_direction": "significantly increased",
+      "source": {
+        "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively .",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "population",
+          "value": "moderately overweight, hypercholesterolemic subjects",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        },
+        {
+          "kind": "timepoint",
+          "value": "28-day",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        }
+      ],
+      "citation": {
+        "docid": "2194675",
+        "start": 1827,
+        "end": 1964,
+        "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:cc4e9f12c584b18c819785a1ff1cf7eb"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "outcome": {
+        "name": "retinol concentrations",
+        "source": {
+          "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1827,
+          "end": 1964,
+          "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively ."
+        }
+      },
+      "reported_direction": "significantly increased",
+      "source": {
+        "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively .",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "population",
+          "value": "moderately overweight, hypercholesterolemic subjects",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        },
+        {
+          "kind": "timepoint",
+          "value": "28-day",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        }
+      ],
+      "citation": {
+        "docid": "2194675",
+        "start": 1827,
+        "end": 1964,
+        "quote": "Consumption of PS-FO resulted in higher β-carotene ( P = 0.0139 ) and retinol ( P = 0.0425 ) levels than PS-SO and PS-OO , respectively ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:afd7bf6e6aa545f7b68bc77e49be34bb"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 1115,
+          "end": 1201,
+          "quote": "Diets were supplemented with three PS esters preparations , PS-FO , PS-SO , or PS-OO ."
+        }
+      },
+      "outcome": {
+        "name": "PAI-1 concentrations",
+        "source": {
+          "quote": "In contrast , plasminogen activator inhibitor 1 ( PAI-1 ) concentrations were lower ( P = 0.0282 ) in the PS-FO-fed than the PS-SO , but not the PS-OO ( P = 0.7487 ) groups .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 2108,
+          "end": 2282,
+          "quote": "In contrast , plasminogen activator inhibitor 1 ( PAI-1 ) concentrations were lower ( P = 0.0282 ) in the PS-FO-fed than the PS-SO , but not the PS-OO ( P = 0.7487 ) groups ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "In contrast , plasminogen activator inhibitor 1 ( PAI-1 ) concentrations were lower ( P = 0.0282 ) in the PS-FO-fed than the PS-SO , but not the PS-OO ( P = 0.7487 ) groups .",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "population",
+          "value": "moderately overweight, hypercholesterolemic subjects",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        },
+        {
+          "kind": "timepoint",
+          "value": "28-day",
+          "source": {
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 855,
+            "end": 1114,
+            "quote": "ABSTRACT.METHODS : Twenty-one moderately overweight , hypercholesterolemic subjects consumed experimental isoenergetic diets enriched with OO ( 70 % of fat ) , each lasting 28-day and separated by 4-week washout periods , using a randomized crossover design ."
+          }
+        }
+      ],
+      "citation": {
+        "docid": "2194675",
+        "start": 2108,
+        "end": 2282,
+        "quote": "In contrast , plasminogen activator inhibitor 1 ( PAI-1 ) concentrations were lower ( P = 0.0282 ) in the PS-FO-fed than the PS-SO , but not the PS-OO ( P = 0.7487 ) groups ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:fb33ab874594b376711db966c9cc4f1f"
+    },
+    {
+      "intervention": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "baseline",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "outcome": {
+        "name": "total cholesterol",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8143,
+        "end": 8504,
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:800c67d5c70748aa9f4702489338eb27"
+    },
+    {
+      "intervention": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "baseline",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "outcome": {
+        "name": "total cholesterol",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8143,
+        "end": 8504,
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:706ae0b459e8ae73681e6cfcaacc518b"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "baseline",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "outcome": {
+        "name": "total cholesterol",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8143,
+        "end": 8504,
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:9e839d87d943034682723d5e922f080f"
+    },
+    {
+      "intervention": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "baseline",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "outcome": {
+        "name": "LDL-cholesterol",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8143,
+        "end": 8504,
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:5d76bdb73698b06d3f8ccc077236768f"
+    },
+    {
+      "intervention": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "baseline",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "outcome": {
+        "name": "LDL-cholesterol",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8143,
+        "end": 8504,
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:3c4c57b773142ffc590abb6a82a21d63"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "baseline",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "outcome": {
+        "name": "LDL-cholesterol",
+        "source": {
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8143,
+          "end": 8504,
+          "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8143,
+        "end": 8504,
+        "quote": "Nonetheless , consumption of these dietary matrices , i.e. PS-SO , PS-OO , or PS-FO significantly lowered total cholesterol ( an effect size of -0.61 , -0.66 , or -0.72 , respectively ) , and LDL-cholesterol ( an effect size of -0.58 , -0.55 , or -0.45 , respectively ) concentrations , when compared to the indicated phases baseline values ( data not shown ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:cf45a954d9682154f97aed149437522e"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8791,
+          "end": 8923,
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) ."
+        }
+      },
+      "outcome": {
+        "name": "fasting triglycerides",
+        "source": {
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8791,
+          "end": 8923,
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8791,
+        "end": 8923,
+        "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:e7232363d93dda0ef80a199a45054031"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8791,
+          "end": 8923,
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) ."
+        }
+      },
+      "outcome": {
+        "name": "fasting triglycerides",
+        "source": {
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8791,
+          "end": 8923,
+          "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8791,
+        "end": 8923,
+        "quote": "PS-FO resulted in lower fasting triglyceride concentrations than those observed with PS-SO ( P = 0.0001 ) and PS-OO ( P < 0.0001 ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:fab7941fedc20fc7cb5b1b99d7f1ce3e"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8924,
+          "end": 9043,
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) ."
+        }
+      },
+      "outcome": {
+        "name": "postprandial triglycerides",
+        "source": {
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8924,
+          "end": 9043,
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8924,
+        "end": 9043,
+        "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:70b442b5d0032a91366e40d997196c0f"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8924,
+          "end": 9043,
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) ."
+        }
+      },
+      "outcome": {
+        "name": "postprandial triglycerides",
+        "source": {
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 8924,
+          "end": 9043,
+          "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 8924,
+        "end": 9043,
+        "quote": "Similar differences between these interventions were shown in postprandial triglyceride concentrations ( P < 0.0001 ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:9ee374fd236bd213224eccb68f80467b"
+    },
+    {
+      "intervention": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 9044,
+          "end": 9304,
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations ."
+        }
+      },
+      "outcome": {
+        "name": "fasting triglycerides",
+        "source": {
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 9044,
+          "end": 9304,
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations ."
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 9044,
+        "end": 9304,
+        "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:35cb9d81b31de6c3df1dd9add8e35b12"
+    },
+    {
+      "intervention": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 9044,
+          "end": 9304,
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations ."
+        }
+      },
+      "outcome": {
+        "name": "postprandial triglycerides",
+        "source": {
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 9044,
+          "end": 9304,
+          "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations ."
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 9044,
+        "end": 9304,
+        "quote": "Consumption of PS esterified to vegetable oil FA , i.e. PS-SO and PS-OO , had comparable ( P = 0.7404 ) and relatively small ( an effect size of -0.22 , and -0.25 , respectively ) impacts on fasting and postprandial ( P = 0.8380 ) triglyceride concentrations ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:32a6ff35a895391a4fe2ea437375827c"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "Specifically , the PS-FO-fed group exhibited higher retinol concentrations as compared with the PS-OO ( P = 0.0425 ) but not the PS-SO ( P = 0.0638 ) groups .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10487,
+          "end": 10645,
+          "quote": "Specifically , the PS-FO-fed group exhibited higher retinol concentrations as compared with the PS-OO ( P = 0.0425 ) but not the PS-SO ( P = 0.0638 ) groups ."
+        }
+      },
+      "outcome": {
+        "name": "retinol",
+        "source": {
+          "quote": "Specifically , the PS-FO-fed group exhibited higher retinol concentrations as compared with the PS-OO ( P = 0.0425 ) but not the PS-SO ( P = 0.0638 ) groups .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10487,
+          "end": 10645,
+          "quote": "Specifically , the PS-FO-fed group exhibited higher retinol concentrations as compared with the PS-OO ( P = 0.0425 ) but not the PS-SO ( P = 0.0638 ) groups ."
+        }
+      },
+      "reported_direction": "significantly increased",
+      "source": {
+        "quote": "Specifically , the PS-FO-fed group exhibited higher retinol concentrations as compared with the PS-OO ( P = 0.0425 ) but not the PS-SO ( P = 0.0638 ) groups .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 10487,
+        "end": 10645,
+        "quote": "Specifically , the PS-FO-fed group exhibited higher retinol concentrations as compared with the PS-OO ( P = 0.0425 ) but not the PS-SO ( P = 0.0638 ) groups ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:63c7b17010b59288b28100eac0e28eb2"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 6688,
+          "end": 7019,
+          "quote": "Our objective was to compare the effects of PS esterified to sunflower oil ( omega-6 ; PS-SO ) , olive oil ( omega-9 ; PS-OO ) , or FO ( omega-3 ; PS-FO ) FA on lipids profile , fat-soluble vitamins bioavailability , as well as on inflammation- and coagulation-related marker levels in mildly overweight , hyperlipidemic subjects ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "In addition , plasma β-carotene concentrations following PS-FO feeding were elevated in comparison with PS-SO ( P = 0.0139 ) , but not PS-OO ( P = 0.2376 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10646,
+          "end": 10803,
+          "quote": "In addition , plasma β-carotene concentrations following PS-FO feeding were elevated in comparison with PS-SO ( P = 0.0139 ) , but not PS-OO ( P = 0.2376 ) ."
+        }
+      },
+      "outcome": {
+        "name": "β-carotene",
+        "source": {
+          "quote": "In addition , plasma β-carotene concentrations following PS-FO feeding were elevated in comparison with PS-SO ( P = 0.0139 ) , but not PS-OO ( P = 0.2376 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10646,
+          "end": 10803,
+          "quote": "In addition , plasma β-carotene concentrations following PS-FO feeding were elevated in comparison with PS-SO ( P = 0.0139 ) , but not PS-OO ( P = 0.2376 ) ."
+        }
+      },
+      "reported_direction": "significantly increased",
+      "source": {
+        "quote": "In addition , plasma β-carotene concentrations following PS-FO feeding were elevated in comparison with PS-SO ( P = 0.0139 ) , but not PS-OO ( P = 0.2376 ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 10646,
+        "end": 10803,
+        "quote": "In addition , plasma β-carotene concentrations following PS-FO feeding were elevated in comparison with PS-SO ( P = 0.0139 ) , but not PS-OO ( P = 0.2376 ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:b3f569eb4f8b00196688ce178f5d955b"
+    },
+    {
+      "intervention": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10804,
+          "end": 10949,
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+        }
+      },
+      "comparator": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10804,
+          "end": 10949,
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+        }
+      },
+      "outcome": {
+        "name": "retinol",
+        "source": {
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10804,
+          "end": 10949,
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 10804,
+        "end": 10949,
+        "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:3e8a7cb2fc9bbc4a4fd9d087bf18637a"
+    },
+    {
+      "intervention": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10804,
+          "end": 10949,
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+        }
+      },
+      "comparator": {
+        "name": "PS-OO",
+        "source": {
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10804,
+          "end": 10949,
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+        }
+      },
+      "outcome": {
+        "name": "β-carotene",
+        "source": {
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 10804,
+          "end": 10949,
+          "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 10804,
+        "end": 10949,
+        "quote": "No differences between PS-SO and PS-OO groups were detected in retinol and β-carotene concentrations ( P = 0.9974 , and 0.5302 ) , respectively ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:3e8163ad03343c44ee4b3771d1c5e0f1"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12060,
+          "end": 12241,
+          "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12060,
+          "end": 12241,
+          "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) ."
+        }
+      },
+      "outcome": {
+        "name": "PAI-1",
+        "source": {
+          "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12060,
+          "end": 12241,
+          "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 12060,
+        "end": 12241,
+        "quote": "However , the consumption of PS-FO resulted in lowered plasminogen activator inhibitor 1 ( PAI-1 ) concentrations compared with PS-SO ( P = 0.0282 ) , but not PS-OO ( P = 0.7487 ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:b574914e27a4ccfeb44ddc0bd844094b"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12242,
+          "end": 12361,
+          "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12242,
+          "end": 12361,
+          "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations ."
+        }
+      },
+      "outcome": {
+        "name": "PAI-1",
+        "source": {
+          "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12242,
+          "end": 12361,
+          "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations ."
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 12242,
+        "end": 12361,
+        "quote": "There were no differences ( P = 0.2080 ) between the effects of PS esterified to SO and OO FA on PAI-1 concentrations ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:8985caee3e8f263df527807d5ee3eb46"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12362,
+          "end": 12882,
+          "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12362,
+          "end": 12882,
+          "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's ."
+        }
+      },
+      "outcome": {
+        "name": "PAI-1",
+        "source": {
+          "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 12362,
+          "end": 12882,
+          "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 12362,
+        "end": 12882,
+        "quote": "Table 4 Endpoint plasma inflammation- and coagulation-related markers ( n = 21 ) PS-SO 2 PS-OO PS-FO P value 3 Inflammation TNF-α ( ng/L ) 1.03 ± 0.19 1 1.03 ± 0.21 1.06 ± 0.24 0.9046 IL-6 ( ng/L ) 1.77 ± 0.22 1.91 ± 0.22 1.50 ± 0.17 0.1501 CRP ( mg/L ) 1.42 ± 0.48 1.48 ± 0.49 1.71 ± 0.63 0.8656 PSA 4 ( μg/L ) 0.92 ± 0.10 0.84 ± 0.08 0.89 ± 0.09 0.6102 Coagulation PAI-1 ( μg/L ) 40.3 ± 11.5 a 26.6 ± 5.5 ab 20.5 ± 2.6 b 0.0297 Fibrinogen ( g/L ) 3.41 ± 0.15 3.42 ± 0.11 3.25 ± 0.11 0.2217 1 Values are means ± SE 's ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:0ed99d106b7b2a9274df558cdcb0f782"
+    },
+    {
+      "intervention": {
+        "name": "PS-FO",
+        "source": {
+          "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 13791,
+          "end": 13927,
+          "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO ."
+        }
+      },
+      "comparator": {
+        "name": "PS-SO",
+        "source": {
+          "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 13791,
+          "end": 13927,
+          "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO ."
+        }
+      },
+      "outcome": {
+        "name": "PAI-1",
+        "source": {
+          "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 13791,
+          "end": 13927,
+          "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 13791,
+        "end": 13927,
+        "quote": "In addition , the PS-FO treatment resulted in lowered PAI-1 concentrations as compared to the interventions with PS-SO , but not PS-OO ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:a188795ce163736293e76801553162ef"
+    },
+    {
+      "intervention": {
+        "name": "PS esters of vegetable oil",
+        "source": {
+          "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 15909,
+          "end": 16057,
+          "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] ."
+        }
+      },
+      "comparator": {
+        "name": "not applicable",
+        "source": {
+          "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 15909,
+          "end": 16057,
+          "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] ."
+        }
+      },
+      "outcome": {
+        "name": "triglyceride concentrations",
+        "source": {
+          "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 15909,
+          "end": 16057,
+          "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] .",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "population",
+          "value": "metabolic syndrome subjects",
+          "source": {
+            "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 15909,
+            "end": 16057,
+            "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] ."
+          }
+        }
+      ],
+      "citation": {
+        "docid": "2194675",
+        "start": 15909,
+        "end": 16057,
+        "quote": "In recent reports , vegetable oil FA esters of plant stanols were shown to lower triglyceride concentrations in metabolic syndrome subjects [ 35 ] ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:8e796d5a1fc07161d27f468d9b116520"
+    },
+    {
+      "intervention": {
+        "name": "PS esters of vegetable oil",
+        "source": {
+          "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 16457,
+          "end": 16708,
+          "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] ."
+        }
+      },
+      "comparator": {
+        "name": "not applicable",
+        "source": {
+          "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 16457,
+          "end": 16708,
+          "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] ."
+        }
+      },
+      "outcome": {
+        "name": "absorption of lipophilic carotenoids",
+        "source": {
+          "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 16457,
+          "end": 16708,
+          "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] .",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "population",
+          "value": "subjects consuming PS esters for several weeks",
+          "source": {
+            "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 16457,
+            "end": 16708,
+            "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] ."
+          }
+        }
+      ],
+      "citation": {
+        "docid": "2194675",
+        "start": 16457,
+        "end": 16708,
+        "quote": "In addition to the reduction in the absorption of cholesterol , daily consumption of PS esters for several weeks effectively impedes the absorption in the gut of the lipophilic carotenoids , such as β-carotene , lycopene and α-tocopherol [ 10 - 12 ] ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:862f8fee9ba43d9a519f9a1dca8e8874"
+    },
+    {
+      "intervention": {
+        "name": "PS esters of omega-3 FA (PS-FO)",
+        "source": {
+          "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 16862,
+          "end": 17069,
+          "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) ."
+        }
+      },
+      "comparator": {
+        "name": "PS esters of soybean oil (PS-SO) and PS esters of olive oil (PS-OO)",
+        "source": {
+          "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 16862,
+          "end": 17069,
+          "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) ."
+        }
+      },
+      "outcome": {
+        "name": "plasma β-carotene and retinol concentrations",
+        "source": {
+          "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 16862,
+          "end": 17069,
+          "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) ."
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 16862,
+        "end": 17069,
+        "quote": "In our study , consumption of PS esters of vegetable oil as part of an OO-based diet affected the plasma β-carotene and retinol concentrations to a different degree as did PS esters of omega-3 FA ( PS-FO ) ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:1629363881cbe22f6c57848c3bb6e8c9"
+    },
+    {
+      "intervention": {
+        "name": "PS esters of vegetable oil",
+        "source": {
+          "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 17741,
+          "end": 17884,
+          "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS ."
+        }
+      },
+      "comparator": {
+        "name": "free PS",
+        "source": {
+          "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 17741,
+          "end": 17884,
+          "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS ."
+        }
+      },
+      "outcome": {
+        "name": "plasma β-carotene concentrations",
+        "source": {
+          "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 17741,
+          "end": 17884,
+          "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS .",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "timepoint",
+          "value": "long-term consumption",
+          "source": {
+            "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS .",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "2194675",
+            "start": 17741,
+            "end": 17884,
+            "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS ."
+          }
+        }
+      ],
+      "citation": {
+        "docid": "2194675",
+        "start": 17741,
+        "end": 17884,
+        "quote": "It has been recently reported [ 12 ] that long-term consumption of PS esters decreased plasma β-carotene concentrations more than did free PS ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:7c9f4f1f436b629c672194c6cd6f8ad0"
+    },
+    {
+      "intervention": {
+        "name": "PS esters of omega-3 FA (PS-FO)",
+        "source": {
+          "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 19071,
+          "end": 19246,
+          "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels ."
+        }
+      },
+      "comparator": {
+        "name": "not applicable",
+        "source": {
+          "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 19071,
+          "end": 19246,
+          "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels ."
+        }
+      },
+      "outcome": {
+        "name": "PAI-1 levels",
+        "source": {
+          "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 19071,
+          "end": 19246,
+          "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels ."
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 19071,
+        "end": 19246,
+        "quote": "In our study , supplementation of PS esters containing different FA did not affect plasma concentrations of inflammatory and coagulation markers , but did alter PAI-1 levels ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:3cdedb30966c4c91f0bdb562645d6f0d"
+    },
+    {
+      "intervention": {
+        "name": "PS esters of omega-3 FA (PS-FO)",
+        "source": {
+          "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 19247,
+          "end": 19400,
+          "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 ."
+        }
+      },
+      "comparator": {
+        "name": "PS esters or FO or both",
+        "source": {
+          "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 19247,
+          "end": 19400,
+          "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 ."
+        }
+      },
+      "outcome": {
+        "name": "endothelial function marker PAI-1",
+        "source": {
+          "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 .",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "2194675",
+          "start": 19247,
+          "end": 19400,
+          "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 ."
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 .",
+        "occurrence": 0
+      },
+      "qualifiers": [],
+      "citation": {
+        "docid": "2194675",
+        "start": 19247,
+        "end": 19400,
+        "quote": "Previous observations showed that consumption of PS esters [ 26,27 ] or FO [ 47 ] or both [ 48 ] had no impact on the endothelial function marker PAI-1 ."
+      },
+      "docid": "2194675",
+      "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "id": "finding:3452fd2a9ed91e9d5b2b8e6f82bc63dd"
+    }
+  ],
+  "provenance": {
+    "mode": "saved_model_example",
+    "run": "local-train-calibration",
+    "annotation_id": "3633",
+    "model": "Qwen3-14B Q8_0",
+    "model_sha256": "a0dfe649137410b7d82f06a209240508e218f32f5b6fd81b69d6932160cfcd9d",
+    "question_blind": true,
+    "clinically_validated": false,
+    "known_limit": "Some comparison-role interpretations are wrong despite exact citations. Reviewer decisions are interpretations, not edits to the paper."
+  }
+}

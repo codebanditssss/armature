@@ -1,0 +1,25 @@
+{
+  "provider": "gmi",
+  "answer_model": "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
+  "embedding_model": "armature-qwen3-embedding-0.6b-q8",
+  "local_chat_url": "http://127.0.0.1:18080/v1",
+  "local_embedding_url": "http://127.0.0.1:18081/v1",
+  "gmi_catalog": "reviewer/proofs/gmi-catalog-fresh.json",
+  "max_spend_usd": 25,
+  "max_requests": 3,
+  "timeout_seconds": 90,
+  "max_input_tokens": 16000,
+  "max_output_tokens": 512,
+  "embedding_max_tokens": 8000,
+  "rates_usd_per_million": {
+    "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8": {
+      "input": 0.35,
+      "output": 1.4,
+      "cached_input": 0.07
+    }
+  },
+  "model_evidence": "Fresh authenticated catalog alias, not immutable revision. Explicit Instruct route documented at https://docs.gmicloud.ai/model-quickstarts/text/qwen-qwen3-235b-a22b-instruct-2507-fp8",
+  "cache_policy": "Provider caching unknown; no unsupported cache_prompt parameter sent. Financial reconciliation charges full uncached nominal usage.",
+  "route_health": "2026-12-14 retry returned HTTP 400 without allowlisted error-code/parameter diagnostics. Route is not verified healthy; no blind retry.",
+  "bound_assumption": "Published full context and maximum catalog token rates are honored; requested output cap is not a billed reasoning cap."
+}
