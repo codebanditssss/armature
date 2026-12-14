@@ -20,8 +20,8 @@ The Capy preview is **ARMATURE · Evidence reviewer**, route `/`.
 - **Correct row**, **Accept row** and **Reject row** require a reviewer label and rationale. Accept/correct also require a source-binding attestation.
 - **Preview impact** shows changed fields, source-scope mismatches and direct/transitive dependent drafts before saving. Deliberate differences from a machine candidate require a separate source-interpretation attestation.
 - **Decision history** retains original and revised fields, prior and new source selections, actor labels and chained event hashes.
-- **Linked drafts** shows only that row's dependency closure. Stale means review is needed, not that a scientific statement is false.
-- **Export reviewed row · ZIP** downloads JSON, spreadsheet-safe CSV, event history and a hash manifest. Rejected/unreviewed rows cannot be exported.
+- **Linked drafts** shows only that row's native dependency closure. Use **Review** to retain or manually revise text with a reason and source check. Review a parent draft before its child. Each review pins exact source, evidence-row and parent-review versions; a later dependency change makes affected drafts stale again.
+- **Download audit ZIP** includes JSON, spreadsheet-safe CSV, row history, final linked draft text/status, dependency snapshots, manual draft-review history and member hashes. Pending, rejected, unresolved and stale items remain downloadable but explicitly incomplete. A complete workflow label means the required items were reviewed against current versions, not clinical validation.
 
 The shared preview includes AI-assisted walkthrough decisions, explicitly labeled in history. A duplicate row was accepted and then excluded from export to exercise both actions, not to dispute the paper. Reviewer names are unverified labels, not authenticated professional identities.
 
@@ -88,7 +88,7 @@ After `make reviewer` has initialized the reviewer database:
 make reviewer-test
 ```
 
-This exercises real graph persistence, native dependency closure, source-scope and unresolved-role guards, optimistic revisions, idempotency, audit/export hashes, rejected-row export blocking and mocked GMI accounting/crash cases. Run database-writing checks sequentially with manual review activity.
+This exercises real graph persistence, native dependency closure, source-scope and unresolved-role guards, ordered manual draft reviews, re-staling, optimistic revisions/context conflicts, idempotency, interrupted-publication recovery, complete/incomplete export hashes and mocked GMI accounting/crash cases. Run database-writing checks sequentially with manual review activity.
 
 `reviewer/proofs/live-folio-verification.json` records the real published-app browser checks. The desktop infrastructure was unavailable, so verification used installed headless Chromium, not fixture screenshots. The fresh-inference receipt is separate in `reviewer/proofs/fresh-local-import.json`.
 
@@ -111,4 +111,6 @@ The carried guarded state is **$16.180951600**: $0.06395 known catalog estimate,
 
 `reviewer/proofs/gmi-budget-ledger.json` is the safe authoritative ledger snapshot. A future operator must retain it byte-for-byte and follow `reviewer/GMI_RETRY.md`, never initialize a replacement ledger to drop holds. Do not run a new hosted evaluation to evade the guard. The app's review/import workflow does not invoke this paid adapter.
 
-The repository is [codebanditssss/armature](https://github.com/codebanditssss/armature). This source import preserves the verified delivered product; no benchmark was resumed and no new clinical claim was added. See [source provenance](docs/source-import.md) and [third-party notices](THIRD_PARTY_NOTICES.md). The code import is proposed through a pull request, not merged automatically.
+The repository is [codebanditssss/armature](https://github.com/codebanditssss/armature). The owner authorized the verified source batches and the separate workflow-completion increment to be pushed directly to main. No benchmark was resumed and no new clinical claim was added. See [source provenance](docs/source-import.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+The separate manual draft-review increment is documented in [draft-review.md](docs/draft-review.md). Earlier source-import hashes describe the import baseline, not these later product changes.

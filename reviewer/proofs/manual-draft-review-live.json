@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-12-14T15:58:39.325Z",
+  "backend": "Real published app with genuine SelfGraph/HydraDB",
+  "synthetic_model_or_source_data": false,
+  "new_extraction_or_paid_provider_calls": 0,
+  "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+  "original_row_history_preserved": true,
+  "row_wording_corrections": [
+    4,
+    5
+  ],
+  "correction_claim": "Source-supported wording refinements, not staged model failures or new clinical findings",
+  "draft_reviews": [
+    {
+      "id": "draft-001",
+      "revision": 3,
+      "reviewed_current": true,
+      "source_version": "sha256:2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "parent_versions": [
+        {
+          "id": "row-001",
+          "revision": 6,
+          "review_hash": "e8f90005e547562169a3fb083d12c0ff47d3f6ea62b84b37c80f4a1e70be69ef"
+        }
+      ]
+    },
+    {
+      "id": "draft-002",
+      "revision": 3,
+      "reviewed_current": true,
+      "source_version": "sha256:2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+      "parent_versions": [
+        {
+          "id": "draft-001",
+          "revision": 3,
+          "review_hash": "856deff159ff41640c53b906d5a08921d77d973d1cd24d0049340702b7b37a25"
+        }
+      ]
+    }
+  ],
+  "parent_before_child_enforced": true,
+  "transitive_restale_verified": true,
+  "unrelated_draft_unchanged": true,
+  "manual_history_unchanged_after_invalidation": true,
+  "complete_and_incomplete_downloads": true,
+  "no_op_422_no_new_event": true,
+  "desktop_viewport": [
+    1440,
+    1000
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "horizontal_overflow": false,
+  "keyboard_dialog_cycle_and_escape": true,
+  "page_errors": [],
+  "unchanged_fields_reaffirmation_preview_and_event_impact_verified": true,
+  "row_reaffirmation_revision": 6,
+  "final_integrity": {
+    "frozen_core_files_unchanged": 14,
+    "config_pilot_and_model_pins_unchanged": true,
+    "validation_seals_verified": 8,
+    "all_64_sealed_run_files_verified": true,
+    "ninth_incomplete_preserved": true,
+    "guarded_budget_bytes_unchanged": true,
+    "licensed_source_and_30_saved_findings_unchanged": true,
+    "exact_quote_fields_rechecked": 131,
+    "native_role_paths": 90,
+    "original_row_history_retained": true,
+    "unrelated_draft_unchanged": true,
+    "live_deployed_source_matches_checkout": true,
+    "retained_manual_reviews_survived_app_restart": true,
+    "original_private_capsule_unchanged": true
+  }
+}

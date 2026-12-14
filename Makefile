@@ -45,4 +45,4 @@ reviewer:
 	$(PYTHON) -m reviewer.launch
 
 reviewer-test:
-	ARMATURE_DB_URI=bolt://127.0.0.1:17688 $(PYTHON) -m pytest reviewer/test_workflow.py reviewer/test_scope.py reviewer/test_gmi_retry.py -q
+	ARMATURE_DB_URI=bolt://127.0.0.1:17688 $(PYTHON) -m pytest reviewer/test_workflow.py reviewer/test_scope.py reviewer/test_draft_review.py reviewer/test_gmi_retry.py -q

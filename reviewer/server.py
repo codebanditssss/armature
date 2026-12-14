@@ -38,6 +38,12 @@ AND e.etype = 'DEPENDS_ON' AND e.is_current = true AND r.sid = $target
 AND d.type = 'DraftArtifact'
 RETURN d.sid AS id
 """
+DEPENDENCIES = """
+MATCH (d:Entity)-[e:RELATES]->(r:Entity)
+WHERE d.ns = $ns AND r.ns = $ns AND e.ns = $ns
+AND d.sid = $draft AND e.etype = 'DEPENDS_ON' AND e.is_current = true
+RETURN r.sid AS id, r.type AS kind, e.sid AS edge
+"""
 PATHS = """
 MATCH (f:Entity)-[fc:RELATES]->(c:Entity)-[cr:RELATES]->(r:Entity)
 WHERE f.ns = $ns AND c.ns = $ns AND r.ns = $ns
@@ -68,6 +74,8 @@ def storage_id(sid):
         return "draftartifact:" + sid
     if sid.startswith("review:"):
         return "reviewevent:" + sid.removeprefix("review:")
+    if sid.startswith("draftreview:"):
+        return "draftreviewevent:" + sid.removeprefix("draftreview:")
     if sid.startswith("commit:"):
         return "reviewcommit:" + digest(sid)[:32]
     return sid
@@ -118,6 +126,25 @@ class Decision(Strict):
     binding_confirmed: bool = False
     scope_override_confirmed: bool = False
     idempotency_key: str | None = Field(default=None, pattern=r"^[A-Za-z0-9_-]{12,100}$")
+
+
+class DraftReview(Strict):
+    action: Literal["retain", "revise"]
+    expected_revision: int = Field(ge=0)
+    text: str = Field(min_length=1, max_length=12000)
+    reviewer: str = Field(min_length=2, max_length=100)
+    rationale: str = Field(min_length=10, max_length=2000)
+    context_hash: str = Field(pattern=r"^[0-9a-f]{64}$")
+    binding_confirmed: bool
+    idempotency_key: str = Field(pattern=r"^[A-Za-z0-9_-]{12,100}$")
+
+
+def source_reference(article):
+    return {
+        "id": article["id"], "version": "sha256:" + article["sha256"],
+        "version_kind": "canonical_content_sha256", "sha256": article["sha256"],
+        "title": article["title"], "url": article["url"],
+    }
 
 
 class TrialImport(Strict):
@@ -314,22 +341,210 @@ class Workspace:
                 raise RuntimeError("Dependency limit exceeded")
         return result
 
+    async def committed_draft_events(self):
+        events = []
+        for entity in await self.all("DraftReviewEvent"):
+            event = unpack(entity.properties["payload"])
+            marker = await self.payload("commit:" + event["id"])
+            if marker:
+                if marker["hash"] != event["hash"]:
+                    raise RuntimeError("Draft review commit differs")
+                events.append(event)
+        events.sort(key=lambda event: (event["draft_id"], event["revision"]))
+        chains = {}
+        for event in events:
+            previous = chains.get(event["draft_id"])
+            if event["revision"] != (previous["revision"] + 1 if previous else 1):
+                raise RuntimeError("Draft review revisions conflict")
+            if event["previous_hash"] != (previous["hash"] if previous else None):
+                raise RuntimeError("Draft review chain differs")
+            if digest({key: value for key, value in event.items() if key != "hash"}) != event["hash"]:
+                raise RuntimeError("Draft review hash differs")
+            chains[event["draft_id"]] = event
+        return events
+
+    async def drafts(self, events=None):
+        events = await self.committed_events() if events is None else events
+        reviews = await self.committed_draft_events()
+        article = await self.article()
+        source = source_reference(article)
+        findings = await self.findings()
+        row_events = {event["row_id"]: event for event in events}
+        rows = {}
+        for row in await self.rows(events):
+            last = row_events.get(row["id"], {})
+            finding = findings[row["selected_finding_id"]]
+            matches = all(row["current"][key] == finding[key] for key in row["current"])
+            rows[row["id"]] = {
+                **row, "citation": finding["citation"], "source_sha256": source["sha256"],
+                "source_version": source["version"], "review_hash": last.get("hash"),
+                "review_event_id": last.get("id"),
+                "source_checked": bool(last.get("binding_confirmed") and (
+                    matches or last.get("manual_source_interpretation")
+                )),
+            }
+        originals = {
+            unpack(entity.properties["payload"])["id"]: unpack(entity.properties["payload"])
+            for entity in await self.all("DraftArtifact")
+        }
+        invalidated = {sid for event in [*events, *reviews] for sid in event["affected_draft_ids"]}
+        projected = {}
+
+        async def project(sid, trail):
+            if sid in trail or len(trail) > 100:
+                raise RuntimeError("Draft dependency cycle or limit")
+            if sid in projected:
+                return projected[sid]
+            original = originals.get(sid)
+            if original is None:
+                raise RuntimeError("Draft dependency is missing")
+            edges = (await self.db.run_cypher(
+                DEPENDENCIES, {"ns": self.graph.namespace, "draft": storage_id(sid)}, max_rows=101,
+            )).rows
+            if not edges or len(edges) > 100:
+                raise RuntimeError("Draft dependencies are missing or exceed the limit")
+            dependencies, upstream, blockers = [], {}, []
+            for edge in edges:
+                target = await self.payload(edge["id"])
+                if not target or "id" not in target:
+                    raise RuntimeError("Dependency target is missing")
+                target_id = target["id"]
+                if edge["kind"] == "ReviewRow" and target_id in rows:
+                    row = rows[target_id]
+                    upstream[target_id] = row
+                    dependencies.append({
+                        "kind": "row", "id": target_id, "edge": edge["edge"],
+                        "revision": row["revision"], "status": row["status"],
+                        "review_hash": row["review_hash"], "review_event_id": row["review_event_id"],
+                        "selected_finding_id": row["selected_finding_id"],
+                        "source_checked": row["source_checked"],
+                    })
+                    if row["status"] not in {"accepted", "corrected"}:
+                        blockers.append(target_id + " is " + row["status"] + "; accept or correct its source review first.")
+                    elif not row["source_checked"]:
+                        blockers.append(target_id + " needs an explicit current source-binding check.")
+                elif edge["kind"] == "DraftArtifact":
+                    parent = await project(target_id, trail | {sid})
+                    upstream.update({row["id"]: row for row in parent["upstream_rows"]})
+                    parent_last = parent["history"][-1] if parent["history"] else {}
+                    dependencies.append({
+                        "kind": "draft", "id": target_id, "edge": edge["edge"],
+                        "revision": parent["revision"], "status": parent["status"],
+                        "review_hash": parent_last.get("hash"), "review_event_id": parent_last.get("id"),
+                        "reviewed_current": parent["reviewed_current"], "text": parent["text"],
+                    })
+                    if not parent["reviewed_current"]:
+                        blockers.append("Review " + target_id + " first; its dependency review is stale or not yet recorded.")
+                else:
+                    raise RuntimeError("Unsupported draft dependency")
+            dependencies.sort(key=lambda item: (item["kind"], item["id"], item["edge"]))
+            upstream_rows = [upstream[key] for key in sorted(upstream)]
+            context = {"source": source, "dependencies": dependencies, "rows": upstream_rows}
+            history = [event for event in reviews if event["draft_id"] == sid]
+            last = history[-1] if history else None
+            reasons = []
+            if last:
+                if last["context"]["source"] != source:
+                    reasons.append("The canonical source version changed.")
+                before = {(item["kind"], item["id"]): item for item in last["context"]["dependencies"]}
+                after = {(item["kind"], item["id"]): item for item in dependencies}
+                if before.keys() != after.keys():
+                    reasons.append("The stored dependency set changed.")
+                for key, item in after.items():
+                    previous = before.get(key)
+                    if previous and previous != item:
+                        if previous["revision"] != item["revision"]:
+                            reasons.append(
+                                item["id"] + " changed since this draft's review (revision "
+                                + str(previous["revision"]) + " to " + str(item["revision"]) + ")."
+                            )
+                        else:
+                            reasons.append(item["id"] + " now needs review or has a changed dependency link.")
+                previous_rows = {row["id"]: row for row in last["context"]["rows"]}
+                direct_rows = {item["id"] for item in dependencies if item["kind"] == "row"}
+                for row in upstream_rows:
+                    previous = previous_rows.get(row["id"])
+                    if previous and row["id"] not in direct_rows and previous["revision"] != row["revision"]:
+                        reasons.append(
+                            "Upstream " + row["id"] + " moved from revision "
+                            + str(previous["revision"]) + " to " + str(row["revision"]) + "."
+                        )
+                if last["context"] != context and not reasons:
+                    reasons.append("An upstream evidence snapshot changed.")
+            elif sid in invalidated:
+                reasons.append("Upstream evidence or a parent review changed; this draft has no manual review snapshot.")
+            if last and blockers:
+                reasons.extend(blockers)
+            state = {
+                **original, "original_text": original["text"],
+                "text": last["after_text"] if last else original["text"],
+                "revision": last["revision"] if last else 0,
+                "status": "stale" if reasons else "current",
+                "manual_reviewed": bool(last), "reviewed_current": bool(last and not reasons),
+                "invalidation_reasons": reasons, "review_blockers": blockers, "can_review": not blockers,
+                "review_context": context, "review_context_hash": digest(context),
+                "upstream_rows": upstream_rows, "dependent_row_ids": sorted(upstream),
+                "dependent_draft_ids": await self.affected(sid), "history": history,
+            }
+            projected[sid] = state
+            return state
+
+        for sid in sorted(originals):
+            await project(sid, set())
+        return [projected[sid] for sid in sorted(projected)]
+
+    async def review_draft(self, draft_id, command):
+        async with self.lock:
+            event_id = "draftreview:" + digest([draft_id, command.idempotency_key])[:32]
+            request_hash = digest(command.model_dump())
+            existing = await self.payload(event_id)
+            if existing and existing["request_hash"] != request_hash:
+                raise HTTPException(409, "This retry key belongs to a different draft review")
+            if existing and await self.payload("commit:" + event_id):
+                return await self.bootstrap()
+            draft = next((item for item in await self.drafts() if item["id"] == draft_id), None)
+            if draft is None:
+                raise HTTPException(404, "Unknown linked draft")
+            if draft["revision"] != command.expected_revision or draft["review_context_hash"] != command.context_hash:
+                raise HTTPException(409, "The draft or its dependencies changed. Refresh context and compare before saving.")
+            if draft["review_blockers"]:
+                raise HTTPException(422, " ".join(draft["review_blockers"]))
+            if not command.binding_confirmed:
+                raise HTTPException(422, "Confirm that you checked the draft against the source and current dependencies")
+            if command.action == "retain" and command.text != draft["text"]:
+                raise HTTPException(422, "Use Revise to change the draft text")
+            if command.action == "revise" and command.text == draft["text"]:
+                raise HTTPException(422, "A revision must change the draft text; use Retain for a new evidence check")
+            if command.action == "retain" and draft["reviewed_current"]:
+                raise HTTPException(422, "This text is already reviewed against these dependency versions")
+            event = existing or {
+                "id": event_id, "draft_id": draft_id, "revision": draft["revision"] + 1,
+                "action": command.action, "before_text": draft["text"], "after_text": command.text,
+                "reviewer": command.reviewer, "rationale": command.rationale, "at": now(),
+                "binding_confirmed": command.binding_confirmed, "context": draft["review_context"],
+                "context_hash": command.context_hash,
+                "affected_draft_ids": draft["dependent_draft_ids"],
+                "previous_hash": draft["history"][-1]["hash"] if draft["history"] else None,
+                "request_hash": request_hash, "origin": "Manual draft review; not clinical approval or automatic regeneration",
+            }
+            if not existing:
+                event["hash"] = digest(event)
+                await self.create(event_id, "DraftReviewEvent", command.action + " · " + draft_id, event)
+            await self.edge(draft_id, "HAS_DRAFT_REVIEW", event_id)
+            for dependency in event["context"]["dependencies"]:
+                if dependency.get("review_event_id"):
+                    await self.edge(event_id, "BASED_ON_REVIEW", dependency["review_event_id"])
+            for sid in event["affected_draft_ids"]:
+                await self.edge(event_id, "MARKS_DRAFT_STALE", sid)
+            await self.create("commit:" + event_id, "ReviewCommit", "Published manual draft review", {
+                "event_id": event_id, "hash": event["hash"],
+            })
+            return await self.bootstrap()
+
     async def bootstrap(self):
         events = await self.committed_events()
-        stale = {sid for event in events for sid in event["affected_draft_ids"]}
         row_items = await self.rows(events)
-        closures = {row["id"]: await self.affected(row["id"]) for row in row_items}
-        drafts = [
-            {
-                **unpack(entity.properties["payload"]),
-                "status": "stale" if unpack(entity.properties["payload"])["id"] in stale else "current",
-                "dependent_row_ids": [
-                    row_id for row_id, ids in closures.items()
-                    if unpack(entity.properties["payload"])["id"] in ids
-                ],
-            }
-            for entity in await self.all("DraftArtifact")
-        ]
+        drafts = await self.drafts(events)
         proof_path = ROOT / "artifacts/reviewer-gmi-probe.json"
         model = {
             "status": "separate retry in progress", "alias": "GMI Cloud",
@@ -381,7 +596,7 @@ class Workspace:
             raise HTTPException(422, "A correction must change a field or source finding")
         if command.action == "reject" and row["status"] != "rejected":
             changed.append("approval")
-        affected = await self.affected(row_id) if changed else []
+        affected = await self.affected(row_id)
         drafts = {unpack(entity.properties["payload"])["id"]: unpack(entity.properties["payload"]) for entity in await self.all("DraftArtifact")}
         return row, {
             "changed_fields": changed,
@@ -390,7 +605,9 @@ class Workspace:
             "scope_mismatches": mismatches,
             "validation_warnings": candidate["warnings"] + ([
                 "Reviewed fields differ from the selected machine draft. Select the matching scope or explicitly attest a manual source interpretation."
-            ] if mismatches else []),
+            ] if mismatches else []) + ([
+                "A new row review revision changes the dependency version even when comparison fields stay the same."
+            ] if not changed else []),
         }
 
     async def decide(self, row_id, command):
@@ -488,7 +705,8 @@ async def boundaries(request: Request, call_next):
             return JSONResponse({"detail": "Cross-origin mutations are not allowed"}, status_code=403)
         if not request.headers.get("content-type", "").startswith("application/json"):
             return JSONResponse({"detail": "JSON required"}, status_code=415)
-        if len(await request.body()) > (150000 if request.url.path == "/api/imports" else 16384):
+        maximum = 150000 if request.url.path == "/api/imports" else 65536 if request.url.path.startswith("/api/drafts/") else 16384
+        if len(await request.body()) > maximum:
             return JSONResponse({"detail": "Request too large"}, status_code=413)
     response = await call_next(request)
     response.headers["X-Content-Type-Options"] = "nosniff"
@@ -711,6 +929,21 @@ async def decide(row_id: str, body: Decision, request: Request):
     return await request.app.state.workspace.decide(row_id, body)
 
 
+@app.get("/api/drafts/{draft_id}")
+async def draft_context(draft_id: str, request: Request):
+    workspace = request.app.state.workspace
+    async with workspace.lock:
+        draft = next((item for item in await workspace.drafts() if item["id"] == draft_id), None)
+        if draft is None:
+            raise HTTPException(404, "Unknown linked draft")
+        return draft
+
+
+@app.post("/api/drafts/{draft_id}/reviews")
+async def review_draft(draft_id: str, body: DraftReview, request: Request):
+    return await request.app.state.workspace.review_draft(draft_id, body)
+
+
 @app.get("/api/export")
 async def export(row_id: str, request: Request):
     workspace = request.app.state.workspace
@@ -719,33 +952,65 @@ async def export(row_id: str, request: Request):
         row = next((row for row in await workspace.rows(events) if row["id"] == row_id), None)
         if not row:
             raise HTTPException(404, "Unknown evidence row")
-        if row["status"] not in {"accepted", "corrected"}:
-            raise HTTPException(409, "Only current accepted/corrected rows may be exported")
         article = await workspace.article()
         findings = await workspace.findings()
-        history = [event for event in events if event["row_id"] == row_id]
         selected = findings[row["selected_finding_id"]]
-        if row["current"]["direction"] != "not established" and any(
-            row["current"][key].casefold() in UNRESOLVED for key in ("intervention", "comparator", "outcome")
-        ):
-            raise HTTPException(409, "Resolve the comparison scope or use an unresolved direction before export")
+        all_drafts = await workspace.drafts(events)
+        draft_index = {draft["id"]: draft for draft in all_drafts}
+        included = {draft["id"] for draft in all_drafts if row_id in draft["dependent_row_ids"]}
+        frontier = list(included)
+        while frontier:
+            target = frontier.pop()
+            for dependency in draft_index[target]["review_context"]["dependencies"]:
+                if dependency["kind"] == "draft" and dependency["id"] not in included:
+                    included.add(dependency["id"])
+                    frontier.append(dependency["id"])
+        drafts = [draft_index[sid] for sid in sorted(included)]
+        required_ids = {row_id} | {item["id"] for draft in drafts for item in draft["upstream_rows"]}
+        history = [event for event in events if event["row_id"] in required_ids]
+        row_history = [event for event in history if event["row_id"] == row_id]
         scope_mismatches = [
             {"field": key, "reviewed_value": value, "candidate_value": selected[key]}
             for key, value in row["current"].items() if value != selected[key]
         ]
-        if scope_mismatches and not history[-1].get("manual_source_interpretation", False):
-            raise HTTPException(409, "Current reviewed fields do not match the selected draft. Re-review the scope before export.")
+        last = row_history[-1] if row_history else {}
+        upstream = {item["id"]: item for draft in drafts for item in draft["upstream_rows"]}
+        upstream[row_id] = {
+            **row, "source_checked": bool(last.get("binding_confirmed") and (
+                not scope_mismatches or last.get("manual_source_interpretation")
+            )),
+        }
+        issues = []
+        for item in upstream.values():
+            if item["status"] not in {"accepted", "corrected"} or not item["source_checked"]:
+                issues.append({"kind": "row", "id": item["id"], "reason": "Row source review is not current and accepted/corrected."})
+            if item["current"]["direction"] == "not established" or any(
+                item["current"][key].casefold() in UNRESOLVED for key in ("intervention", "comparator", "outcome")
+            ):
+                issues.append({"kind": "row", "id": item["id"], "reason": "Comparison scope or direction remains unresolved."})
+        for draft in drafts:
+            if not draft["reviewed_current"]:
+                issues.append({
+                    "kind": "draft", "id": draft["id"],
+                    "reason": " ".join(draft["invalidation_reasons"]) or "Draft has not been manually reviewed against current dependencies.",
+                })
+        workflow = {
+            "complete": not issues, "status": "complete" if not issues else "incomplete",
+            "scope": "Selected row, native linked drafts and their required parent drafts and evidence rows",
+            "meaning": "Recorded workflow review only, not clinical validity or scientific truth",
+            "issues": issues,
+        }
         document = {
-            "schema_version": "armature.reviewer.v1", "row": row,
+            "schema_version": "armature.reviewer.v2", "row": row,
             "selected_source": findings[row["selected_finding_id"]]["citation"],
             "binding_review": {
                 "candidate_fields": {key: findings[row["selected_finding_id"]][key] for key in ("intervention", "comparator", "outcome", "direction")},
-                "reviewer_attested": history[-1].get("binding_confirmed", False),
-                "manual_source_interpretation": history[-1].get("manual_source_interpretation", False),
+                "reviewer_attested": last.get("binding_confirmed", False),
+                "manual_source_interpretation": last.get("manual_source_interpretation", False),
                 "candidate_scope_mismatches": scope_mismatches,
             },
             "rights": {key: article[key] for key in ("title", "url", "license", "license_url", "attribution", "sha256")},
-            "completeness": "incomplete_unresolved" if row["current"]["direction"] == "not established" else "reviewer_asserted_direction",
+            "completeness": workflow["status"], "workflow_review": workflow,
             "warning": "Human review is not clinical validation, treatment advice or an immutable scientific truth claim.",
         }
         stream = io.StringIO()
@@ -757,11 +1022,18 @@ async def export(row_id: str, request: Request):
             "evidence-row.json": json.dumps(document, indent=2, ensure_ascii=False).encode(),
             "evidence-row.csv": stream.getvalue().encode(),
             "review-events.jsonl": "".join(json.dumps(event, ensure_ascii=False) + "\n" for event in history).encode(),
+            "linked-drafts.json": json.dumps({
+                "schema_version": "armature.draft-review.v1", "source": source_reference(article),
+                "workflow_review": workflow, "upstream_rows": [upstream[key] for key in sorted(upstream)],
+                "drafts": drafts,
+            }, indent=2, ensure_ascii=False).encode(),
         }
         files["manifest.json"] = json.dumps({
-            "schema_version": "armature.export.v1", "at": now(), "row_id": row_id,
+            "schema_version": "armature.export.v2", "at": now(), "row_id": row_id,
             "revision": row["revision"], "source_sha256": article["sha256"],
-            "review_event_hash": history[-1]["hash"], "full_article_included": False,
+            "review_event_hash": last.get("hash"), "full_article_included": False,
+            "workflow_review": workflow,
+            "draft_review_heads": {draft["id"]: draft["history"][-1]["hash"] if draft["history"] else None for draft in drafts},
             "files": {name: hashlib.sha256(content).hexdigest() for name, content in files.items()},
         }, indent=2).encode()
         output = io.BytesIO()

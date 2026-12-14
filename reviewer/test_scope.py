@@ -42,13 +42,18 @@ def test_unresolved_comparison_is_not_an_asserted_negative_and_can_be_rejected()
                 exported = await client.get("/api/export", params={"row_id": row["id"]})
                 assert exported.status_code == 200
                 with zipfile.ZipFile(io.BytesIO(exported.content)) as archive:
-                    assert json.loads(archive.read("evidence-row.json"))["completeness"] == "incomplete_unresolved"
+                    document = json.loads(archive.read("evidence-row.json"))
+                    assert document["completeness"] == "incomplete"
+                    assert any("unresolved" in issue["reason"] for issue in document["workflow_review"]["issues"])
                 rejected = {
                     **unresolved, "action": "reject", "expected_revision": 1, "binding_confirmed": False,
                     "scope_override_confirmed": False, "idempotency_key": uuid4().hex,
                 }
                 assert (await client.post(path + "/decisions", json=rejected)).status_code == 200
-                assert (await client.get("/api/export", params={"row_id": row["id"]})).status_code == 409
+                rejected_export = await client.get("/api/export", params={"row_id": row["id"]})
+                assert rejected_export.status_code == 200
+                with zipfile.ZipFile(io.BytesIO(rejected_export.content)) as archive:
+                    assert json.loads(archive.read("manifest.json"))["workflow_review"]["complete"] is False
         finally:
             await workspace.graph.__aexit__(None, None, None)
     asyncio.run(run())

@@ -1,0 +1,67 @@
+{
+  "reviewed-drafts-complete.zip": {
+    "sha256": "68e9511f722263275e7a354cdec157939007c051c9a490d988d5e4ccd341656b",
+    "row_revision": 6,
+    "workflow_review": {
+      "complete": true,
+      "status": "complete",
+      "scope": "Selected row, native linked drafts and their required parent drafts and evidence rows",
+      "meaning": "Recorded workflow review only, not clinical validity or scientific truth",
+      "issues": []
+    },
+    "drafts": [
+      {
+        "id": "draft-001",
+        "revision": 3,
+        "status": "current",
+        "history_entries": 3
+      },
+      {
+        "id": "draft-002",
+        "revision": 3,
+        "status": "current",
+        "history_entries": 3
+      }
+    ],
+    "member_hashes_and_review_context_chains_verified": true,
+    "all_parent_review_hashes_resolve_in_bundle": true
+  },
+  "reviewed-drafts-incomplete.zip": {
+    "sha256": "c066e466e23115377054c416e8a7617a6931dbf01a2b710469ce62f1ae72ca23",
+    "row_revision": 5,
+    "workflow_review": {
+      "complete": false,
+      "status": "incomplete",
+      "scope": "Selected evidence row and its native linked draft dependency closure",
+      "meaning": "Recorded workflow review only, not clinical validity or scientific truth",
+      "issues": [
+        {
+          "kind": "draft",
+          "id": "draft-001",
+          "reason": "row-001 changed since this draft's review (revision 4 to 5)."
+        },
+        {
+          "kind": "draft",
+          "id": "draft-002",
+          "reason": "draft-001 now needs review or has a changed dependency link. Upstream row-001 moved from revision 4 to 5. Review draft-001 first; its dependency review is stale or not yet recorded."
+        }
+      ]
+    },
+    "drafts": [
+      {
+        "id": "draft-001",
+        "revision": 1,
+        "status": "stale",
+        "history_entries": 1
+      },
+      {
+        "id": "draft-002",
+        "revision": 1,
+        "status": "stale",
+        "history_entries": 1
+      }
+    ],
+    "member_hashes_and_review_context_chains_verified": true,
+    "all_parent_review_hashes_resolve_in_bundle": true
+  }
+}

@@ -1,4 +1,5 @@
 import json
+import http.client
 from pathlib import Path
 import subprocess
 import time
@@ -83,7 +84,7 @@ def main():
             except Neo4jError as exc:
                 if (exc.code or "").startswith("Neo.ClientError"):
                     raise SystemExit("Reviewer database rejected its startup probe; inspect local diagnostics") from None
-            except (urllib.error.URLError, TimeoutError, ServiceUnavailable):
+            except (OSError, http.client.HTTPException, ServiceUnavailable):
                 pass
             time.sleep(1)
     raise SystemExit("Reviewer database read/write readiness failed; source data has not been substituted")

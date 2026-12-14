@@ -3,6 +3,10 @@
 This repository imports the delivered ARMATURE reviewer, rather than
 reconstructing its development history or introducing a new implementation.
 
+This manifest describes the four source-import commits ending at `3ae63a6`.
+The separately authorized manual draft-review increment follows that baseline;
+see [draft-review.md](draft-review.md). Its changes do not rewrite import history.
+
 ## Source identity
 
 - Original delivery: `armature-pov.tar.gz`, 108 source files.

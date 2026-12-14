@@ -24,7 +24,10 @@ def test_real_graph_review_history_dependency_impact_and_export():
             assert len(initial["findings"]) == 30
             assert sum(len(row["native_paths"]) for row in initial["findings"]) == 90
             row = next(row for row in initial["rows"] if row["id"] == "row-001")
-            assert (await client.get("/api/export?row_id=row-001")).status_code == 409
+            pending = await client.get("/api/export?row_id=row-001")
+            assert pending.status_code == 200
+            with zipfile.ZipFile(io.BytesIO(pending.content)) as archive:
+                assert json.loads(archive.read("manifest.json"))["workflow_review"]["complete"] is False
             command = {
                 "action": "correct", "expected_revision": 0,
                 "fields": {**row["current"], "comparator": "PS-OO"},
@@ -73,7 +76,11 @@ def test_real_graph_review_history_dependency_impact_and_export():
             assert (await client.post("/api/rows/row-002/decisions", json=accept)).status_code == 200
             reject = {**accept, "action": "reject", "expected_revision": 1, "idempotency_key": uuid4().hex}
             assert (await client.post("/api/rows/row-002/decisions", json=reject)).status_code == 200
-            assert (await client.get("/api/export?row_id=row-002")).status_code == 409
+            rejected_export = await client.get("/api/export?row_id=row-002")
+            assert rejected_export.status_code == 200
+            with zipfile.ZipFile(io.BytesIO(rejected_export.content)) as archive:
+                assert json.loads(archive.read("evidence-row.json"))["row"]["status"] == "rejected"
+                assert json.loads(archive.read("manifest.json"))["workflow_review"]["complete"] is False
             assert (await client.post("/api/rows", json={}, headers={"Origin": "https://untrusted.invalid"})).status_code == 403
         await workspace.graph.__aexit__(None, None, None)
         reopened = Workspace(fixture, namespace)
