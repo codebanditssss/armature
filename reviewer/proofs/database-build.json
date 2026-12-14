@@ -1,0 +1,16 @@
+{
+  "source": "https://github.com/hydra-db/hydradb",
+  "commit": "1b69fb6b2e35061d52400ba6b942c1020d800f3b",
+  "upstream_local_store_fix_commit": "83694cfa02731727c59b3a7b2fd1bbff67b676b5",
+  "source_tree_modified": false,
+  "base_runtime_image": "ghcr.io/hydra-db/hydradb@sha256:6edb164cfe06015443bbc67003c68ee5e04e42b2d4f088779867ff1654b9bc0b",
+  "features": "server-runtime,experimental-cypher-engine,datafusion-cypher-engine",
+  "image": "armature-hydradb:upstream-1b69fb6b2e35",
+  "local_image_id": "sha256:a39e0df09b74faff633bf8964d723d47613dd1d4f7c2710111a76b2962e328f1",
+  "binary_sha256": "43b5a423f44c60c44381b19a0e1a1ee089c6929d356b4726944ecf8b89981399",
+  "cargo_lock_sha256": "c44e17d505a1854218e29b119b46b728b7eb7b8fbfc9f263f0eaecc171f4dee3",
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "build_script_wall_seconds": 13.630421149995527,
+  "benchmark_runtime_changed": false,
+  "note": "Locally compiled official upstream source, not a newly published official image. Build time excludes any dependency installation and earlier compilation."
+}

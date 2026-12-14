@@ -1,0 +1,29 @@
+{
+  "comparison": "AST-selected unmodified official pure scoring functions, not complete CLI",
+  "metrics": [
+    "hard spans",
+    "token spans",
+    "IoU 0.1/0.5/0.9"
+  ],
+  "metrics_sha256": "8b11a0814f419937c910973aaf248f3754de36386bb0478982b049e3768f19d8",
+  "official_scorer_commit": "36467f1662812cbd4fbdd66879946cd7338e08ec",
+  "official_source_urls": [
+    "https://raw.githubusercontent.com/jayded/eraserbenchmark/36467f1662812cbd4fbdd66879946cd7338e08ec/rationale_benchmark/metrics.py",
+    "https://raw.githubusercontent.com/jayded/eraserbenchmark/36467f1662812cbd4fbdd66879946cd7338e08ec/rationale_benchmark/utils.py"
+  ],
+  "official_tokenizer_parity": {
+    "train": {
+      "articles": 1924,
+      "queries": 7958
+    },
+    "val": {
+      "articles": 247,
+      "queries": 972
+    }
+  },
+  "parity": "identical",
+  "random_seed": 731,
+  "synthetic_fixtures": 100,
+  "test_read": false,
+  "utils_sha256": "d84c226647e2bb814f4ed65fba7bfa1620f5b6f23e182e87dbd5bf14912ca606"
+}

@@ -1,0 +1,300 @@
+{
+  "kind": "real local-model extraction + genuine SelfGraph/HydraDB; synthetic engineering text only",
+  "benchmark_examples": 0,
+  "input_text": "SYNTHETIC ENGINEERING FIXTURE; this is not a real clinical trial. In this invented randomized study, Alpha compared with Beta significantly decreased score at week 2. Alpha compared with Gamma showed no significant difference in score at week 2. This example does not establish any clinical benefit or equivalence.",
+  "records": [
+    {
+      "intervention": {
+        "name": "Alpha",
+        "source": {
+          "quote": "Alpha compared with Beta",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 101,
+          "end": 125,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "comparator": {
+        "name": "Beta",
+        "source": {
+          "quote": "Alpha compared with Beta",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 101,
+          "end": 125,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "outcome": {
+        "name": "score",
+        "source": {
+          "quote": "score at week 2",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 150,
+          "end": 165,
+          "quote": "score at week 2"
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "Alpha compared with Beta significantly decreased score at week 2.",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "timepoint",
+          "value": "week 2",
+          "source": {
+            "quote": "score at week 2",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "synthetic-local",
+            "start": 150,
+            "end": 165,
+            "quote": "score at week 2"
+          }
+        }
+      ],
+      "citation": {
+        "docid": "synthetic-local",
+        "start": 101,
+        "end": 166,
+        "quote": "Alpha compared with Beta significantly decreased score at week 2."
+      },
+      "docid": "synthetic-local",
+      "source_sha256": "9c1f3f3ee34a03c7af1540996b80b3f4a67bb1b63056a837ecf3d57e2eb85e59",
+      "id": "finding:5eeb7de0c3d9dc201ac371db928da081"
+    },
+    {
+      "intervention": {
+        "name": "Alpha",
+        "source": {
+          "quote": "Alpha compared with Gamma",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 167,
+          "end": 192,
+          "quote": "Alpha compared with Gamma"
+        }
+      },
+      "comparator": {
+        "name": "Gamma",
+        "source": {
+          "quote": "Alpha compared with Gamma",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 167,
+          "end": 192,
+          "quote": "Alpha compared with Gamma"
+        }
+      },
+      "outcome": {
+        "name": "score",
+        "source": {
+          "quote": "score at week 2",
+          "occurrence": 1
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 229,
+          "end": 244,
+          "quote": "score at week 2"
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "Alpha compared with Gamma showed no significant difference in score at week 2.",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "timepoint",
+          "value": "week 2",
+          "source": {
+            "quote": "score at week 2",
+            "occurrence": 1
+          },
+          "citation": {
+            "docid": "synthetic-local",
+            "start": 229,
+            "end": 244,
+            "quote": "score at week 2"
+          }
+        }
+      ],
+      "citation": {
+        "docid": "synthetic-local",
+        "start": 167,
+        "end": 245,
+        "quote": "Alpha compared with Gamma showed no significant difference in score at week 2."
+      },
+      "docid": "synthetic-local",
+      "source_sha256": "9c1f3f3ee34a03c7af1540996b80b3f4a67bb1b63056a837ecf3d57e2eb85e59",
+      "id": "finding:4072381e64d2c1e1ebafe68136666fde",
+      "alignment_warnings": [
+        {
+          "field": "intervention",
+          "code": "unique_quote_ordinal_normalized",
+          "supplied_occurrence": 1,
+          "resolved_occurrence": 0
+        },
+        {
+          "field": "comparator",
+          "code": "unique_quote_ordinal_normalized",
+          "supplied_occurrence": 1,
+          "resolved_occurrence": 0
+        },
+        {
+          "field": "finding",
+          "code": "unique_quote_ordinal_normalized",
+          "supplied_occurrence": 1,
+          "resolved_occurrence": 0
+        }
+      ]
+    }
+  ],
+  "insert": {
+    "source_version": "sv:3975ffbc5cc6e6f9aaa1202d",
+    "entities": 12,
+    "relations": 10,
+    "warnings": [
+      {
+        "code": "unique_quote_ordinal_normalized",
+        "message": "3 supplied ordinals normalized using unique exact source quotes; no fuzzy matches",
+        "source_id": "synthetic-local",
+        "chunk_id": null,
+        "merge_id": null
+      }
+    ]
+  },
+  "beta_query_records": [
+    {
+      "citation": {
+        "docid": "synthetic-local",
+        "end": 166,
+        "quote": "Alpha compared with Beta significantly decreased score at week 2.",
+        "start": 101
+      },
+      "comparator": {
+        "citation": {
+          "docid": "synthetic-local",
+          "end": 125,
+          "quote": "Alpha compared with Beta",
+          "start": 101
+        },
+        "name": "Beta",
+        "source": {
+          "occurrence": 0,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "docid": "synthetic-local",
+      "id": "finding:5eeb7de0c3d9dc201ac371db928da081",
+      "intervention": {
+        "citation": {
+          "docid": "synthetic-local",
+          "end": 125,
+          "quote": "Alpha compared with Beta",
+          "start": 101
+        },
+        "name": "Alpha",
+        "source": {
+          "occurrence": 0,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "outcome": {
+        "citation": {
+          "docid": "synthetic-local",
+          "end": 165,
+          "quote": "score at week 2",
+          "start": 150
+        },
+        "name": "score",
+        "source": {
+          "occurrence": 0,
+          "quote": "score at week 2"
+        }
+      },
+      "qualifiers": [
+        {
+          "citation": {
+            "docid": "synthetic-local",
+            "end": 165,
+            "quote": "score at week 2",
+            "start": 150
+          },
+          "kind": "timepoint",
+          "source": {
+            "occurrence": 0,
+            "quote": "score at week 2"
+          },
+          "value": "week 2"
+        }
+      ],
+      "reported_direction": "significantly decreased",
+      "source": {
+        "occurrence": 0,
+        "quote": "Alpha compared with Beta significantly decreased score at week 2."
+      },
+      "source_sha256": "9c1f3f3ee34a03c7af1540996b80b3f4a67bb1b63056a837ecf3d57e2eb85e59"
+    }
+  ],
+  "native_paths": [
+    {
+      "finding": "finding:5eeb7de0c3d9dc201ac371db928da081",
+      "comparison": "comparison:e60228e88c3b708e0510b8153a329b05",
+      "role": "comparator:c36fc70713c77b12c1364130559a8ddc",
+      "comparison_edge": "relation:875092f69df85fb6fd72ca41",
+      "role_edge": "relation:e2b517bd49793ebba1fa672c"
+    }
+  ],
+  "provider_calls": [
+    {
+      "stage": "extraction",
+      "model": "armature-qwen3-14b-q8",
+      "request_number": 1,
+      "estimated_input_tokens": 805,
+      "usage": {
+        "completion_tokens": 456,
+        "prompt_tokens": 790,
+        "total_tokens": 1246,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "cost_usd": null,
+      "external_api_cost_usd": 0.0,
+      "origin": "local",
+      "backend": "llama.cpp",
+      "status": "ok",
+      "seconds": 98.44916580000006,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 790,
+        "prompt_ms": 27848.78,
+        "prompt_per_token_ms": 35.25162025316455,
+        "prompt_per_second": 28.367490425074276,
+        "predicted_n": 456,
+        "predicted_ms": 70142.504,
+        "predicted_per_token_ms": 154.15934945054946,
+        "predicted_per_second": 6.486794369359838
+      }
+    }
+  ],
+  "external_api_spend_usd": 0,
+  "machine_compute_cost_usd": null
+}

@@ -1,0 +1,3 @@
+.venv/bin/python -m armature.runner eval --config "configs/pilot.json" --output "runs/access-preflight"
+Configure answer_model and pinned revision evidence before inference
+make: *** [Makefile:20: eval] Error 1

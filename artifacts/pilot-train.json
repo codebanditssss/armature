@@ -1,0 +1,17 @@
+{
+  "annotation_id_hashes": {
+    "3633": "00039a15178b11924de22fd1a02f6efb00d8af33c171a6b67614871e8d6012da",
+    "8554": "0013fa1710b8b0e4816d6eaad9668dab6dfa7ea9f1d07291fa5072e857e94522"
+  },
+  "annotation_ids": [
+    "3633",
+    "8554"
+  ],
+  "archive_sha256": "6b748f359d745df79f05e0ed4edf57c19279955126c3b603cb46dc23d36e0555",
+  "limit": 2,
+  "population_size": 7958,
+  "schema_version": 1,
+  "selection": "ascending sha256(utf8(annotation_id)), then annotation_id",
+  "split": "train",
+  "split_sha256": "3e7e7ee7820030f020a42bb842283901844f43d18f5645f974985d64f25688fb"
+}

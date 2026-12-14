@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "phase_cap_usd": "25",
+  "carried_known_estimate_usd": "0.06395",
+  "carried_unknown_hold_usd": "15.75",
+  "historical_unguarded_failed_calls": "unquantified; invoice unknown; excluded from guarded phase",
+  "budget_state_usd": "16.180951600",
+  "catalog_bound_breached": false,
+  "attempts": [
+    {
+      "id": "363d49e69e554c6fa6f149d979257966",
+      "model": "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
+      "started_at": "2026-12-14T12:58:36.813886+00:00",
+      "reserved_usd": "0.367001600",
+      "status": "failure_unknown",
+      "state_before_usd": "15.81395",
+      "catalog_sha256": "6adc9ed6125e195c0fc5e0ae36b46901e5b216768f5f9e9b040c69efd7e3b889",
+      "corrected_optional_parameter": null,
+      "http_status": 400,
+      "error_code": null,
+      "unsupported_parameter": null,
+      "usage": null,
+      "seconds": 2.71598996299997,
+      "finished_at": "2026-12-14T12:58:39.531258+00:00"
+    }
+  ]
+}

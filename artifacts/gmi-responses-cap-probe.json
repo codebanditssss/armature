@@ -1,0 +1,74 @@
+{
+  "status": "ok",
+  "requested_cap": 64,
+  "usage": {
+    "input_tokens": 5094,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 520,
+    "output_tokens_details": {
+      "reasoning_tokens": 495
+    },
+    "total_tokens": 5614,
+    "attribution": {
+      "items": {
+        "msg_09bd276e8d761216016b1f130b1e2087d2b946f9799296897e": {
+          "input_tokens": 29,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 29,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_09bd276e8d761216016b1f13158e7c87d2a37c5979d145f6fd": {
+          "input_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 25,
+          "content": [
+            {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 25
+            }
+          ]
+        },
+        "rs_09bd276e8d761216016b1f130b8e9487d296a96ced6cefc6ea": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 495
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 5063,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "response_status": "completed",
+  "incomplete_details": null,
+  "seconds": 13.397705199000029,
+  "returned_model": "gpt-6.2-sol",
+  "output_types": [
+    "reasoning",
+    "message"
+  ]
+}

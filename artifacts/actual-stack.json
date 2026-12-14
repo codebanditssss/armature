@@ -1,0 +1,9 @@
+{
+  "sdk_commit_actual": "3b3025361b1e9800051a071817220ece74ab0b5b",
+  "server_image_actual": "ghcr.io/hydra-db/hydradb@sha256:6edb164cfe06015443bbc67003c68ee5e04e42b2d4f088779867ff1654b9bc0b",
+  "pilot_examples": 12,
+  "pilot_articles": 11,
+  "semantic_endpoint_calls": 0,
+  "synthetic_storage_fixture_only": true,
+  "official_test_run": false
+}

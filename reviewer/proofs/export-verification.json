@@ -1,0 +1,14 @@
+{
+  "zip_sha256": "21143494ea406bbcd5ad779a1ab0444a47dc862096c650aa68ef214befcc0730",
+  "member_hashes_verified": {
+    "evidence-row.json": "10fe27fdca89adfd8e31be44637df17de657d3d730525d867c9262347e18faee",
+    "evidence-row.csv": "74d743d4d4e279d3d49ac104c8999f7db43065e900a2ba09c70e548462c34555",
+    "review-events.jsonl": "82bcbb497bc6d162d4f96dc7f2719dbca497d9431705fe223e24e761a6a368a9"
+  },
+  "event_chain_verified": true,
+  "history_events": 3,
+  "current_revision": 3,
+  "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+  "manual_source_interpretation": true,
+  "reviewer_is_ai_assisted_walkthrough_not_professional": true
+}

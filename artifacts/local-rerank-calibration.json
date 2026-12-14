@@ -1,0 +1,39 @@
+{
+  "mode": "retrieval-contract calibration only; no label/evidence performance claim",
+  "results": [
+    {
+      "annotation_id": "3633",
+      "status": "ok",
+      "source_packets": 19,
+      "selected_context_sha256": "a9b4fa68abbd73ffe85723ed8ca373fbb6fd6b90c37f493c053676fa1bb5504c",
+      "build_seconds": 34.711250680000376,
+      "retrieval_seconds": 791.9588551320012,
+      "seconds": 826.6704958439987
+    },
+    {
+      "annotation_id": "8554",
+      "status": "ok",
+      "source_packets": 21,
+      "selected_context_sha256": "81ab0b96828f9687bbec58ef8363d8c436f73fb920685108e3966d2f4ca386e9",
+      "build_seconds": 39.324046155998076,
+      "retrieval_seconds": 816.9179287219995,
+      "seconds": 856.2427757010009
+    }
+  ],
+  "usage": {
+    "requests": 62,
+    "tokens": {
+      "prompt_tokens": 44830,
+      "total_tokens": 45120,
+      "completion_tokens": 290
+    },
+    "cost_usd": null,
+    "usage_complete": true,
+    "external_api_cost_usd": 0.0,
+    "model_request_wall_seconds": 1682.7337543909853,
+    "machine_compute_cost_usd": null,
+    "uncached_catalog_estimate_usd": 0.0
+  },
+  "no_gold_passed_to_models": true,
+  "fresh_per_case_indexes": true
+}

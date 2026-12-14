@@ -1,0 +1,48 @@
+{
+  "synthetic_diagnostic_only": true,
+  "chat": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"intervention\": \"Alpha\",\n  \"comparator\": \"Beta\",\n  \"outcome\": \"score\",\n  \"reported_direction\": \"decreased\"\n}"
+        }
+      }
+    ],
+    "created": 1797195418,
+    "model": "armature-qwen3-14b-q8",
+    "system_fingerprint": "b12977-1579b0254",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 68,
+      "total_tokens": 108,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-rfV4AfYw4cdHEzj8ze0AUvSNkfpubLa8",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 68,
+      "prompt_ms": 5111.622,
+      "prompt_per_token_ms": 75.17091176470589,
+      "prompt_per_second": 13.303018102668782,
+      "predicted_n": 40,
+      "predicted_ms": 9084.547,
+      "predicted_per_token_ms": 232.9371025641026,
+      "predicted_per_second": 4.293004373250532
+    }
+  },
+  "chat_wall_seconds": 14.212367497999992,
+  "embedding_dimension": 1024,
+  "embedding_usage": {
+    "prompt_tokens": 25,
+    "total_tokens": 25
+  },
+  "embedding_wall_seconds": 0.07186697700001332,
+  "external_api_spend_usd": 0,
+  "machine_compute_cost_usd": null
+}

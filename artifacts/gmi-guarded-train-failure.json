@@ -1,0 +1,48 @@
+{
+  "mode": "fresh train calibration, incomplete; no comparative scores",
+  "config": "configs/gmi-train-anchored.json",
+  "annotation_id_at_stop": "3633",
+  "first_extraction_call": {
+    "status": "ok",
+    "seconds": 37.30398655800036,
+    "reported_prompt_tokens": 17275,
+    "reported_completion_tokens": 2940,
+    "reported_reasoning_tokens": 328,
+    "reported_total_tokens": 20215,
+    "catalog_estimate_usd": 0.06395,
+    "requested_alias": "openai/gpt-6.2-sol",
+    "returned_alias": "gpt-6.2-sol",
+    "system_fingerprint": null
+  },
+  "second_extraction_call": {
+    "status": "failed",
+    "http_status": 524,
+    "failure_category": "http_error",
+    "seconds": 125.70344997600023,
+    "reported_usage": null,
+    "retained_reservation_usd": 15.75
+  },
+  "guard": {
+    "budget_state_after_failure_usd": 15.81395,
+    "next_paid_request_reservation_usd": 15.75,
+    "per_run_ceiling_usd": 25,
+    "next_paid_request_blocked": true,
+    "incomplete_manifest_written": true,
+    "comparative_summary_produced": false,
+    "new_hosted_run_started_to_bypass_hold": false
+  },
+  "actual_attempts": {
+    "gmi": 2,
+    "local_embedding": 28,
+    "total_reported_tokens_including_local": 30218,
+    "usage_complete": false,
+    "complete_total_api_cost_usd": null
+  },
+  "limits": [
+    "The successful chunk is not an atomic whole-article extraction or clinical-quality validation",
+    "Failed-call usage is unknown, not zero; catalog estimates are not invoices",
+    "Reservation assumes advertised context and catalog prices are honored",
+    "This is a per-provider-instance/run guard, not an account-level billing cap",
+    "Pinned local inference continues as a separate experimental condition"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "ARMATURE_API_KEY": false,
+    "ARMATURE_BASE_URL": false,
+    "OPENAI_API_KEY": false,
+    "ANTHROPIC_API_KEY": false,
+    "GOOGLE_API_KEY": false,
+    "GEMINI_API_KEY": false,
+    "OPENROUTER_API_KEY": false,
+    "AZURE_OPENAI_API_KEY": false,
+    "TOGETHER_API_KEY": false,
+    "GROQ_API_KEY": false
+  },
+  "values_printed": false,
+  "entitlement_checked": false,
+  "note": "Presence is not verified entitlement. Adapter requires ARMATURE_API_KEY; ARMATURE_BASE_URL optional for an OpenAI-compatible endpoint."
+}

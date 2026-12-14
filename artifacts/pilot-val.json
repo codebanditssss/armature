@@ -1,0 +1,37 @@
+{
+  "annotation_id_hashes": {
+    "2379": "011ba6714bb62f0bcf6c1936dd54dc1b92673639579e0743443bc0947df19c89",
+    "4009": "019209346a558b1c8b5baf5de9361fd4bc1005639927025e404b2fc49fe0a9d4",
+    "4076": "007d45c89dfb5b1a7436620f9a146a9042eb6cbe23dda547da5dee1a56c941da",
+    "4539": "012b946b1029081bf55269ca19023e0846525dac80a888fdedfad708c723dbfd",
+    "4541": "00f7f5c26f42ca17edf82c887506be0b504abb777a51c52b17c923b810ea992a",
+    "5728": "015dd044ee9f809cdf83b19270e5eca74ece7684050fc3eb545b7734cbbff52f",
+    "5848": "000c15d0ea8224c9649c9adee30c3030ee769b2b5f6d6594f94d446adf60396b",
+    "6167": "00a34678bbaf68b3fbe2a3b4deb75ec6c5cd37141d6ff4855943ab5a8f8c9d39",
+    "6572": "01df2f8f80a112a3a266c4ef4222a6268d313373d9653de7f8563880c69506c0",
+    "6598": "01f41d718fd7622adf53c7c6d69af143a231a563ed60a23513b20ae6a43dbdad",
+    "6955": "00f6cfcec1e0f13c961e506d8cdf168bf3695e6ee8d18f6cee138acba11e3fb5",
+    "9686": "02006319c292b2880b56de90a7e8a1751713baae6cf9762a1ac8b216a50192e7"
+  },
+  "annotation_ids": [
+    "5848",
+    "4076",
+    "6167",
+    "6955",
+    "4541",
+    "2379",
+    "4539",
+    "5728",
+    "4009",
+    "6572",
+    "6598",
+    "9686"
+  ],
+  "archive_sha256": "6b748f359d745df79f05e0ed4edf57c19279955126c3b603cb46dc23d36e0555",
+  "limit": 12,
+  "population_size": 972,
+  "schema_version": 1,
+  "selection": "ascending sha256(utf8(annotation_id)), then annotation_id",
+  "split": "val",
+  "split_sha256": "7fe099b3ed7a82c1e523597e902d15c7858b79c65f0ac0ffba5170b8768a7408"
+}

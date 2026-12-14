@@ -1,0 +1,40 @@
+{
+  "mode": "incomplete train development, not comparative scoring",
+  "annotation_id": "3633",
+  "first_source_findings": 9,
+  "first_two_findings_review": "exact source spans, but bundled distinct comparator arms; narrow developer inspection only",
+  "source_calls": [
+    {
+      "stage": "extraction",
+      "seconds": 656.4065315910002,
+      "status": "ok",
+      "usage": {
+        "completion_tokens": 2282,
+        "prompt_tokens": 3076,
+        "total_tokens": 5358,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "stage": "extraction",
+      "seconds": 1105.3488543640005,
+      "status": "failed",
+      "usage": {
+        "completion_tokens": 4096,
+        "prompt_tokens": 2868,
+        "total_tokens": 6964,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "stopped_for_configuration_fix": true,
+  "no_comparative_summary": true,
+  "external_api_calls": 0,
+  "monetary_compute_cost_usd": null,
+  "cancelled_inflight_local_call_usage": "unknown",
+  "new_condition": "configs/local-train-calibration.json; source output8192 plus compact separate-arm prompt; improvement unverified"
+}

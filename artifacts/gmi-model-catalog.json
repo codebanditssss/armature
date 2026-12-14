@@ -1,0 +1,1148 @@
+{
+  "source": "https://api.gmi-serving.com/v1/models",
+  "retrieved_at_utc": "2026-12-13T21:12:58.367717+00:00",
+  "models": [
+    {
+      "id": "deepseek-ai/deepseek-v4.1-flash-1017",
+      "created": 1792449200,
+      "context_length": 1048575,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000300",
+        "completion": "0.000001200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000006",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "created": 1788381354,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000750",
+        "completion": "0.000003750",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "zai-org/GLM-5.3-Flash",
+      "created": 1787771254,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000150",
+        "completion": "0.000000500",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000030",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.8-27B",
+      "created": 1787257528,
+      "context_length": 1000000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000450",
+        "completion": "0.000003200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000250",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "stepfun-ai/Step-3.7-Flash",
+      "created": 1787110780,
+      "context_length": 256000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000200",
+        "completion": "0.000001150",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000040",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "created": 1786653804,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000750",
+        "completion": "0.000003750",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.8-Max",
+      "created": 1785782570,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000006000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000250",
+        "input_cache_write": "0.000002500"
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "created": 1785533580,
+      "context_length": 1048575,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000440",
+        "completion": "0.000001320",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000014",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "created": 1784781119,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001500",
+        "completion": "0.000007500",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000150",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-3.5-flash-lite",
+      "created": 1784780097,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000300",
+        "completion": "0.000002500",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000030",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "moonshotai/kimi-k3",
+      "created": 1784236684,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000003000",
+        "completion": "0.000015000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000300",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-luna",
+      "created": 1783661568,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001000",
+        "completion": "0.000006000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000100",
+        "input_cache_write": "0.000001250",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000002000",
+            "completion": "0.000009000",
+            "input_cache_read": "0.000000200",
+            "input_cache_write": "0.000002500"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-terra",
+      "created": 1783660912,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002500",
+        "completion": "0.000015000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000250",
+        "input_cache_write": "0.000003125",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000005000",
+            "completion": "0.000022500",
+            "input_cache_read": "0.000000500",
+            "input_cache_write": "0.000006250"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "created": 1783658025,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000005000",
+        "completion": "0.000030000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000500",
+        "input_cache_write": "0.000006250",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000010000",
+            "completion": "0.000045000",
+            "input_cache_read": "0.000001000",
+            "input_cache_write": "0.000012500"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencent/Hy3",
+      "created": 1783366493,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000140",
+        "completion": "0.000000580",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000035",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "zai-org/GLM-5.2-FP8",
+      "created": 1781595121,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001400",
+        "completion": "0.000004400",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000260",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M3",
+      "created": 1780360733,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000300",
+        "completion": "0.000001200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000060",
+        "input_cache_write": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 512000,
+            "prompt": "0.000000600",
+            "completion": "0.000002400",
+            "input_cache_read": "0.000000120",
+            "input_cache_write": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.7-Max",
+      "created": 1779405354,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002500",
+        "completion": "0.000007500",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000250",
+        "input_cache_write": "0.000003125"
+      }
+    },
+    {
+      "id": "google/gemini-3.5-flash",
+      "created": 1779214310,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001500",
+        "completion": "0.000009000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000150",
+        "input_cache_write": "0.000000083"
+      }
+    },
+    {
+      "id": "openai/gpt-5.5",
+      "created": 1777261062,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000005000",
+        "completion": "0.000030000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000500",
+        "input_cache_write": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000010000",
+            "completion": "0.000045000",
+            "input_cache_read": "0.000001000",
+            "input_cache_write": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "created": 1777002306,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001740",
+        "completion": "0.000003480",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000145",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "zai-org/GLM-5.1-FP8",
+      "created": 1775553371,
+      "context_length": 202752,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001400",
+        "completion": "0.000004400",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000260",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "zai-org/GLM-5-FP8",
+      "created": 1775101232,
+      "context_length": 202752,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001000",
+        "completion": "0.000003200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000200",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M2.7",
+      "created": 1773868082,
+      "context_length": 196608,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000300",
+        "completion": "0.000001200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000060",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-preview",
+      "created": 1773620102,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000250",
+        "completion": "0.000001500",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000025",
+        "input_cache_write": "0.000000083"
+      }
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview",
+      "created": 1771533816,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000012000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "created": 1768988202,
+      "context_length": 163840,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000290",
+        "completion": "0.000000430",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000030",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3-0324",
+      "created": 1769663589,
+      "context_length": 128000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000290",
+        "completion": "0.000001140",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000110",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "created": 1789065082,
+      "context_length": 1048575,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000300",
+        "completion": "0.000001200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000006",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Flash",
+      "created": 1777018410,
+      "context_length": 1048575,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000140",
+        "completion": "0.000000280",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000028",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "deepseek-ai/deepseek-v4-flash-vision-exp",
+      "created": 1787348378,
+      "context_length": 1048575,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000440",
+        "completion": "0.000001320",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000014",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "created": 1786598875,
+      "context_length": 1048575,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001320",
+        "completion": "0.000003960",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000044",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-3-flash-preview",
+      "created": 1766103948,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000500",
+        "completion": "0.000003000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "created": 1794337182,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000004000",
+        "completion": "0.000020000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000200",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemini-4-hydrogen",
+      "created": 1794878298,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001500",
+        "completion": "0.000007500",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0.000001875"
+      }
+    },
+    {
+      "id": "google/gemini-4-neon",
+      "created": 1795047959,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000003000",
+        "completion": "0.000015000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000150",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "created": 1775259325,
+      "context_length": 256000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000130",
+        "completion": "0.000000400",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "openai/gpt-6.1-sol",
+      "created": 1790892608,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000010000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000100",
+        "input_cache_write": "0.000002500",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000004000",
+            "completion": "0.000015000",
+            "input_cache_read": "0.000000200",
+            "input_cache_write": "0.000005000"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-6.1-terra",
+      "created": 1794306455,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001000",
+        "completion": "0.000005000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000050",
+        "input_cache_write": "0.000001250",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000002000",
+            "completion": "0.000010000",
+            "input_cache_read": "0.000000100",
+            "input_cache_write": "0.000002500"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-astra",
+      "created": 1796962826,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000008000",
+        "completion": "0.000040000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000400",
+        "input_cache_write": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000016000",
+            "completion": "0.000060000",
+            "input_cache_read": "0.000000800",
+            "input_cache_write": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-sol",
+      "created": 1796962608,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000010000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000100",
+        "input_cache_write": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000004000",
+            "completion": "0.000015000",
+            "input_cache_read": "0.000000200",
+            "input_cache_write": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-6-astra",
+      "created": 1788578068,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000010000",
+        "completion": "0.000050000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000001000",
+        "input_cache_write": "0.000012500",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000020000",
+            "completion": "0.000075000",
+            "input_cache_read": "0.000002000",
+            "input_cache_write": "0.000025000"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-6-luna",
+      "created": 1790131637,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000100",
+        "completion": "0.000000500",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000010",
+        "input_cache_write": "0.000000125",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000000200",
+            "completion": "0.000000750",
+            "input_cache_read": "0.000000020",
+            "input_cache_write": "0.000000250"
+          }
+        ]
+      }
+    },
+    {
+      "id": "openai/gpt-6-sol",
+      "created": 1790131423,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000010000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000200",
+        "input_cache_write": "0.000002500",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000004000",
+            "completion": "0.000015000",
+            "input_cache_read": "0.000000400",
+            "input_cache_write": "0.000005000"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xai/grok4.6",
+      "created": 1786735738,
+      "context_length": 2000000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000006000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000500",
+        "input_cache_write": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 200000,
+            "prompt": "0.000004000",
+            "completion": "0.000012000",
+            "input_cache_read": "0.000001000",
+            "input_cache_write": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xai/grok4.7",
+      "created": 1794353401,
+      "context_length": 500000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000006000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000500",
+        "input_cache_write": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 200000,
+            "prompt": "0.000004000",
+            "completion": "0.000012000",
+            "input_cache_read": "0.000001000",
+            "input_cache_write": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Flash",
+      "created": 1790624381,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000140",
+        "completion": "0.000000280",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000003",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "XiaomiMiMo/MiMo-V2.6-Pro",
+      "created": 1790366204,
+      "context_length": 1050000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000435",
+        "completion": "0.000000870",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000004",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M2.5",
+      "created": 1770929053,
+      "context_length": 196608,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000300",
+        "completion": "0.000001200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000030",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "created": 1791493351,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000150",
+        "completion": "0.000000600",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000015",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "MiniMaxAI/MiniMax-M4",
+      "created": 1796702478,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000800",
+        "completion": "0.000003100",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000050",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "created": 1792988497,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000002000",
+        "completion": "0.000010000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000200",
+        "input_cache_write": "0.000002000",
+        "input_cache_write_1h": "0.000004000"
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "created": 1780363490,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000800",
+        "completion": "0.000002600",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000100",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "zai-org/GLM-4.7-FP8",
+      "created": 1768988352,
+      "context_length": 202752,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000600",
+        "completion": "0.000002200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000110",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.5-122B-A10B",
+      "created": 1772688133,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000400",
+        "completion": "0.000003200",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.5-27B",
+      "created": 1772676884,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000300",
+        "completion": "0.000002400",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.5-35B-A3B",
+      "created": 1772688290,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000250",
+        "completion": "0.000002000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.5-397B-A17B",
+      "created": 1772688516,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000600",
+        "completion": "0.000003600",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.6-35B-A3B",
+      "created": 1779308132,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000248",
+        "completion": "0.000001485",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.6-Plus",
+      "created": 1776197821,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000500",
+        "completion": "0.000003000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.6-Plus-2026-04-02",
+      "created": 1776198159,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000500",
+        "completion": "0.000003000",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.8-Flash",
+      "created": 1787773446,
+      "context_length": 1048575,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000160",
+        "completion": "0.000000470",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000016",
+        "input_cache_write": "0.000000200"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3.8-Max-0902",
+      "created": 1788907156,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001650",
+        "completion": "0.000004951",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000206",
+        "input_cache_write": "0.000002063"
+      }
+    },
+    {
+      "id": "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
+      "created": 1768878907,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000350",
+        "completion": "0.000001400",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000070",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "gmicloud/Ripple-65B-Preview"
+    },
+    {
+      "id": "stepfun-ai/Step-5-Preview",
+      "created": 1792190605,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001000",
+        "completion": "0.000002700",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000100",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "tencent/hy3-preview",
+      "created": 1778527491,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000180",
+        "completion": "0.000000600",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000060",
+        "input_cache_write": "0",
+        "overrides": [
+          {
+            "min_prompt_tokens": 16384,
+            "prompt": "0.000000240",
+            "completion": "0.000000960",
+            "input_cache_read": "0.000000090",
+            "input_cache_write": "0"
+          },
+          {
+            "min_prompt_tokens": 32768,
+            "prompt": "0.000000300",
+            "completion": "0.000001200",
+            "input_cache_read": "0.000000120",
+            "input_cache_write": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencent/hy4",
+      "created": 1793766548,
+      "context_length": 1000000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000042",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "created": 1795137067,
+      "context_length": 1000000,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000070",
+        "completion": "0.000000281",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000003",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "tencent/hy4-preview",
+      "created": 1787862483,
+      "context_length": 262144,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000042",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "zai-org/GLM-5.3",
+      "created": 1786739396,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001400",
+        "completion": "0.000004400",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000260",
+        "input_cache_write": "0"
+      }
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "created": 1796256824,
+      "context_length": 1048576,
+      "owned_by": "GMI Cloud",
+      "pricing": {
+        "prompt": "0.000001400",
+        "completion": "0.000004400",
+        "request": "0",
+        "image": "0",
+        "input_cache_read": "0.000000260",
+        "input_cache_write": "0"
+      }
+    }
+  ],
+  "count": 72,
+  "key_printed": false
+}

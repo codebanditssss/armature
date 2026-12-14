@@ -1,0 +1,28 @@
+{
+  "authenticated_catalog_http_status": 200,
+  "catalog_model_count": 72,
+  "requested_model": "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
+  "response_model": null,
+  "route_status": "not verified healthy: semantic request HTTP 400; cause unknown; error-code/parameter fields absent",
+  "paid_attempts_this_retry": 1,
+  "actual_usage_reported": false,
+  "full_context_length": 262144,
+  "catalog_pricing_per_token": {
+    "prompt": "0.000000350",
+    "completion": "0.000001400",
+    "request": "0",
+    "image": "0",
+    "input_cache_read": "0.000000070",
+    "input_cache_write": "0"
+  },
+  "new_full_hold_usd": "0.367001600",
+  "carried_known_catalog_estimate_usd": "0.06395",
+  "carried_unknown_hold_usd": "15.75",
+  "guarded_budget_state_usd": "16.180951600",
+  "guarded_phase_cap_usd": "25",
+  "guarded_headroom_usd": "8.819048400",
+  "historical_unguarded_failed_calls": "unquantified; invoice unknown; excluded from guarded phase",
+  "invoice_verified": false,
+  "automatic_retries": 0,
+  "next_owner": "parent only after copying authoritative runtime ledger; child makes no further paid calls"
+}

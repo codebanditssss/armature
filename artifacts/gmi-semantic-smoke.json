@@ -1,0 +1,274 @@
+{
+  "kind": "real gmi-model extraction + genuine SelfGraph/HydraDB; synthetic engineering text only",
+  "benchmark_examples": 0,
+  "input_text": "SYNTHETIC ENGINEERING FIXTURE; this is not a real clinical trial. In this invented randomized study, Alpha compared with Beta significantly decreased score at week 2. Alpha compared with Gamma showed no significant difference in score at week 2. This example does not establish any clinical benefit or equivalence.",
+  "records": [
+    {
+      "intervention": {
+        "name": "Alpha",
+        "source": {
+          "quote": "Alpha compared with Beta",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 101,
+          "end": 125,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "comparator": {
+        "name": "Beta",
+        "source": {
+          "quote": "Alpha compared with Beta",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 101,
+          "end": 125,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "outcome": {
+        "name": "score",
+        "source": {
+          "quote": "Alpha compared with Beta significantly decreased score",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 101,
+          "end": 155,
+          "quote": "Alpha compared with Beta significantly decreased score"
+        }
+      },
+      "reported_direction": "significantly decreased",
+      "source": {
+        "quote": "In this invented randomized study, Alpha compared with Beta significantly decreased score at week 2.",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "timepoint",
+          "value": "week 2",
+          "source": {
+            "quote": "week 2",
+            "occurrence": 0
+          },
+          "citation": {
+            "docid": "synthetic-local",
+            "start": 159,
+            "end": 165,
+            "quote": "week 2"
+          }
+        }
+      ],
+      "citation": {
+        "docid": "synthetic-local",
+        "start": 66,
+        "end": 166,
+        "quote": "In this invented randomized study, Alpha compared with Beta significantly decreased score at week 2."
+      },
+      "docid": "synthetic-local",
+      "source_sha256": "9c1f3f3ee34a03c7af1540996b80b3f4a67bb1b63056a837ecf3d57e2eb85e59",
+      "id": "finding:836e1f8e3b79b537e03e00918b2eaed3"
+    },
+    {
+      "intervention": {
+        "name": "Alpha",
+        "source": {
+          "quote": "Alpha compared with Gamma",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 167,
+          "end": 192,
+          "quote": "Alpha compared with Gamma"
+        }
+      },
+      "comparator": {
+        "name": "Gamma",
+        "source": {
+          "quote": "Alpha compared with Gamma",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 167,
+          "end": 192,
+          "quote": "Alpha compared with Gamma"
+        }
+      },
+      "outcome": {
+        "name": "score",
+        "source": {
+          "quote": "Alpha compared with Gamma showed no significant difference in score",
+          "occurrence": 0
+        },
+        "citation": {
+          "docid": "synthetic-local",
+          "start": 167,
+          "end": 234,
+          "quote": "Alpha compared with Gamma showed no significant difference in score"
+        }
+      },
+      "reported_direction": "no significant difference",
+      "source": {
+        "quote": "Alpha compared with Gamma showed no significant difference in score at week 2.",
+        "occurrence": 0
+      },
+      "qualifiers": [
+        {
+          "kind": "timepoint",
+          "value": "week 2",
+          "source": {
+            "quote": "week 2",
+            "occurrence": 1
+          },
+          "citation": {
+            "docid": "synthetic-local",
+            "start": 238,
+            "end": 244,
+            "quote": "week 2"
+          }
+        }
+      ],
+      "citation": {
+        "docid": "synthetic-local",
+        "start": 167,
+        "end": 245,
+        "quote": "Alpha compared with Gamma showed no significant difference in score at week 2."
+      },
+      "docid": "synthetic-local",
+      "source_sha256": "9c1f3f3ee34a03c7af1540996b80b3f4a67bb1b63056a837ecf3d57e2eb85e59",
+      "id": "finding:f7b4dba16aee383b5bfb8860f053b18c"
+    }
+  ],
+  "insert": {
+    "source_version": "sv:3975ffbc5cc6e6f9aaa1202d",
+    "entities": 12,
+    "relations": 10,
+    "warnings": []
+  },
+  "beta_query_records": [
+    {
+      "citation": {
+        "docid": "synthetic-local",
+        "end": 166,
+        "quote": "In this invented randomized study, Alpha compared with Beta significantly decreased score at week 2.",
+        "start": 66
+      },
+      "comparator": {
+        "citation": {
+          "docid": "synthetic-local",
+          "end": 125,
+          "quote": "Alpha compared with Beta",
+          "start": 101
+        },
+        "name": "Beta",
+        "source": {
+          "occurrence": 0,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "docid": "synthetic-local",
+      "id": "finding:836e1f8e3b79b537e03e00918b2eaed3",
+      "intervention": {
+        "citation": {
+          "docid": "synthetic-local",
+          "end": 125,
+          "quote": "Alpha compared with Beta",
+          "start": 101
+        },
+        "name": "Alpha",
+        "source": {
+          "occurrence": 0,
+          "quote": "Alpha compared with Beta"
+        }
+      },
+      "outcome": {
+        "citation": {
+          "docid": "synthetic-local",
+          "end": 155,
+          "quote": "Alpha compared with Beta significantly decreased score",
+          "start": 101
+        },
+        "name": "score",
+        "source": {
+          "occurrence": 0,
+          "quote": "Alpha compared with Beta significantly decreased score"
+        }
+      },
+      "qualifiers": [
+        {
+          "citation": {
+            "docid": "synthetic-local",
+            "end": 165,
+            "quote": "week 2",
+            "start": 159
+          },
+          "kind": "timepoint",
+          "source": {
+            "occurrence": 0,
+            "quote": "week 2"
+          },
+          "value": "week 2"
+        }
+      ],
+      "reported_direction": "significantly decreased",
+      "source": {
+        "occurrence": 0,
+        "quote": "In this invented randomized study, Alpha compared with Beta significantly decreased score at week 2."
+      },
+      "source_sha256": "9c1f3f3ee34a03c7af1540996b80b3f4a67bb1b63056a837ecf3d57e2eb85e59"
+    }
+  ],
+  "native_paths": [
+    {
+      "finding": "finding:836e1f8e3b79b537e03e00918b2eaed3",
+      "comparison": "comparison:8dcbd1d93927b9370fd0417d8952d15d",
+      "role": "comparator:41636b3b65041338119815b215e6f23e",
+      "comparison_edge": "relation:5f0fe9e7313ecacc2bd4e03d",
+      "role_edge": "relation:cabbefa4008cb1e9946e600a"
+    }
+  ],
+  "provider_calls": [
+    {
+      "stage": "extraction",
+      "model": "openai/gpt-6.2-sol",
+      "request_number": 1,
+      "estimated_input_tokens": 805,
+      "usage": {
+        "prompt_tokens": 5845,
+        "completion_tokens": 986,
+        "total_tokens": 6831,
+        "prompt_tokens_details": {
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 550
+        }
+      },
+      "cost_usd": 0.02155,
+      "status": "ok",
+      "seconds": 23.75902258200017,
+      "response_model": "gpt-6.2-sol",
+      "system_fingerprint": null,
+      "origin": "gmi",
+      "cost_basis": "catalog rates x reported usage; invoice unverified",
+      "cached_input_tokens": null,
+      "cache_status": "unknown",
+      "uncached_catalog_estimate_usd": 0.02155,
+      "cache_adjusted_catalog_estimate_usd": null,
+      "external_api_cost_usd": 0.02155
+    }
+  ],
+  "external_api_catalog_estimate_usd": 0.02155,
+  "machine_compute_cost_usd": null,
+  "invoice_cost_verified": false
+}

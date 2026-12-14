@@ -1,0 +1,139 @@
+{
+  "mode": "real local model article extraction and genuine native storage diagnostic; not a benchmark quality win",
+  "annotation_id": "3633",
+  "docid": "2194675",
+  "source_sha256": "2a947e0da9ad3cc27aec9c9395abaeaffafb57fe18d40464c381f3baf920574d",
+  "model_pins": {
+    "runtime": {
+      "tag": "b12977",
+      "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "license": "MIT",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz",
+      "sha256": "59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b",
+      "bytes": 23770604
+    },
+    "chat": {
+      "repo": "Qwen/Qwen3-14B-GGUF",
+      "revision": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+      "file": "Qwen3-14B-Q8_0.gguf",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-14B-GGUF/resolve/530227a7d994db8eca5ab5ced2fb692b614357fd/Qwen3-14B-Q8_0.gguf",
+      "sha256": "a0dfe649137410b7d82f06a209240508e218f32f5b6fd81b69d6932160cfcd9d",
+      "bytes": 15698533728
+    },
+    "embedding": {
+      "repo": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+      "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+      "file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF/resolve/370f27d7550e0def9b39c1f16d3fbaa13aa67728/Qwen3-Embedding-0.6B-Q8_0.gguf",
+      "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+      "bytes": 639150592
+    }
+  },
+  "prompt_sha256": "f0e191e7ea4cd1d3251d60ce0431efdb60d8e02907acb2b8a565a4b6f1d4a8a4",
+  "source_calls": 6,
+  "source_calls_usage": [
+    {
+      "seconds": 409.93419290899965,
+      "usage": {
+        "completion_tokens": 831,
+        "prompt_tokens": 3150,
+        "total_tokens": 3981,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "seconds": 646.468069515,
+      "usage": {
+        "completion_tokens": 1729,
+        "prompt_tokens": 2942,
+        "total_tokens": 4671,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "seconds": 367.9384267690002,
+      "usage": {
+        "completion_tokens": 715,
+        "prompt_tokens": 3043,
+        "total_tokens": 3758,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "seconds": 413.4371948090011,
+      "usage": {
+        "completion_tokens": 932,
+        "prompt_tokens": 3269,
+        "total_tokens": 4201,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "seconds": 110.72253575399918,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 2902,
+        "total_tokens": 2909,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "seconds": 134.8845132610004,
+      "usage": {
+        "completion_tokens": 7,
+        "prompt_tokens": 2360,
+        "total_tokens": 2367,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "all_article_chunks_completed": true,
+  "findings": 30,
+  "entities": 161,
+  "relations": 131,
+  "exact_citation_fields_checked": 131,
+  "native_role_records": 90,
+  "native_role_bytes_equal_flat": true,
+  "native_paths": [
+    {
+      "finding": "finding:c970c7ffbdff3228302c02c6b960514f",
+      "comparison": "comparison:3f14164266859a51020fd592942e2743",
+      "role": "intervention:0aa4e88a77c42b0974e31c7d59e73ca4",
+      "comparison_edge": "relation:e211fcfd6e9c8f0ed8013dd0",
+      "role_edge": "relation:b61699bb23f80d7f3a88dcfc"
+    }
+  ],
+  "selection": "first persisted record of first predeclared train article, not outcome-selected",
+  "first_finding": {
+    "intervention": "PS-FO",
+    "comparator": "PS-SO",
+    "outcome": "fasting and postprandial triglyceride concentrations",
+    "reported_direction": "significantly decreased",
+    "citation": {
+      "docid": "2194675",
+      "start": 1533,
+      "end": 1687,
+      "quote_sha256": "effa1ee3051b94714abe99c19870879cd52f0a289b7863a6bc655229c24fc358"
+    }
+  },
+  "limits": [
+    "Original graph benchmark arm failed TransientError before answer; fresh native read is a separately labeled diagnostic, not a scored retry",
+    "Exact coordinates and native paths do not establish clinical entailment",
+    "Narrow developer inspection still found a retinol/comparator respectively misbinding in another extracted record",
+    "Not a domain-reviewed clinical audit; no validation inference or performance claim"
+  ]
+}

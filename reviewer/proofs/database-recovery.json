@@ -1,0 +1,40 @@
+{
+  "failure": "HydraDB 0.5.0 LocalFileSystem PutMode::Update unsupported on expired writer-lease takeover after forced container replacement",
+  "upstream_issue": "https://github.com/hydra-db/hydradb/issues/318",
+  "upstream_fix_commit": "83694cfa02731727c59b3a7b2fd1bbff67b676b5",
+  "failed_browser_save_http_status": 503,
+  "failed_save_published": false,
+  "row_revisions_after_failure": {
+    "row-001": 2,
+    "row-002": 0,
+    "row-003": 2
+  },
+  "published_history_events_after_failure": 4,
+  "failing_regression_attempt": {
+    "failed": 2,
+    "passed": 19
+  },
+  "recovery_status": "Verified: exact migration, clean restart, unclean restart, source/review persistence and 21 passing post-crash workflow/accounting tests",
+  "original_volume_will_be_retained": true,
+  "benchmark_code_or_seals_changed": false,
+  "migration_preserved_all_review_state": true,
+  "original_volume_retained": true,
+  "post_unclean_restart_review_state_unchanged": true,
+  "post_unclean_restart_tests": {
+    "passed": 21,
+    "failed": 0
+  },
+  "initial_immediate_post_crash_test": {
+    "failed": 2,
+    "passed": 19,
+    "cause": "Writer lease still valid after SIGKILL; HTTP ready did not imply write-ready"
+  },
+  "startup_gate": "Bounded idempotent operational write probe, outside clinical records; waits for writer availability before starting API",
+  "unclean_restart_lease_duration_seconds": 30,
+  "core_unit_tests": {
+    "passed": 458,
+    "deselected_integration": 7
+  },
+  "official_source_compile_wall_seconds": 507.3,
+  "original_benchmark_volume_retained_stopped": true
+}

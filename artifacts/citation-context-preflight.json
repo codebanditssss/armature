@@ -1,0 +1,90 @@
+{
+  "all_full_documents_fit": true,
+  "ceiling": 20000,
+  "rows": [
+    {
+      "split": "train",
+      "id": "3633",
+      "context_tokens": 11533,
+      "citable_units": 169
+    },
+    {
+      "split": "train",
+      "id": "8554",
+      "context_tokens": 13663,
+      "citable_units": 207
+    },
+    {
+      "split": "val",
+      "id": "5848",
+      "context_tokens": 9110,
+      "citable_units": 147
+    },
+    {
+      "split": "val",
+      "id": "4076",
+      "context_tokens": 6576,
+      "citable_units": 91
+    },
+    {
+      "split": "val",
+      "id": "6167",
+      "context_tokens": 10701,
+      "citable_units": 129
+    },
+    {
+      "split": "val",
+      "id": "6955",
+      "context_tokens": 5614,
+      "citable_units": 91
+    },
+    {
+      "split": "val",
+      "id": "4541",
+      "context_tokens": 15491,
+      "citable_units": 207
+    },
+    {
+      "split": "val",
+      "id": "2379",
+      "context_tokens": 10038,
+      "citable_units": 125
+    },
+    {
+      "split": "val",
+      "id": "4539",
+      "context_tokens": 15492,
+      "citable_units": 207
+    },
+    {
+      "split": "val",
+      "id": "5728",
+      "context_tokens": 4725,
+      "citable_units": 91
+    },
+    {
+      "split": "val",
+      "id": "4009",
+      "context_tokens": 7404,
+      "citable_units": 138
+    },
+    {
+      "split": "val",
+      "id": "6572",
+      "context_tokens": 8433,
+      "citable_units": 104
+    },
+    {
+      "split": "val",
+      "id": "6598",
+      "context_tokens": 14565,
+      "citable_units": 219
+    },
+    {
+      "split": "val",
+      "id": "9686",
+      "context_tokens": 7503,
+      "citable_units": 108
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "mode": "real fresh local extraction through app text import, CC BY2.0 abstract excerpt",
+  "job": {
+    "id": "a21e1dc14feb45f7af18aae77e3f1a6b",
+    "status": "complete",
+    "message": "Real local extraction completed. All findings remain unverified drafts.",
+    "title": "Jones et al.2007 \u2014 permitted abstract excerpt (fresh local example)",
+    "source_calls": 1,
+    "usage": {
+      "requests": 1,
+      "tokens": {
+        "completion_tokens": 1592,
+        "prompt_tokens": 1674,
+        "total_tokens": 3266
+      },
+      "cost_usd": null,
+      "usage_complete": true,
+      "external_api_cost_usd": 0.0,
+      "model_request_wall_seconds": 307.7228640930043,
+      "machine_compute_cost_usd": null,
+      "uncached_catalog_estimate_usd": 0.0
+    },
+    "source_complete": true
+  },
+  "no_benchmark_score": true,
+  "clinical_validity": false,
+  "external_api_spend_usd": 0,
+  "machine_compute_cost_usd": null
+}

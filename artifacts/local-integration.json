@@ -1,0 +1,32 @@
+{
+  "kind": "synthetic fixture protocol/storage test, NOT semantic extraction",
+  "insert": {
+    "source_version": "sv:8d1243fce944a93fc3425b81",
+    "entities": 10,
+    "relations": 8,
+    "warnings": []
+  },
+  "beta_paths": [
+    {
+      "finding": "finding:4d07f381fa0af64235987a5359b997de",
+      "comparison": "comparison:50f22ea111a678488c3862080e79f949",
+      "role": "comparator:9474d5f1d416ba5e3d82c114aa999ef6",
+      "comparison_edge": "relation:8d9cab0cc4100e9ce5ab30ca",
+      "role_edge": "relation:b20015282eebc96a66609f40"
+    }
+  ],
+  "gamma_paths": [
+    {
+      "finding": "finding:43fa5ab37b67219e700d473fd51b2304",
+      "comparison": "comparison:fac0fa94b6c45afb0f4da3f4eb83a84a",
+      "role": "comparator:41b51a79463f76e147e126319d34a6c6",
+      "comparison_edge": "relation:ebda873f3656a447cf5f2f4b",
+      "role_edge": "relation:e06ee372825663f9c6fce24e"
+    }
+  ],
+  "source_versions": [
+    "sv:8d1243fce944a93fc3425b81"
+  ],
+  "inference_calls": 0,
+  "benchmark_examples": 0
+}

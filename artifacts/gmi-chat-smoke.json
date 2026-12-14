@@ -1,0 +1,35 @@
+{
+  "diagnostic": "synthetic-only GMI chat capability, not benchmark",
+  "requested_model": "openai/gpt-6.2-sol",
+  "returned_model": "gpt-6.2-sol",
+  "system_fingerprint": null,
+  "usage": {
+    "prompt_tokens": 5115,
+    "completion_tokens": 274,
+    "total_tokens": 5389,
+    "prompt_tokens_details": {
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 227
+    }
+  },
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"intervention\": \"Alpha\",\n  \"comparator\": \"Beta\",\n  \"outcome\": \"score at week2\",\n  \"reported_direction\": \"decreased\"\n}"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "seconds": 7.922458735999953,
+  "catalog_base_rate_estimate_usd": 0.012969999999999999,
+  "invoice_cost_verified": false,
+  "exact_immutable_snapshot_verified": false
+}

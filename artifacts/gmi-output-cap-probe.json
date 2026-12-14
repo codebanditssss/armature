@@ -1,0 +1,26 @@
+{
+  "status": "ok",
+  "requested_cap": 64,
+  "usage": {
+    "prompt_tokens": 5094,
+    "completion_tokens": 2652,
+    "total_tokens": 7746,
+    "prompt_tokens_details": {
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2627
+    }
+  },
+  "finish_reasons": [
+    "stop"
+  ],
+  "seconds": 56.01648201600028,
+  "content_present": [
+    true
+  ],
+  "returned_model": "gpt-6.2-sol"
+}

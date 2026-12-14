@@ -1,0 +1,52 @@
+{
+  "frozen_code_files": 14,
+  "all_core_hashes_unchanged": true,
+  "config_and_pilot_unchanged": true,
+  "validation_freeze_sha256": "aa3dbff952393f807bd4fa622eb62d8101f328bb696b20304d33de4e261d6f4f",
+  "sealed_validation_shards": [
+    {
+      "shard": 0,
+      "seal_sha256": "729ee024ab83121237e710caff63312fbb12da3a937ce86dbbf24c37d2135d4d",
+      "sealed_file_count": 8
+    },
+    {
+      "shard": 1,
+      "seal_sha256": "aea8a844bdd7cffd59bf9612cf594e6f319c4e95bf48e1e8ba5eaf4c29d8f82e",
+      "sealed_file_count": 8
+    },
+    {
+      "shard": 2,
+      "seal_sha256": "fa1a27d0ca34940ff4b94a05daf62025ed02d3e47ff778c034b9b7a29565e329",
+      "sealed_file_count": 8
+    },
+    {
+      "shard": 3,
+      "seal_sha256": "697838d41d41612256496dfb791945d07a1964f1a9fc9093391accb6f1680cbc",
+      "sealed_file_count": 8
+    },
+    {
+      "shard": 4,
+      "seal_sha256": "98bb592d302e404714e1fcc6037d228f3eafb821a4192c5cbd5bf537ba9e1530",
+      "sealed_file_count": 8
+    },
+    {
+      "shard": 5,
+      "seal_sha256": "bc84eb8e0e67234c2a0e11dce5bee96bdb88f38d6b5531699223607a138b871a",
+      "sealed_file_count": 8
+    },
+    {
+      "shard": 6,
+      "seal_sha256": "ae61843e8dc90beeb4f49d7e9df132aaccc3d2830a444f624106cae60dbd4db5",
+      "sealed_file_count": 8
+    },
+    {
+      "shard": 7,
+      "seal_sha256": "fbed85f30a7fba36bc030e297241a9d0bc59a351d5d8784a0387cb79c9f5fba0",
+      "sealed_file_count": 8
+    }
+  ],
+  "ninth_shard_incomplete_preserved": true,
+  "partial_comparative_score_computed": false,
+  "gmi_ledger_sha256": "b262fa3b5585c19c34da26bd4db703d4b234b12f11c53025597ca189dedc3f1d",
+  "guarded_budget_state_usd": "16.180951600"
+}

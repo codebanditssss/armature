@@ -1,0 +1,254 @@
+{
+  "mode": "frozen before first validation inference; local-only12-shard execution; no interim scoring or tuning",
+  "pilot_file_sha256": "6bfc2a2c2a1da406abe2b5120f2435993ea28e2d70819bbb9eed89c397c006d1",
+  "pilot": {
+    "annotation_id_hashes": {
+      "2379": "011ba6714bb62f0bcf6c1936dd54dc1b92673639579e0743443bc0947df19c89",
+      "4009": "019209346a558b1c8b5baf5de9361fd4bc1005639927025e404b2fc49fe0a9d4",
+      "4076": "007d45c89dfb5b1a7436620f9a146a9042eb6cbe23dda547da5dee1a56c941da",
+      "4539": "012b946b1029081bf55269ca19023e0846525dac80a888fdedfad708c723dbfd",
+      "4541": "00f7f5c26f42ca17edf82c887506be0b504abb777a51c52b17c923b810ea992a",
+      "5728": "015dd044ee9f809cdf83b19270e5eca74ece7684050fc3eb545b7734cbbff52f",
+      "5848": "000c15d0ea8224c9649c9adee30c3030ee769b2b5f6d6594f94d446adf60396b",
+      "6167": "00a34678bbaf68b3fbe2a3b4deb75ec6c5cd37141d6ff4855943ab5a8f8c9d39",
+      "6572": "01df2f8f80a112a3a266c4ef4222a6268d313373d9653de7f8563880c69506c0",
+      "6598": "01f41d718fd7622adf53c7c6d69af143a231a563ed60a23513b20ae6a43dbdad",
+      "6955": "00f6cfcec1e0f13c961e506d8cdf168bf3695e6ee8d18f6cee138acba11e3fb5",
+      "9686": "02006319c292b2880b56de90a7e8a1751713baae6cf9762a1ac8b216a50192e7"
+    },
+    "annotation_ids": [
+      "5848",
+      "4076",
+      "6167",
+      "6955",
+      "4541",
+      "2379",
+      "4539",
+      "5728",
+      "4009",
+      "6572",
+      "6598",
+      "9686"
+    ],
+    "archive_sha256": "6b748f359d745df79f05e0ed4edf57c19279955126c3b603cb46dc23d36e0555",
+    "limit": 12,
+    "population_size": 972,
+    "schema_version": 1,
+    "selection": "ascending sha256(utf8(annotation_id)), then annotation_id",
+    "split": "val",
+    "split_sha256": "7fe099b3ed7a82c1e523597e902d15c7858b79c65f0ac0ffba5170b8768a7408"
+  },
+  "config": {
+    "provider": "local",
+    "citation_style": "source_ids",
+    "classification_metric": "label_and_grounded",
+    "require_role_control_byte_parity": true,
+    "split": "val",
+    "limit": 12,
+    "arms": [
+      "dense",
+      "hybrid",
+      "full",
+      "flat",
+      "flat_roles",
+      "graph"
+    ],
+    "answer_model": "armature-qwen3-14b-q8",
+    "extraction_model": "armature-qwen3-14b-q8",
+    "rerank_model": "armature-qwen3-14b-q8",
+    "embedding_model": "armature-qwen3-embedding-0.6b-q8",
+    "local_chat_url": "http://127.0.0.1:18080/v1",
+    "local_embedding_url": "http://127.0.0.1:18081/v1",
+    "local_model_pins": "configs/local-models.json",
+    "model_revision_evidence": "Official Qwen GGUF commits and file SHA256 in configs/local-models.json; llama.cpp b12977 commit1579b02545274244eb159d204218d8dfab37baf0",
+    "pricing_evidence": "Local CPU inference: zero external API spend; monetary machine compute cost unknown, measured wall time reported separately",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "sampling_top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "seed": 20261214,
+    "max_input_tokens": 24000,
+    "extraction_chunk_tokens": 1500,
+    "extraction_citations": "source_ids",
+    "extraction_overlap_sentences": 1,
+    "extraction_output_tokens": 8192,
+    "embedding_max_tokens": 8000,
+    "max_output_tokens": 8192,
+    "answer_output_tokens": 1200,
+    "context_tokens": 20000,
+    "chunk_tokens": 400,
+    "overlap_sentences": 1,
+    "role_seeds": 12,
+    "top_k": 12,
+    "rerank_candidates": 24,
+    "neighbor_radius": 1,
+    "max_requests": 20000,
+    "max_spend_usd": 0,
+    "timeout_seconds": 10800,
+    "rates_usd_per_million": {}
+  },
+  "config_sha256": "f21785f457c1cbfdc0d9ae49cb6e26a352131703b69d1407724b8bdb16f3e6f1",
+  "config_file_sha256": "fbec10324a7512645876764afe9970988b505cb7d406f824611d84dc4b4a0c8e",
+  "model_pins": {
+    "runtime": {
+      "tag": "b12977",
+      "commit": "1579b02545274244eb159d204218d8dfab37baf0",
+      "license": "MIT",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz",
+      "sha256": "59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b",
+      "bytes": 23770604
+    },
+    "chat": {
+      "repo": "Qwen/Qwen3-14B-GGUF",
+      "revision": "530227a7d994db8eca5ab5ced2fb692b614357fd",
+      "file": "Qwen3-14B-Q8_0.gguf",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-14B-GGUF/resolve/530227a7d994db8eca5ab5ced2fb692b614357fd/Qwen3-14B-Q8_0.gguf",
+      "sha256": "a0dfe649137410b7d82f06a209240508e218f32f5b6fd81b69d6932160cfcd9d",
+      "bytes": 15698533728
+    },
+    "embedding": {
+      "repo": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+      "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+      "file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF/resolve/370f27d7550e0def9b39c1f16d3fbaa13aa67728/Qwen3-Embedding-0.6B-Q8_0.gguf",
+      "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+      "bytes": 639150592
+    }
+  },
+  "reverified_model_files": {
+    "runtime": {
+      "bytes": 23770604,
+      "sha256": "59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b"
+    },
+    "chat": {
+      "bytes": 15698533728,
+      "sha256": "a0dfe649137410b7d82f06a209240508e218f32f5b6fd81b69d6932160cfcd9d"
+    },
+    "embedding": {
+      "bytes": 639150592,
+      "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439"
+    }
+  },
+  "code_hashes": {
+    "__init__.py": "670179f7b9b1d608a734b67b0f30df7dbb20102c74762b152b3e91afc65f5d37",
+    "retrieval.py": "453482c9ec35ca6f760b9179efa6dddac24ac8d11a3305e087330d7e1c1e441e",
+    "data.py": "ab8805ae7de41e41ef5d3d85387df12ad8d506d2fd8a4af867564bcb1530432c",
+    "scoring.py": "8270380b11ee648f2bf7c0476e80d816c2a5074026d8e61d71fea9d1ee0d323c",
+    "graph.py": "2b82892c1b753b1fd640975b25fc0e5adfd96ef3b8361f53b92c23d932f46e22",
+    "runner.py": "adb6533ca24a0f706d41274b662c1561e728a295d7787b4490da554c65a0dece",
+    "provider.py": "40755cf43d453e5303f2b62aebecf83bd4e79c2f61a8c00a010f370d9828fe7f",
+    "extraction.py": "f01cfb5049c39ef9905a738f0284fd035ba738fdd55262668722d5a064342cf8",
+    "contracts.py": "7b0ba37e2346d0a618619fe62b4252e12f0022e3569e7246a768abeebcfd7589",
+    "citation_packets.py": "884ef64483125ce48a82e7355bba49e60fdd7ca64281fb0c36f7c863b3a81a0e",
+    "gmi.py": "b06d1c16292c810bec3e72e84104e91911f4afa49cb5c68ade4f3eec09640e9a",
+    "local.py": "046d9e5d0e3499264fc81c99724ccc875a53c97956306412bf5e4b898ca452f4",
+    "anchored_extraction.py": "4bd4ab69be66d2c1c378bc73c073f60c3eab09a45565c8d0822c5666d213fa8f",
+    "execution_shards.py": "2265ea4756a181f2418ab109539e86f2203ed45d7b9e1ee4bc8acd3e8010c1cb"
+  },
+  "prompt_hashes": {
+    "extraction": "f0e191e7ea4cd1d3251d60ce0431efdb60d8e02907acb2b8a565a4b6f1d4a8a4",
+    "answer": "e9cc3bf60829cba54b1b6bb2ba1236c05c82a1d154bec8bada1fb1b3f9828828",
+    "role_closure": "3e2fe0d8107ed6efc08b2aa7f5d376cf9dd13f432bbb1847d011a8108d05ffe2"
+  },
+  "schema_hashes": {
+    "extraction": "ecee8275759b067ce460da52fd6a20a8aeedaa8d4d940f7f763e2eac0dbe4cf2",
+    "answer": "aa5dc7022f17ad91169c55526069bb40df62cfcf745fb60d7c16a7f5fc44461c",
+    "reranking": "52e56de318585050a09929be26c52ee82670493ddf1805b5a52c26788f4fa18b"
+  },
+  "hardware": {
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.39",
+    "cpu_threads": 8,
+    "ram_bytes": 33681149952
+  },
+  "execution": {
+    "shard_count": 12,
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "selection": "original frozen pilot index modulo shard count",
+    "complete_union_required_before_scoring": true,
+    "hosted_calls_permitted": false
+  },
+  "full_context_preflight": [
+    {
+      "annotation_id": "5848",
+      "full_payload_tokens": 9109,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "4076",
+      "full_payload_tokens": 6575,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "6167",
+      "full_payload_tokens": 10700,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "6955",
+      "full_payload_tokens": 5613,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "4541",
+      "full_payload_tokens": 15490,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "2379",
+      "full_payload_tokens": 10037,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "4539",
+      "full_payload_tokens": 15491,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "5728",
+      "full_payload_tokens": 4724,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "4009",
+      "full_payload_tokens": 7403,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "6572",
+      "full_payload_tokens": 8432,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "6598",
+      "full_payload_tokens": 14564,
+      "all_characters_preserved": true
+    },
+    {
+      "annotation_id": "9686",
+      "full_payload_tokens": 7502,
+      "all_characters_preserved": true
+    }
+  ],
+  "limits": [
+    "Exploratory12-case/11-article pilot, not confirmatory clinical or leaderboard validation",
+    "Model semantics can be wrong despite exact coordinates",
+    "Graph and flat_roles inputs must be byte-identical; topology quality claim remains unearned",
+    "Measured per-arm latency sums cold components; environment startup, dataset verification/global ModelCase construction and scorer work are outside those component timers"
+  ]
+}

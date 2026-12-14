@@ -1,0 +1,10 @@
+{
+  "exit_code": 2,
+  "status": "blocked",
+  "reason": "Configure answer_model and pinned revision evidence before inference",
+  "inference_calls": 0,
+  "selected_split": "val",
+  "selected_examples": 12,
+  "prediction_file_created": false,
+  "summary_created": false
+}
