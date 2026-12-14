@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "armature-pov"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "selfgraph @ git+https://github.com/hydra-db/selfgraph.git@3b3025361b1e9800051a071817220ece74ab0b5b",
+  "numpy==2.5.5",
+  "tiktoken==0.14.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=9,<10"]
+
+[tool.setuptools.packages.find]
+include = ["armature*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: requires the pinned local HydraDB, never an LLM endpoint"]
