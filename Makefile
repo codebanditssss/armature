@@ -2,7 +2,7 @@ PYTHON := .venv/bin/python
 CONFIG ?= configs/gmi-pilot.json
 RUN ?=
 
-.PHONY: setup db-up db-down data eval score test integration
+.PHONY: setup db-up db-down data eval score test integration reviewer
 setup:
 	test -x $(PYTHON) || uv venv .venv
 	uv pip install --python $(PYTHON) -r requirements.lock -e ".[test]"

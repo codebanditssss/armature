@@ -25,7 +25,7 @@ make reviewer-setup
 
 Setup installs Python dependencies and builds an image from pinned official HydraDB source. The launcher starts or reuses the reviewer database, waits for read/write readiness, then serves the app on port 8010. Reviewing the saved article does not require local model files or an external model API.
 
-Use the Python launcher directly. `make reviewer` currently resolves to the existing `reviewer/` directory rather than executing the launch recipe.
+`make reviewer` invokes the same Python launcher.
 
 The database build and its pins are in [build_database.py](../reviewer/build_database.py) and [database.py](../reviewer/database.py); the Python SDK pin is in [pyproject.toml](../pyproject.toml). The reviewer uses a locally built, unmodified official upstream version with a local-store restart fix, not the original published 0.5.0 image.
 
