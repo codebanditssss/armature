@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Armature | Evidence review</title>
+<style>
+:root{--paper:#f5f5ef;--white:#fffefa;--ink:#1c2e3d;--muted:#64726e;--forest:#285446;--forest-dark:#193d32;--mint:#e9f0e8;--line:#dce1d7;--soft:#f0f1eb;--amber:#805c20;--amber-bg:#f8efda;--red:#964b3c;--red-bg:#fbede7;--radius:10px;--shadow:0 20px 80px #182b3b24}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}button,a,input,select,textarea,summary,[tabindex]:focus-visible{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #638b74}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}a{color:var(--forest);text-underline-offset:3px}p,h1,h2,h3,h4{margin:0}button,select,input,textarea{color:var(--ink)}[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip{position:absolute;left:16px;top:-80px;background:var(--white);z-index:20;padding:12px}.skip:focus{top:12px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;padding:16px 32px;border-bottom:1px solid var(--line);background:var(--white)}.brand{display:flex;align-items:center;gap:12px}.brand-mark{display:grid;place-items:center;width:37px;height:40px;border:1px solid var(--forest);background:var(--forest);color:white;font:28px/1 Georgia,serif;border-radius:3px}.brand-name{font-size:15px;font-weight:750;letter-spacing:.15em}.brand-note{color:var(--muted);font-size:11px;letter-spacing:.06em}.top-actions{display:flex;gap:12px;align-items:center;min-width:0}.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:40px;padding:9px 14px;border:1px solid var(--line);border-radius:6px;background:var(--white);font-size:12px;font-weight:650;line-height:1.35;text-decoration:none}.btn:hover:not(:disabled){background:var(--soft)}.btn.primary{background:var(--forest);border-color:var(--forest);color:white}.btn.primary:hover:not(:disabled){background:var(--forest-dark)}.btn.subtle{background:transparent}.btn.danger{color:var(--red)}.btn.small{min-height:32px;padding:6px 10px;font-size:11px}.icon{width:15px;height:15px;flex:none}.health{position:relative;font-size:11px;max-width:270px}.health summary{cursor:pointer;list-style:none;color:var(--muted);padding:8px}.health summary::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#8b938a;margin-right:7px}.health[open] .health-body{position:absolute;right:0;top:38px;width:290px;max-width:80vw;z-index:12;padding:16px;background:var(--white);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}.health-body p{margin:7px 0;color:var(--muted);overflow-wrap:anywhere}.health-body strong{display:block}
+.intro{padding:24px 32px 19px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:var(--forest);margin-bottom:6px}h1{font:35px/1.13 Georgia,"Times New Roman",serif;letter-spacing:-.035em}.intro-copy{margin-top:8px;color:var(--muted);font-size:12px}.intro-meta{text-align:right;max-width:470px}.badges{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border:1px solid var(--line);border-radius:4px;font-size:10px;font-weight:650;line-height:1.5;max-width:100%;overflow-wrap:anywhere}.badge.saved{background:var(--amber-bg);border-color:#e9daba;color:var(--amber)}.badge.pending,.badge.neutral{background:var(--soft);color:var(--muted)}.badge.accepted,.badge.corrected{background:var(--mint);border-color:#d2e1d1;color:var(--forest)}.badge.rejected,.badge.stale{background:var(--red-bg);border-color:#efd1c4;color:var(--red)}.safety{font-size:10px;color:var(--muted);margin-top:8px}.workspace-meta{padding:0 32px 13px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:11px;color:var(--muted)}.project-name{font-weight:650;color:var(--ink)}.notice{margin:0 32px 16px;padding:12px 15px;border:1px solid #dfcfaa;background:var(--amber-bg);border-radius:6px;font-size:12px;display:flex;align-items:center;justify-content:space-between;gap:12px}.notice.error{border-color:#e6c4b6;background:var(--red-bg);color:#713c30}.notice.success{background:var(--mint);border-color:#cdddc8;color:var(--forest)}.notice p{overflow-wrap:anywhere}
+.workspace{display:grid;grid-template-columns:238px minmax(300px,.95fr) minmax(340px,1.15fr);gap:18px;padding:0 32px 24px;align-items:start}.panel{min-width:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}.panel-head{padding:18px 18px 15px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.panel-head h2{font-size:13px;font-weight:700}.section-note{font-size:10px;color:var(--muted);margin-top:4px}.counter{display:inline-grid;place-items:center;background:var(--soft);min-width:24px;min-height:23px;padding:0 6px;border-radius:4px;font:11px/1.2 ui-monospace,SFMono-Regular,monospace;color:var(--muted)}.queue-tools{padding:13px;border-bottom:1px solid var(--line);display:grid;gap:9px}.search-wrap{position:relative}.search-wrap .icon{position:absolute;left:10px;top:11px;color:var(--muted)}.search-wrap input{padding-left:32px}.input{width:100%;min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:5px;background:white;font-size:12px;line-height:1.4}select.input{padding-right:28px}textarea.input{resize:vertical;min-height:90px}.queue-list{list-style:none;margin:0;padding:7px;max-height:calc(100vh - 411px);min-height:280px;overflow:auto}.row-button{width:100%;text-align:left;border:1px solid transparent;background:transparent;border-radius:6px;padding:13px 11px;margin:2px 0;display:block}.row-button:hover{background:var(--soft)}.row-button[aria-pressed=true]{background:#edf2e9;border-color:#d4dfcc;box-shadow:inset 3px 0 var(--forest)}.row-top{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:7px}.row-number{font:10px/1.4 ui-monospace,SFMono-Regular,monospace;color:var(--muted)}.row-title{display:block;font-size:12px;font-weight:650;line-height:1.5;overflow-wrap:anywhere}.row-outcome{display:block;color:var(--muted);font-size:11px;margin-top:5px;overflow-wrap:anywhere}.queue-footer{border-top:1px solid var(--line);padding:13px}.queue-footer .btn{width:100%}.empty{padding:28px 18px;color:var(--muted);font-size:12px;line-height:1.7}.empty strong{display:block;color:var(--ink);margin-bottom:5px;font-weight:600}.loading-dot{width:6px;height:6px;border-radius:50%;background:var(--forest);display:inline-block;margin-right:7px}.detail-scroll{max-height:calc(100vh - 288px);min-height:490px;overflow:auto}.detail-title{font:23px/1.25 Georgia,serif;overflow-wrap:anywhere}.detail-top{padding:20px 20px 17px;border-bottom:1px solid var(--line)}.detail-topline{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;overflow-wrap:anywhere}.muted{color:var(--muted)}.section{padding:18px 20px;border-bottom:1px solid var(--line)}.section:last-child{border-bottom:0}.section-title{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:13px}.section-title h3{font-size:11px;letter-spacing:.015em}.fields{display:grid;gap:11px;margin:0}.field-line{display:grid;grid-template-columns:88px minmax(0,1fr);gap:9px}.field-line dt{font-size:10px;color:var(--muted);padding-top:2px}.field-line dd{margin:0;font-size:12px;overflow-wrap:anywhere;line-height:1.6}.direction{color:var(--forest);font-weight:650}.original{margin-top:16px;border:1px solid var(--line);border-radius:5px;background:#f7f7f1;padding:10px 11px}.original summary{font-size:10px;color:var(--muted);cursor:pointer;font-weight:600}.original .fields{padding-top:13px}.original .field-line dd{font-size:11px}.actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-top:18px}.actions .btn{padding:9px 7px;min-width:0}.decision-note{color:var(--muted);font-size:10px;margin-top:9px;line-height:1.6}.candidate-list{display:grid;gap:8px}.candidate{display:block;width:100%;padding:12px;text-align:left;background:white;border:1px solid var(--line);border-radius:6px}.candidate:hover{border-color:#9eb2a0}.candidate[aria-pressed=true]{background:#f0f5ec;border-color:#91ad93}.candidate-top{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:5px}.candidate-label{font-size:11px;font-weight:650}.candidate-line{font-size:11px;color:var(--muted);display:block;overflow-wrap:anywhere;line-height:1.6}.finding-path{margin-top:13px;border-top:1px dashed var(--line);padding-top:13px}.path-item{padding:9px 0;border-bottom:1px solid var(--line)}.path-item:last-child{border:0}.path-item summary{font-size:10px;font-weight:600;cursor:pointer;overflow-wrap:anywhere}.path-chain{display:grid;gap:5px;margin:9px 0;font-size:10px;word-break:break-word}.path-chain span{padding:5px 7px;background:var(--soft);border-left:2px solid #a5baa3}.path-edge{color:var(--muted);font-size:9px;overflow-wrap:anywhere}.qualifiers{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}.tabs{display:flex;border-bottom:1px solid var(--line);padding:0 14px;gap:16px}.tab{border:0;border-bottom:2px solid transparent;background:transparent;padding:13px 4px;font-size:11px;color:var(--muted);font-weight:600}.tab[aria-selected=true]{color:var(--forest);border-color:var(--forest)}.tab-content{padding:17px 20px}.history-item,.draft-item{padding:13px 0;border-bottom:1px solid var(--line)}.history-item:first-child,.draft-item:first-child{padding-top:0}.history-item:last-child,.draft-item:last-child{border:0;padding-bottom:0}.history-heading{display:flex;align-items:center;justify-content:space-between;gap:9px;font-size:11px;font-weight:650}.history-meta{font-size:10px;color:var(--muted);margin-top:4px}.history-rationale{font-size:11px;margin-top:8px;white-space:pre-wrap;overflow-wrap:anywhere}.history-details{margin-top:8px;color:var(--muted);font-size:10px}.history-details summary{cursor:pointer}.history-details pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:10px;background:var(--soft);padding:9px;border-radius:4px}.draft-text{font-size:11px;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted);margin-top:7px}.tab-note{font-size:10px;color:var(--muted);line-height:1.6;margin-bottom:13px}
+.source-heading{min-width:0}.source-heading h2{font-family:Georgia,serif;font-weight:400;font-size:19px;line-height:1.4;overflow-wrap:anywhere}.source-meta{font-size:10px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}.source-toolbar{padding:11px 18px;border-bottom:1px solid var(--line);background:#f8f8f3;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:10px;color:var(--muted)}.paper{padding:23px 24px 28px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.9 Georgia,"Times New Roman",serif;color:#344337;max-height:calc(100vh - 465px);min-height:325px;overflow:auto;scroll-behavior:smooth;background:#fffefa}.paper mark{background:#eee1aa;color:#25362d;box-shadow:0 2px 0 #c5b26c;padding:2px 0;scroll-margin:80px}.citation-info{padding:13px 18px;border-top:1px solid var(--line);background:#f7f7f2;font-size:10px;color:var(--muted);line-height:1.7;overflow-wrap:anywhere}.citation-info strong{color:var(--ink);font-weight:650}.attribution{padding:13px 18px;border-top:1px solid var(--line);font-size:9px;color:var(--muted);line-height:1.7;overflow-wrap:anywhere}.source-error{margin:12px 15px;padding:9px 11px;background:var(--red-bg);color:var(--red);border:1px solid #edcdbf;border-radius:4px;font-size:11px}.footer{padding:0 32px 20px;display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:10px}.page-status{max-width:800px;overflow-wrap:anywhere}
+dialog{padding:0;border:1px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink);box-shadow:var(--shadow);width:min(620px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto}dialog::backdrop{background:#162b3cb3;backdrop-filter:blur(2px)}.modal-header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:23px 25px 18px;border-bottom:1px solid var(--line)}.modal-header h2{font:27px/1.2 Georgia,serif}.modal-header .section-note{font-size:11px;max-width:460px;line-height:1.7;margin-top:9px}.close{background:transparent;border:1px solid var(--line);border-radius:5px;width:31px;height:31px;flex:none;font-size:20px;line-height:1}.modal-body{padding:20px 25px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.form-field{display:flex;flex-direction:column;gap:6px;min-width:0}.form-field.full{grid-column:1/-1}.form-field label{font-size:11px;font-weight:650}.form-field small{font-size:10px;color:var(--muted);line-height:1.6}.input:read-only{background:var(--soft);color:#5f6e65}.revision-strip{padding:10px 12px;background:var(--soft);border-radius:4px;font-size:11px;margin-bottom:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.modal-footer{padding:16px 25px;border-top:1px solid var(--line);background:var(--white);position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.modal-footer .button-group{display:flex;gap:8px}.modal-footer small{font-size:10px;color:var(--muted)}.inline-error{padding:11px 12px;background:var(--red-bg);border:1px solid #e7c7b9;color:#7c4333;font-size:11px;border-radius:5px;margin-top:15px;white-space:pre-wrap;overflow-wrap:anywhere}.preview{margin-top:18px;padding:16px;border:1px solid #cbdac5;border-radius:6px;background:#eff4ea}.preview h3{font-size:12px;color:var(--forest);margin-bottom:8px}.preview p,.preview li{font-size:11px;line-height:1.7}.preview ul{padding-left:18px;margin:7px 0}.preview-note{font-size:10px!important;color:var(--muted);margin-top:10px}.conflict{margin-top:15px;padding:13px;border:1px solid #e0c58f;border-radius:5px;background:var(--amber-bg)}.conflict p{font-size:11px;margin-bottom:9px}.latest{margin-top:14px;padding:11px;border:1px solid var(--line);border-radius:4px;font-size:11px}.latest summary{cursor:pointer;font-weight:600}.latest .fields{margin-top:12px}.binding-tools{display:flex;justify-content:flex-end}.binding-tools .btn{margin-top:0}
+.candidate-list{max-height:270px;overflow:auto;padding:1px}
+.row-number,.footer>span{min-width:0;overflow-wrap:anywhere}
+.preview{scroll-margin-top:18px;scroll-margin-bottom:100px}
+.top-actions{flex-wrap:wrap;justify-content:flex-end}.check-label{display:flex;gap:10px;align-items:flex-start;font-size:11px;line-height:1.7;padding:12px;background:var(--amber-bg);border:1px solid #e9daba;border-radius:5px}.check-label input{width:17px;height:17px;flex:none;margin:2px 0 0;accent-color:var(--forest)}.warning-note{padding:10px 11px;background:var(--amber-bg);border-left:2px solid #b29452;font-size:10px;line-height:1.7;margin-top:9px;overflow-wrap:anywhere}.import-progress{border:1px solid #cbdac5;background:var(--mint);padding:16px;border-radius:6px;margin-top:16px}.import-progress h3{font-size:13px;margin-bottom:7px}.import-progress p{font-size:11px;margin-top:7px;line-height:1.7}.source-input{min-height:190px!important;font-family:ui-monospace,SFMono-Regular,monospace!important;font-size:11px!important}.import-banner{background:#edf1e8;border-color:#cbd8c4;color:var(--forest)}.count-line{display:flex;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted)}
+.recent-imports{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}.recent-imports h3{font-size:12px}.recent-job{padding:12px 0;border-bottom:1px solid var(--line)}.recent-job p{font-size:11px;overflow-wrap:anywhere;margin:5px 0}.recent-job .btn{margin-top:7px}
+@media(min-width:1600px){.workspace{grid-template-columns:270px minmax(370px,.9fr) minmax(440px,1.3fr);max-width:1800px;margin:auto}.paper{font-size:16px}}
+@media(max-width:1100px){.workspace{grid-template-columns:220px minmax(0,1fr)}.source-panel{grid-column:2}.queue{grid-row:1/3}.detail-scroll{max-height:none;min-height:0}.queue-list{max-height:590px}.paper{max-height:480px;min-height:300px}.intro{align-items:flex-start}.intro-meta{max-width:350px}.detail-title{font-size:25px}}
+@media(max-width:740px){.topbar{padding:14px 18px;gap:12px;flex-wrap:wrap}.top-actions{gap:5px;margin-left:auto}.health{max-width:150px}.health summary{font-size:10px;padding:4px}.top-actions>.btn{padding:7px 9px;min-height:34px}.brand-note{font-size:9px}.brand-name{font-size:13px}.brand-mark{width:30px;height:34px;font-size:25px}.intro{display:block;padding:22px 18px 16px}h1{font-size:32px}.intro-meta{text-align:left;max-width:none;margin-top:17px}.badges{justify-content:flex-start}.safety{font-size:10px}.workspace-meta{padding:0 18px 13px;align-items:flex-start;flex-direction:column;gap:4px}.workspace{display:flex;flex-direction:column;padding:0 14px 20px;gap:14px}.panel{width:100%}.queue-list{min-height:0;max-height:230px}.queue-tools{grid-template-columns:minmax(0,1fr) 125px;gap:8px}.queue-footer{padding:10px 13px}.panel-head{padding:15px}.queue .panel-head{align-items:center}.detail-title{font-size:25px}.detail-scroll{max-height:none}.section,.detail-top{padding:18px}.source-panel{scroll-margin-top:12px}.paper{padding:18px;max-height:440px;font-size:15px;min-height:280px}.notice{margin:0 14px 14px;align-items:flex-start}.footer{padding:0 18px 18px;display:block}.footer>span{display:block;margin-top:7px}.modal-header{padding:20px 18px 16px}.modal-body{padding:18px}.modal-footer{padding:13px 18px}.form-grid{grid-template-columns:1fr}.form-field.full{grid-column:auto}.modal-header h2{font-size:25px}.modal-footer .button-group{width:100%;justify-content:flex-end}.modal-footer small{max-width:100%}.health[open] .health-body{right:-55px}.field-line{grid-template-columns:82px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:740px){.health[open] .health-body{position:fixed;top:125px;right:18px;width:calc(100vw - 36px);max-width:none}}
+</style>
+<style id="armature-folio-presentation">
+:root{--paper:#f1f3ed;--white:#fffefa;--ink:#29332c;--muted:#657160;--forest:#8d3d2d;--forest-dark:#743123;--mint:#eaf0e4;--line:#d7ddcf;--soft:#edf0e6;--amber:#725315;--amber-bg:#faf0d8;--red:#8d4630;--red-bg:#f8ece6;--radius:2px;--shadow:0 14px 60px #28332626}
+body{font-size:13px}.topbar{min-height:67px;padding:12px 28px;gap:18px}.brand-mark{background:transparent;color:var(--forest);border:0;width:24px;height:28px;font-size:30px;position:relative}.brand-mark:after{content:"";position:absolute;left:11px;top:4px;height:23px;width:1px;background:var(--forest)}.brand-name{font:30px/.95 Georgia,serif;letter-spacing:-1.4px;text-transform:lowercase;font-weight:400}.brand-note{display:none}.brand{gap:8px}.top-actions{gap:8px;flex-wrap:nowrap}.btn{border-radius:3px;min-height:35px;font-size:11px;font-weight:550;padding:8px 11px}.btn.small{font-size:10px;min-height:29px;padding:5px 8px}.btn.primary{font-weight:600}.topbar #reload{border-color:transparent;padding:8px}.topbar #load-example{font-size:10px;border-color:transparent}.health summary{font-size:10px}.health summary:before{background:#909b82}.health[open] .health-body{border-radius:3px;width:340px;top:38px;line-height:1.7}.health-body .badge{margin-top:9px}.intro{padding:23px 28px 19px;gap:18px;align-items:center}.eyebrow{color:var(--muted);font-size:9px;font-weight:600;letter-spacing:.13em}h1{font-size:30px;line-height:1.2;letter-spacing:-.6px}.intro-copy{font-size:11px;margin-top:5px}.intro-meta{max-width:440px}.safety{font-size:9px;line-height:1.6}.badge{border-radius:2px;font-size:9px;font-weight:500;padding:3px 6px}.workspace-meta{font-size:10px;padding:0 28px 12px}.workspace{display:grid;grid-template-columns:258px minmax(0,1fr) 300px;gap:0;margin:0 28px 18px;padding:0;align-items:stretch;border:1px solid var(--line);background:var(--white);max-width:none}.panel{border:0;border-radius:0;overflow:visible}.row-panel{min-width:0;background:#f7f8f2;border-right:1px solid var(--line);grid-column:1;grid-row:1}.source-panel{grid-column:2;grid-row:1;border-right:1px solid var(--line);min-width:0;display:flex;flex-direction:column}.detail-panel{grid-column:3;grid-row:1;min-width:0;display:flex;flex-direction:column}.column-label{font-size:10px;font-weight:550;letter-spacing:.01em;padding:11px 17px;background:#eceedf;border-bottom:1px solid var(--line);min-height:38px;display:flex;align-items:center;gap:10px}.column-label span{font:10px ui-monospace,SFMono-Regular,monospace;color:#7b886d}.column-label small{margin-left:auto;font-size:9px;font-weight:400;color:var(--muted)}.detail-scroll{overflow:visible;max-height:none;min-height:0;display:contents}#detail-content{display:contents}.detail-top{padding:18px 17px 15px;border-bottom:1px solid var(--line)}.detail-topline{margin-bottom:10px;gap:6px}.detail-title{font:22px/1.3 Georgia,serif;letter-spacing:-.4px}.detail-top .section-note{margin-top:8px;font-size:11px;line-height:1.7}.row-panel .section{padding:17px;border-bottom:0}.section{padding:16px 17px;border-bottom:1px solid var(--line)}.section-title{margin-bottom:11px;gap:8px}.section-title h3{font-size:11px;font-weight:600}.fields{margin:0}.field-line{grid-template-columns:1fr;gap:5px;padding:11px 0;border-bottom:1px solid #e1e5d8}.field-line:last-child{border-bottom:0}.field-line dt{font-size:10px}.field-line dd{font-size:12px;font-weight:550;line-height:1.65}.field-line .direction{color:var(--ink);font-size:12px;font-weight:500}.original{margin-top:13px;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 0}.original summary{font-size:10px}.original .section-note{font-size:9px;overflow-wrap:anywhere}.record-note{font-size:10px;line-height:1.8;color:var(--muted);margin-top:17px;padding:12px;background:#ecf0e2;border-left:2px solid #acb79b}.source-panel>.panel-head{padding:18px 25px 16px;display:block}.source-heading h2{font-size:18px;line-height:1.45;letter-spacing:-.1px}.source-heading .eyebrow{font-size:9px;margin-bottom:8px}.source-meta{font-size:9px;line-height:1.7;gap:8px}.source-meta #article-mode{display:block;width:100%;font-size:9px;color:#76613a;line-height:1.6}.source-toolbar{padding:10px 20px;font-size:9px;background:#f6f7f0}.source-toolbar>span{min-width:0}.paper{font:15px/1.9 Georgia,serif;min-height:370px;max-height:460px;padding:24px 28px;flex:1;color:#394132;scrollbar-width:thin;scrollbar-color:#c7ceba transparent;overscroll-behavior:contain}.paper mark{background:#f8e7ae;color:#3a3525;padding:3px 0;box-shadow:2px 0 #f8e7ae,-2px 0 #f8e7ae;box-decoration-break:clone;-webkit-box-decoration-break:clone;scroll-margin:50px}.citation-info{padding:13px 20px;background:#fffbef;border-top:1px solid #e4d7af;font-size:9px;line-height:1.8}.attribution-disclosure{padding:11px 20px;border-top:1px solid var(--line);font-size:9px;color:var(--muted)}.attribution-disclosure summary{cursor:pointer;line-height:1.8}.attribution{padding:10px 0 0;border:0;font-size:9px;line-height:1.8}.attribution .mono{font-size:8px;overflow-wrap:anywhere}.tab-note{font-size:10px;line-height:1.7}.candidate-section>.tab-note{margin:0 0 10px}.candidate-list{max-height:260px;overflow:auto;padding:0;scrollbar-width:thin}.candidate{border-radius:2px;padding:11px;margin:0 0 7px;background:#fff;min-width:0}.candidate[aria-pressed=true]{border-color:#b9c4a8;background:#f5f7ee;box-shadow:inset 2px 0 #819269}.candidate-label{font-size:9px;font-weight:550}.candidate-line{font-size:10px;line-height:1.7}.candidate-top{margin-bottom:6px}.candidate .badge{font-size:8px;padding:2px 5px}.candidate[aria-pressed=false]{display:none}.candidate-tools{display:flex;gap:8px;align-items:center;margin-bottom:10px}.candidate-tools .btn{width:100%;font-size:10px}.candidate-search{margin:0 0 11px;font-size:11px;padding:8px 9px}.candidate-section.alternatives-open .candidate[aria-pressed=false]{display:block}.candidate-section .candidate-search{display:none}.candidate-section.alternatives-open .candidate-search{display:block}.candidate-list .candidate.filtered-out{display:none!important}.candidate-empty{font-size:10px;padding:11px 0;color:var(--muted)}.finding-path{margin:14px 0 0;padding:0;background:transparent;border:0;border-radius:0}.finding-path>.eyebrow{font-size:9px;margin-bottom:5px}.finding-path>.warning-note{padding:10px 11px;font-size:10px;line-height:1.7;background:#fbf2dd;border-left:2px solid #b89046;margin:10px 0}.qualifiers{gap:5px;margin-top:10px}.qualifiers .badge{font-size:8px;line-height:1.7;white-space:normal}.path-disclosure{font-size:10px;border-top:1px solid var(--line);padding-top:10px;margin-top:12px}.path-disclosure>summary{cursor:pointer;font-weight:550}.path-item{font-size:9px;padding:10px 0;border-bottom:1px solid var(--line)}.path-item summary{font-size:9px}.path-chain{padding:9px;gap:7px}.path-chain .mono{font-size:8px}.path-edge{font-size:8px}.review-records{margin-top:0}.tabs{padding:0 17px;gap:17px;border-top:0}.tab{padding:12px 0;font-size:10px;line-height:1.5}.tab-content{padding:15px 17px}.history-item,.draft-item{border:1px solid var(--line);border-radius:2px;margin:9px 0;padding:11px}.history-heading{font-size:10px;gap:8px}.history-meta,.history-rationale,.draft-text{font-size:10px;line-height:1.7}.history-details{font-size:9px}.history-details pre{font-size:9px;max-width:100%;overflow:auto}.decision-rail{padding:16px 17px;border-top:1px solid var(--line);background:#f7f8f2;margin-top:auto}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}.actions .primary{grid-column:1/-1;grid-row:1}.actions .btn{font-size:11px;min-height:35px}.decision-note{font-size:9px;line-height:1.7;margin-top:9px}.export-section{padding:12px 17px!important;background:#f7f8f2;border-top:1px solid var(--line);border-bottom:0}.export-section .btn{width:100%;font-size:10px}.footer{padding:0 28px 18px;font-size:9px;line-height:1.7}.footer .page-status{max-width:800px}.notice{margin:0 28px 14px;border-radius:2px;font-size:11px;padding:10px 13px}.queue-dialog .queue{width:100%;border:0}.queue-dialog{width:min(520px,calc(100vw - 28px));border-radius:3px}.queue-dialog .panel-head{padding:19px 20px}.queue-dialog .queue-list{max-height:460px;min-height:100px}.queue-dialog .queue-tools{grid-template-columns:1fr 150px}.queue-dialog .row-button{border-radius:2px;padding:12px}.queue-dialog .row-button[aria-pressed=true]{background:#f2f5e9;border-color:#d3ddc5;box-shadow:inset 2px 0 #829567}.queue-dialog .row-title{font-size:12px}.queue-dialog .row-outcome{font-size:11px}.queue-close{margin-left:auto}.mobile-sections{display:none}dialog{border-radius:4px}.input{border-radius:2px;font-size:12px}.modal-header h2{font-size:26px}.modal-header .eyebrow{font-size:9px}.modal-header .section-note{font-size:11px}.form-field label{font-size:11px;font-weight:550}.preview,.inline-error,.check-label,.warning-note,.import-progress{border-radius:2px}.preview{background:#f0f4e9}.preview h3{color:#4c6443}.check-label{padding:11px}.binding-tools .btn{font-size:10px}.technical-note{margin:10px 0;padding-top:10px;border-top:1px solid var(--line)}.technical-note p{font-size:10px}.mode-label{font-size:9px;line-height:1.6;color:#7b6130;max-width:460px}.empty{font-size:11px;line-height:1.8}.mobile-sections button:focus-visible{outline-offset:-4px}.standalone-note{background:#e9ede1;border-bottom:1px solid #ccd5c0;color:#4d5b44;padding:7px 28px;font-size:10px;display:flex;justify-content:space-between;gap:14px}
+.decision-rail{margin-top:0;border-top:0;border-bottom:1px solid var(--line)}.badge.accepted,.badge.corrected{color:#2d6250;background:#e8f0e4;border-color:#c8d6bd}
+@media(min-width:1500px){.workspace{grid-template-columns:282px minmax(0,1fr) 330px;margin-left:38px;margin-right:38px}.intro,.workspace-meta{padding-left:38px;padding-right:38px}.paper{font-size:16px;max-height:550px;padding:30px 40px}.source-panel>.panel-head{padding:22px 32px}.source-heading h2{font-size:21px}}
+@media(min-width:761px) and (max-width:1120px){.workspace{grid-template-columns:225px minmax(0,1fr) 265px;margin:0 16px 16px}.topbar{padding:12px 18px}.intro,.workspace-meta{padding-left:18px;padding-right:18px}.source-panel>.panel-head{padding:17px}.source-heading h2{font-size:16px}.paper{padding:20px;font-size:14px;min-height:430px;max-height:520px}.detail-title{font-size:21px}.source-toolbar{padding:10px 15px}.source-toolbar .btn{font-size:9px;padding:5px}.health summary{max-width:160px}.brand-name{font-size:27px}.top-actions{gap:4px}.topbar #load-example{display:none}.topbar .health{max-width:160px}.candidate-line{font-size:10px}.source-meta{font-size:8px}}
+@media(max-width:760px){.topbar{padding:12px 15px;min-height:61px;gap:10px;flex-wrap:wrap}.brand-name{font-size:28px}.brand-mark{font-size:27px;width:21px}.top-actions{gap:5px;margin-left:auto;flex-wrap:nowrap}.top-actions>.btn{padding:6px 8px;font-size:10px;min-height:32px}.topbar #reload,.topbar #load-example{display:none}.topbar .health{max-width:135px}.health summary{padding:4px;font-size:9px}.health[open] .health-body{position:fixed;top:103px;right:15px;width:calc(100vw - 30px);max-width:none;max-height:70dvh;overflow:auto}.intro{padding:19px 16px 13px;display:block}.intro h1{font-size:28px}.intro-copy{font-size:10px;line-height:1.7}.intro-meta{margin-top:13px;text-align:left}.badges{justify-content:flex-start}.safety{font-size:9px;margin-top:6px}.workspace-meta{padding:0 16px 12px;font-size:9px;gap:5px;align-items:flex-start}.workspace-meta .project-name{font-size:10px}.workspace{display:flex;flex-direction:column;margin:0 14px 15px;padding:0;gap:0;border:1px solid var(--line)}.panel{width:100%}.column-label{padding:9px 16px;min-height:36px;font-size:10px}.column-label small{font-size:8px}.row-panel{border:0;border-bottom:1px solid var(--line)}.source-panel{border:0;scroll-margin-top:42px}.detail-panel{scroll-margin-top:42px;border-top:1px solid var(--line)}.detail-top{padding:17px 16px 13px}.detail-title{font-size:25px}.detail-top .section-note{font-size:11px}.row-panel .section{padding:15px 16px 13px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.field-line{padding:10px 0;grid-template-columns:1fr;gap:5px}.field-line:nth-child(3){grid-column:1/-1}.field-line dd{font-size:12px}.field-line dt{font-size:10px}.record-note{font-size:10px;margin-top:9px;padding:10px}.original{margin-top:8px}.detail-scroll{display:contents;max-height:none;min-height:0}.source-panel>.panel-head{padding:18px 20px 15px}.source-heading h2{font-size:19px;line-height:1.5}.source-meta{font-size:9px;margin-top:11px;gap:8px}.source-meta #article-mode{font-size:9px}.source-toolbar{padding:10px 16px;gap:8px}.source-toolbar>span{font-size:9px;max-width:190px}.source-toolbar .btn{font-size:9px;flex-shrink:0;padding:5px 7px}.paper{font-size:15px;min-height:330px;max-height:440px;padding:22px 23px;line-height:1.9}.citation-info{padding:12px 17px;font-size:9px}.attribution-disclosure{padding:10px 17px}.attribution{font-size:9px}.candidate-section{padding:16px}.candidate-line{font-size:11px}.candidate{padding:12px}.candidate-top{margin-bottom:7px}.candidate-tools .btn{min-height:36px}.candidate-list{max-height:300px}.finding-path>.warning-note{font-size:10px;line-height:1.8}.qualifiers .badge{font-size:9px}.path-disclosure{font-size:11px}.path-item summary{font-size:10px}.tabs{padding:0 16px;gap:20px}.tab{font-size:11px;min-height:43px}.tab-content{padding:16px}.decision-rail{padding:16px}.decision-rail .btn{min-height:41px;font-size:12px}.decision-note{font-size:10px}.export-section{padding:13px 16px!important}.export-section .btn{min-height:39px;font-size:11px}.notice{margin:0 14px 13px;font-size:11px}.footer{padding:0 16px 18px;font-size:9px}.queue-dialog .queue-list{max-height:420px}.queue-dialog .queue-tools{grid-template-columns:1fr 130px}.queue-dialog .panel-head{padding:17px}.mobile-sections{display:flex;position:sticky;top:0;z-index:5;margin:0 14px;background:#e9ede1;border:1px solid var(--line);border-bottom:0}.mobile-sections button{flex:1;border:0;border-bottom:2px solid transparent;background:transparent;font-size:10px;padding:11px 4px;min-height:40px}.mobile-sections button[aria-current=true]{border-bottom-color:var(--forest);background:#f8f9f2}.mobile-sections span{font:9px ui-monospace,monospace;margin-right:5px;color:var(--muted)}.source-panel,.row-panel,.detail-panel{scroll-margin-top:42px}.modal-header,.modal-body{padding:18px}.modal-footer{padding:13px 18px}.modal-footer .btn{font-size:10px}.form-grid{grid-template-columns:1fr}.form-field.full{grid-column:auto}.standalone-note{padding:7px 15px;font-size:9px;display:block}.standalone-note span{display:block;margin-top:3px}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#review-workspace">Skip to evidence review</a>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">A</span><div><div class="brand-name">ARMATURE</div><div class="brand-note">THE EVIDENCE DESK</div></div></div>
+  <div class="top-actions">
+    <details class="health"><summary>Model health · read-only</summary><div class="health-body"><strong id="model-alias">Health not loaded</strong><span class="badge neutral" id="model-status">Unavailable</span><p id="model-message">Health is separate from these saved extraction records. No inference is run here.</p><p>Refreshing this desk does not call a model.</p></div></details>
+    <button class="btn subtle" id="reload" type="button"><svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16 8a6 6 0 1 0 0 5M16 3v5h-5"/></svg>Refresh</button>
+    <button class="btn subtle" id="load-example" type="button">Saved example</button>
+    <button class="btn primary" id="open-import" type="button">Import trial text</button>
+  </div>
+</header>
+<section class="intro" aria-labelledby="desk-title">
+  <div><div class="eyebrow">Evidence operations / human review</div><h1 id="desk-title">A comparison, in context.</h1><p class="intro-copy">Check the treatment roles. Read the exact source. Leave a traceable decision.</p></div>
+  <div class="intro-meta"><div class="badges"><span class="badge saved">Saved model extraction · unverified draft</span><span class="badge neutral" id="benchmark-badge">Benchmark · loading</span></div><p class="safety">Not clinical advice or clinical validation. Saved records are not fresh model inference.</p></div>
+</section>
+<div class="workspace-meta"><span class="project-name" id="project-name">Loading project from the reviewer API…</span><span id="queue-summary">No local or simulated records are embedded.</span></div>
+<div class="notice error" id="page-error" role="alert" hidden><p id="page-error-text"></p><button class="btn small" id="retry-bootstrap" type="button">Retry loading</button></div>
+<div class="notice success" id="page-notice" role="status" hidden><p id="page-notice-text"></p></div>
+<div class="notice import-banner" id="import-banner" role="status" hidden><p id="import-banner-text"></p><button class="btn small" id="view-import" type="button">View import</button></div>
+<main class="workspace" id="review-workspace">
+  <aside class="panel queue" aria-labelledby="queue-title">
+    <div class="panel-head"><div><h2 id="queue-title">Review queue</h2><p class="section-note">Existing comparison rows</p></div><span class="counter" id="row-count">0</span></div>
+    <div class="queue-tools">
+      <label class="search-wrap"><span class="sr-only">Search comparison rows</span><svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg><input class="input" id="search" type="search" placeholder="Find a comparison" autocomplete="off"></label>
+      <label><span class="sr-only">Filter row status</span><select class="input" id="status-filter" aria-label="Filter row status"><option value="">All statuses</option><option value="pending">Pending</option><option value="accepted">Accepted</option><option value="corrected">Corrected</option><option value="rejected">Rejected</option></select></label>
+    </div>
+    <ul class="queue-list" id="queue-list"><li class="empty"><span class="loading-dot" aria-hidden="true"></span>Loading saved evidence…</li></ul>
+    <div class="queue-footer"><button class="btn" id="open-create" type="button" disabled>+ Add existing row</button></div>
+  </aside>
+  <section class="panel detail-panel" aria-label="Selected comparison and review">
+    <div class="detail-scroll" id="detail-scroll">
+      <div class="empty" id="detail-empty"><strong>Your review starts with a comparison.</strong>Select a queue row to inspect its current projection, immutable original, and saved evidence candidates.</div>
+      <div id="detail-content" hidden>
+        <div class="detail-top"><div class="detail-topline"><span class="mono muted" id="detail-id"></span><span class="badge" id="detail-status"></span></div><h2 class="detail-title" id="detail-title"></h2><p class="section-note" id="detail-outcome"></p></div>
+        <section class="section" aria-labelledby="projection-title">
+          <div class="section-title"><h3 id="projection-title">Current review projection</h3><span class="mono muted" id="detail-revision"></span></div>
+          <dl class="fields" id="current-fields"></dl>
+          <details class="original"><summary>Original row · immutable</summary><dl class="fields" id="original-fields"></dl><p class="section-note" id="original-link" hidden></p></details>
+          <div class="actions"><button class="btn primary" type="button" data-action="accept">Accept</button><button class="btn" type="button" data-action="correct">Correct</button><button class="btn danger" type="button" data-action="reject">Reject</button></div>
+          <p class="decision-note">Nothing changes until you preview the server impact and explicitly save.</p>
+        </section>
+        <section class="section" aria-labelledby="candidates-title"><div class="section-title"><h3 id="candidates-title">Saved extraction candidates</h3><span class="badge saved">Draft assertions</span></div><p class="tab-note">These candidates may misbind a treatment, comparison, or outcome. Selecting one opens its exact source; it does not accept or link it.</p><div class="candidate-list" id="candidate-list"></div><div class="finding-path" id="finding-path" hidden></div></section>
+        <div class="tabs" role="tablist" aria-label="Review records"><button class="tab" id="history-tab" role="tab" aria-selected="true" aria-controls="history-panel" type="button">Decision history <span id="history-count"></span></button><button class="tab" id="drafts-tab" role="tab" aria-selected="false" aria-controls="drafts-panel" tabindex="-1" type="button">Linked drafts <span id="draft-count"></span></button></div>
+        <section class="tab-content" id="history-panel" role="tabpanel" aria-labelledby="history-tab"><p class="tab-note">Append-only review history. The original row is not overwritten.</p><div id="history-list"></div></section>
+        <section class="tab-content" id="drafts-panel" role="tabpanel" aria-labelledby="drafts-tab" hidden><p class="tab-note">Stale means an upstream row changed, not that the scientific statement is false. Draft text is never automatically rewritten here.</p><div id="draft-list"></div></section>
+        <section class="section"><button class="btn" id="export" type="button" disabled><svg class="icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>Export reviewed row · ZIP</button><p class="decision-note" id="export-note">Available after an accepted or corrected decision.</p><p class="inline-error" id="export-error" role="alert" hidden></p></section>
+      </div>
+    </div>
+  </section>
+  <section class="panel source-panel" id="source-panel" aria-labelledby="source-title">
+    <div class="panel-head"><div class="source-heading"><div class="eyebrow">Exact source / current article</div><h2 id="source-title">Article not loaded</h2><div class="source-meta"><a id="article-link" target="_blank" rel="noopener noreferrer" hidden>Open original article ↗</a><span id="article-mode"></span></div></div></div>
+    <div class="source-toolbar"><span id="source-selection">Select a saved candidate to locate its quotation</span><button class="btn small" id="locate-source" type="button" disabled>Locate quote</button></div>
+    <p class="source-error" id="source-error" role="alert" hidden></p>
+    <div class="paper" id="article-text" tabindex="0" role="region" aria-label="Original article text">Source text will load from the reviewer API. No article text is embedded in this file.</div>
+    <div class="citation-info" id="citation-info">Source highlighting uses exact Unicode code-point offsets. No fuzzy quotation matching.</div>
+    <div class="attribution"><p id="article-attribution"></p><p id="article-license"></p><p class="mono" id="article-hash"></p></div>
+  </section>
+</main>
+<footer class="footer"><span class="page-status" id="status-message" role="status" aria-live="polite">Waiting for saved project data.</span><span id="benchmark-claim">Benchmark claims are separate from this reviewer workflow.</span></footer>
+
+<dialog id="decision-dialog" aria-labelledby="decision-title" aria-describedby="decision-description">
+  <div class="modal-header"><div><div class="eyebrow">Human review / append a decision</div><h2 id="decision-title">Review comparison</h2><p class="section-note" id="decision-description">Preview the server-computed impact before saving. The original row remains unchanged.</p></div><button class="close" type="button" id="close-decision" aria-label="Close review dialog">×</button></div>
+  <form id="decision-form" novalidate>
+    <div class="modal-body">
+      <div class="revision-strip"><span id="decision-row-id"></span><strong id="expected-revision"></strong></div>
+      <div class="form-grid">
+        <div class="form-field"><label for="decision-intervention">Intervention</label><input class="input" id="decision-intervention" name="intervention" required maxlength="2000"></div>
+        <div class="form-field"><label for="decision-comparator">Comparator</label><input class="input" id="decision-comparator" name="comparator" required maxlength="2000"></div>
+        <div class="form-field full"><label for="decision-outcome">Outcome</label><input class="input" id="decision-outcome" name="outcome" required maxlength="2000"></div>
+        <div class="form-field full"><label for="decision-direction">Reported statistical direction</label><select class="input" id="decision-direction" name="direction"><option>significantly increased</option><option>significantly decreased</option><option>no significant difference</option><option>not established</option></select><small>Outcome direction is not clinical benefit. No significant difference does not establish equivalence.</small></div>
+        <div class="form-field full"><label for="decision-finding">Saved evidence candidate to link</label><select class="input" id="decision-finding" required></select><div class="binding-tools"><button class="btn small subtle" id="use-open-finding" type="button">Use currently open candidate</button></div><small>Required as a source reference. Linking a draft candidate is a reviewer assertion, not a model-validation result.</small></div>
+        <div class="form-field full" id="binding-check-field"><label class="check-label" for="decision-binding"><input type="checkbox" id="decision-binding" aria-required="true"><span>I checked the ordered arms, outcome and direction against the source.</span></label><small>Required to accept or correct. This is your explicit source check, not automatic clinical validation.</small></div>
+        <div class="form-field full"><label for="decision-reviewer">Reviewer</label><input class="input" id="decision-reviewer" autocomplete="name" required maxlength="120" placeholder="Your name or reviewer identifier"></div>
+        <div class="form-field full"><label for="decision-rationale">Review rationale</label><textarea class="input" id="decision-rationale" required maxlength="4000" placeholder="Explain the source-based reason for this decision."></textarea></div>
+      </div>
+      <p class="inline-error" id="decision-error" role="alert" hidden></p>
+      <div class="conflict" id="conflict-panel" hidden><p>This row changed on the server. Your draft is retained. Refresh its revision, compare the latest saved values, and preview again.</p><button class="btn small" id="refresh-revision" type="button">Refresh revision · keep my draft</button></div>
+      <details class="latest" id="latest-snapshot" hidden><summary>Latest saved projection · compare with your draft</summary><dl class="fields" id="latest-fields"></dl></details>
+      <section class="preview" id="impact-preview" aria-labelledby="impact-title" hidden><h3 id="impact-title">Server impact preview</h3><div id="impact-content"></div><div class="form-field" id="scope-override-field" hidden><label class="check-label" for="decision-scope-override"><input type="checkbox" id="decision-scope-override" aria-required="true"><span>These reviewed values intentionally differ from the selected machine draft; I checked their support in the source</span></label><small>Confirm only an intentional, source-supported interpretation. Otherwise correct the reviewed fields or select another candidate and preview again. The machine draft is not a gold label.</small></div><p class="preview-note">Preview only. No decision or draft status has been saved yet.</p></section>
+    </div>
+    <div class="modal-footer"><small id="decision-save-note">Original retained. New history entry on save.</small><div class="button-group"><button class="btn" id="preview-decision" type="button">Preview impact</button><button class="btn primary" id="save-decision" type="button" disabled>Save decision</button></div></div>
+  </form>
+</dialog>
+
+<dialog id="create-dialog" aria-labelledby="create-title" aria-describedby="create-description">
+  <div class="modal-header"><div><div class="eyebrow">Current article only</div><h2 id="create-title">Add an existing row.</h2><p class="section-note" id="create-description">Paste a comparison you already have. This does not upload a paper, contact an external service, or run extraction.</p></div><button class="close" type="button" id="close-create" aria-label="Close add-row dialog">×</button></div>
+  <form id="create-form" novalidate><div class="modal-body"><div class="form-grid">
+    <div class="form-field"><label for="create-intervention">Intervention</label><input class="input" id="create-intervention" required maxlength="2000"></div>
+    <div class="form-field"><label for="create-comparator">Comparator</label><input class="input" id="create-comparator" required maxlength="2000"></div>
+    <div class="form-field full"><label for="create-outcome">Outcome</label><input class="input" id="create-outcome" required maxlength="2000"></div>
+    <div class="form-field full"><label for="create-direction">Reported statistical direction</label><select class="input" id="create-direction"><option>not established</option><option>significantly increased</option><option>significantly decreased</option><option>no significant difference</option></select></div>
+    <div class="form-field full"><label for="create-finding">Link a saved source candidate</label><select class="input" id="create-finding" required></select><small>Required as a source reference. Candidate assertions remain drafts even when linked.</small></div>
+  </div><p class="inline-error" id="create-error" role="alert" hidden></p></div><div class="modal-footer"><small>No model call. Original row retained.</small><button class="btn primary" id="save-create" type="button">Add row to queue</button></div></form>
+</dialog>
+<dialog id="import-dialog" aria-labelledby="import-title" aria-describedby="import-description">
+  <div class="modal-header"><div><div class="eyebrow">New source / local extraction</div><h2 id="import-title">Bring a trial into review.</h2><p class="section-note" id="import-description">Paste trial text you are authorized to use and one existing comparison row. Actual local CPU extraction can be slow; no completion time is promised.</p></div><button class="close" type="button" id="close-import" aria-label="Close import dialog">×</button></div>
+  <form id="import-form" novalidate><div class="modal-body">
+    <div id="import-fields">
+      <p class="warning-note" style="margin:0 0 16px">Public or authorized trial text only. Do not include private health data. Rights are user-attested, not automatically verified. This shared preview permits at most two fresh imports in total; the server enforces the limit.</p>
+      <div class="form-grid">
+        <div class="form-field full"><label for="import-article-title">Trial / article title</label><input class="input" id="import-article-title" required maxlength="600"></div>
+        <div class="form-field full"><label for="import-text">Trial text</label><textarea class="input source-input" id="import-text" required spellcheck="false" placeholder="Paste the trial text you have permission to use."></textarea><div class="count-line"><span>Preserved as supplied; never silently truncated.</span><span id="import-char-count">0 / 60,000</span></div></div>
+        <div class="form-field"><label for="import-rights-basis">Rights basis</label><input class="input" id="import-rights-basis" required maxlength="1000" placeholder="e.g. CC BY 2.0 or rights-holder permission"></div>
+        <div class="form-field"><label for="import-rights-reference">License / permission reference</label><input class="input" id="import-rights-reference" required maxlength="2000" placeholder="License URL, DOI, or permission reference"></div>
+        <div class="form-field full"><label class="check-label" for="import-attested"><input type="checkbox" id="import-attested" required><span>I attest that I have the rights to use this text here and that it contains no private health data. I understand these permissions are user-attested, not automatically verified.</span></label></div>
+        <div class="form-field"><label for="import-intervention">Existing row · intervention</label><input class="input" id="import-intervention" required maxlength="2000"></div>
+        <div class="form-field"><label for="import-comparator">Existing row · comparator</label><input class="input" id="import-comparator" required maxlength="2000"></div>
+        <div class="form-field full"><label for="import-outcome">Existing row · outcome</label><input class="input" id="import-outcome" required maxlength="2000"></div>
+        <div class="form-field full"><label for="import-direction">Existing row · reported direction</label><select class="input" id="import-direction"><option>not established</option><option>significantly increased</option><option>significantly decreased</option><option>no significant difference</option></select></div>
+      </div>
+    </div>
+    <section class="import-progress" id="import-progress" aria-live="polite" hidden><h3 id="import-job-status">Import status</h3><p class="mono" id="import-job-id"></p><p id="import-job-message"></p><p id="import-job-calls"></p><p>Only server-reported status is shown. Closing this dialog does not cancel an extraction already started.</p><button class="btn small" id="retry-import-status" type="button" hidden>Retry status check</button></section>
+    <p class="inline-error" id="import-error" role="alert" hidden></p>
+    <section class="recent-imports" aria-labelledby="recent-imports-title"><div class="section-title"><h3 id="recent-imports-title">Recent imports</h3><button class="btn small" id="refresh-imports" type="button">Refresh list</button></div><p class="tab-note">Open a saved import without re-extraction, including a completed source whose workspace publication failed. This list is a snapshot; refresh it for the latest status.</p><div id="recent-imports-list"></div><p class="inline-error" id="recent-imports-error" role="alert" hidden></p></section>
+  </div><div class="modal-footer"><small>Actual local model requests. No GMI endpoint.</small><button class="btn primary" id="submit-import" type="button">Import &amp; run local extraction</button></div></form>
+</dialog>
+<script>
+(() => {
+  const q=s=>document.querySelector(s);
+  const make=(tag,cls,html)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(html)n.innerHTML=html;return n};
+  const main=q("#review-workspace"),detail=q(".detail-panel"),content=q("#detail-content"),queue=q(".queue"),source=q(".source-panel");
+  const label=(n,title,note)=>make("div","column-label",`<span>${n}</span>${title}<small>${note}</small>`);
+  const rowPanel=make("section","panel row-panel");rowPanel.id="row-panel";rowPanel.setAttribute("aria-label","Current evidence row");
+  main.prepend(rowPanel);
+  main.insertBefore(source,detail);
+  rowPanel.append(label("01","Compare the row","Original retained"),q(".detail-top"));
+  const projection=q("#projection-title").closest("section");
+  const actions=q(".actions"),decisionNote=q(".decision-note");
+  rowPanel.append(projection);
+  const rowEmpty=make("p","record-note","Choose a row from Review queue, or import a trial and an existing evidence row.");
+  rowPanel.append(rowEmpty);
+  const syncRowVisibility=()=>{q(".detail-top").hidden=content.hidden;projection.hidden=content.hidden;rowEmpty.hidden=!content.hidden};
+  new MutationObserver(syncRowVisibility).observe(content,{attributes:true,attributeFilter:["hidden"]});
+  syncRowVisibility();
+  const rowNote=make("p","record-note","Review the representation, not the treatment. Opening a source does not approve the row.");
+  projection.append(rowNote);
+  q("#projection-title").textContent="Current evidence row";
+  const decisionRail=make("section","decision-rail");
+  decisionRail.append(actions,decisionNote);
+  actions.querySelectorAll("button").forEach(b=>{const a=b.dataset.action;b.textContent={accept:"Accept row",correct:"Correct row",reject:"Reject row"}[a]});
+  const candidates=q("#candidate-list").closest("section");candidates.classList.add("candidate-section");
+  const tools=make("div","candidate-tools",'<button type="button" class="btn subtle" id="browse-candidates" aria-expanded="false" aria-controls="candidate-list">Browse all extraction candidates</button>');
+  const candidateSearch=make("input","input candidate-search");candidateSearch.id="candidate-search";candidateSearch.type="search";candidateSearch.placeholder="Find an outcome, arm or finding";candidateSearch.setAttribute("aria-label","Search all extraction candidates");
+  candidates.insertBefore(tools,q("#candidate-list"));candidates.insertBefore(candidateSearch,q("#candidate-list"));
+  q("#candidates-title").textContent="Selected evidence";
+  candidates.querySelector(".tab-note").textContent="An extraction candidate is a draft interpretation. Read the exact source and check its ordered arms.";
+  q("#browse-candidates").onclick=()=>{const open=candidates.classList.toggle("alternatives-open");q("#browse-candidates").setAttribute("aria-expanded",String(open));q("#browse-candidates").textContent=open?"Close alternatives":"Browse all extraction candidates";if(open)candidateSearch.focus();else{candidateSearch.value="";applyCandidateFilter()}};
+  function applyCandidateFilter(){const query=candidateSearch.value.trim().toLocaleLowerCase(),buttons=[...document.querySelectorAll(".candidate")],open=candidates.classList.contains("alternatives-open");buttons.forEach(b=>b.classList.toggle("filtered-out",!!query&&!b.textContent.toLocaleLowerCase().includes(query)));let empty=q("#candidate-filter-empty");if(!empty){empty=make("p","candidate-empty");empty.id="candidate-filter-empty";empty.setAttribute("role","status");q("#candidate-list").after(empty)}empty.textContent=query?"No matching candidates. Clear the search to see all alternatives.":"No candidate is open. Browse all extraction candidates to inspect one.";empty.hidden=!buttons.length||buttons.some(b=>!b.classList.contains("filtered-out")&&(open||b.getAttribute("aria-pressed")==="true"))}
+  candidateSearch.addEventListener("input",applyCandidateFilter);
+  const pathObserver=new MutationObserver(()=>{
+    const path=q("#finding-path");if(!path.querySelector(".path-disclosure")){const paths=[...path.querySelectorAll(":scope > .path-item")];if(paths.length){const d=make("details","path-disclosure"),s=make("summary","","Inspect stored evidence path");d.append(s,...paths);path.append(d)}}
+    applyCandidateFilter();
+  });
+  pathObserver.observe(q("#candidate-list"),{childList:true});
+  pathObserver.observe(q("#finding-path"),{childList:true});
+  detail.prepend(label("03","Record a decision","Explicit human review"));
+  const exportSection=q("#export").closest("section");exportSection.classList.add("export-section");
+  content.prepend(decisionRail);content.append(exportSection);
+  source.prepend(label("02","Read the source","Exact canonical text"));
+  const attribution=q(".attribution"),attribDetails=make("details","attribution-disclosure");
+  attribDetails.append(make("summary","","Attribution, license and source version"),attribution);
+  source.append(attribDetails);
+  const queueDialog=make("dialog","queue-dialog");queueDialog.id="queue-dialog";queueDialog.setAttribute("aria-labelledby","queue-title");queueDialog.append(queue);document.body.append(queueDialog);
+  const close=make("button","close queue-close","×");close.type="button";close.setAttribute("aria-label","Close review queue");close.onclick=()=>queueDialog.close();q(".queue .panel-head").append(close);
+  const queueButton=make("button","btn subtle","Review queue");queueButton.id="open-queue";queueButton.type="button";queueButton.onclick=()=>queueDialog.showModal();q(".top-actions").prepend(queueButton);
+  q("#queue-list").addEventListener("click",e=>{if(e.target.closest(".row-button"))queueDialog.close()});
+  q("#open-create").addEventListener("click",()=>queueDialog.close());
+  const health=q(".health");health.querySelector("summary").textContent="System & study status";
+  const statusBody=health.querySelector(".health-body");
+  const technical=make("div","technical-note");technical.append(q("#benchmark-badge"),q("#benchmark-claim"));statusBody.append(technical);
+  const recovery=make("div","button-group");
+  [["Saved example","load-example"],["Refresh workspace","reload"]].forEach(([title,id])=>{const b=make("button","btn small",title);b.type="button";b.onclick=()=>{health.open=false;q("#"+id).click()};recovery.append(b)});
+  statusBody.append(recovery);
+  q("#desk-title").textContent="Evidence review";
+  q(".intro .eyebrow").textContent="Trial evidence / Second-pass adjudication";
+  q(".intro-copy").textContent="One row, its exact source, and a traceable reviewer decision.";
+  const modeBadge=q(".intro-meta .badge.saved");modeBadge.textContent="Saved extraction · Not yet reviewed";modeBadge.id="source-mode-badge";
+  q(".safety").textContent="Professional evidence review. Not patient advice or clinical validation.";
+  const sourceObserver=new MutationObserver(()=>{const mode=q("#article-mode").textContent.replace(/^Article mode:\s*/,"");if(mode)modeBadge.textContent=mode});
+  sourceObserver.observe(q("#article-mode"),{childList:true,subtree:true,characterData:true});
+  const metaDetails=make("details","original");metaDetails.append(make("summary","","Source and clinical interpretation limits"),make("p","section-note","A valid quote does not establish correct treatment binding. Missing qualifiers remain unknown. No significant difference is not equivalence. Source text and prior review events are retained."));
+  projection.append(metaDetails);
+  const mobileNav=make("nav","mobile-sections");mobileNav.setAttribute("aria-label","Evidence review sections");
+  [["01","Row","row-panel"],["02","Source","source-panel"],["03","Decision",null]].forEach(([num,title,id],index)=>{const b=make("button","",`<span>${num}</span>${title}`);b.type="button";b.setAttribute("aria-current",String(index===0));b.onclick=()=>{mobileNav.querySelectorAll("button").forEach(n=>n.setAttribute("aria-current",String(n===b)));(id?q("#"+id):detail).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})};mobileNav.append(b)});
+  main.before(mobileNav);
+  let resizeTimer;
+  window.addEventListener("resize",()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{const locate=q("#locate-source");if(!locate.disabled)locate.click()},120)});
+  q(".footer").append(make("span","","Source fidelity first. Review decisions are not medical endorsement."));
+  document.querySelectorAll("dialog").forEach(dialog=>dialog.addEventListener("keydown",event=>{
+    if(event.key!=="Tab")return;
+    const items=[...dialog.querySelectorAll("button,input,textarea,select,a[href],summary,[tabindex]")].filter(n=>!n.disabled&&n.tabIndex>=0&&n.getClientRects().length);
+    if(!items.length){event.preventDefault();return}
+    const first=items[0],last=items.at(-1);
+    if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}
+    else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}
+  }));
+})();
+
+</script>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const state = {data:null,rowId:null,findingId:null,tab:"history",decision:null,loading:false,creating:false,exporting:false,lastReviewer:"",importJob:null,importTimer:null,importSubmitting:false,importPolling:false};
+  const directions = ["significantly increased","significantly decreased","no significant difference","not established"];
+  const fieldNames = ["intervention","comparator","outcome","direction"];
+  const labels = {intervention:"Intervention",comparator:"Comparator",outcome:"Outcome",direction:"Direction",selected_finding_id:"Evidence link",status:"Review status"};
+  const text = value => value == null ? "Not recorded" : typeof value === "object" ? String(value.name ?? value.value ?? JSON.stringify(value)) : String(value);
+  const el = (tag, className, content) => {const item=document.createElement(tag);if(className)item.className=className;if(content!==undefined)item.textContent=text(content);return item;};
+  const set = (id,value) => {$(id).textContent=text(value);};
+  const show = (id,visible=true) => {$(id).hidden=!visible;};
+  const currentRow = () => state.data?.rows.find(row => row.id === state.rowId);
+  const currentFinding = () => state.data?.findings.find(finding => finding.id === state.findingId);
+  const token = () => globalThis.crypto?.randomUUID?.() || `${Date.now().toString(36)}-${Array.from(globalThis.crypto?.getRandomValues?.(new Uint32Array(4)) || [Math.random(),Math.random()]).join("-")}`;
+  const statusName = value => text(value).replaceAll("_"," ");
+  const tone = value => ["accepted","corrected","rejected","stale"].includes(String(value).toLowerCase()) ? String(value).toLowerCase() : "neutral";
+  const announce = message => set("status-message",message);
+  function notice(message){set("page-notice-text",message);show("page-notice");announce(message);}
+  function pageError(message){set("page-error-text",message);show("page-error");announce(message);}
+  function explain(error){return error?.message || "The request could not be completed. Your input has been retained.";}
+  async function request(path, options={}) {
+    let response;
+    try {response=await fetch(path,{credentials:"same-origin",cache:"no-store",...options,headers:{...(options.body?{"Content-Type":"application/json"}:{}),...(options.headers||{})}});}
+    catch {throw new Error("Cannot reach the reviewer API. Check the connection and retry; no substitute records have been loaded.");}
+    let body=null;
+    const raw=await response.text();
+    if(raw){try{body=JSON.parse(raw);}catch{if(response.ok)throw new Error("The reviewer API returned an unreadable response. Refresh or retry.");}}
+    if(!response.ok){const detail=typeof body?.detail==="string"?body.detail:Array.isArray(body?.detail)?body.detail.map(item=>`${Array.isArray(item.loc)?item.loc.join("."):"Input"}: ${typeof item.msg==="string"?item.msg:"Invalid value"}`).join("; "):typeof body?.message==="string"?body.message:typeof body?.error==="string"?body.error:"";const error=new Error(`Request failed (HTTP ${response.status}).${detail?" "+detail.slice(0,500):" Your input has been retained."}`);error.status=response.status;throw error;}
+    return body;
+  }
+  const post = (path,payload) => request(path,{method:"POST",body:JSON.stringify(payload)});
+  function validateData(data){
+    if(!data || !data.article || typeof data.article.text!=="string" || !["rows","findings","history","drafts"].every(key=>Array.isArray(data[key])))throw new Error("The project API response is incomplete. No local records have been substituted.");
+    return data;
+  }
+  function adopt(data,preferredId){
+    state.data=validateData(data);
+    const selected=preferredId??state.rowId;
+    state.rowId=data.rows.some(row=>row.id===selected)?selected:data.rows[0]?.id??null;
+    state.findingId=currentRow()?.selected_finding_id??null;
+    renderAll();
+  }
+  async function load(){
+    if(state.loading)return;
+    if(!["http:","https:"].includes(location.protocol)){pageError("Open this file through the reviewer app server. It contains no embedded project data and requires its own-origin /api/bootstrap endpoint.");set("project-name","Reviewer API required");$("queue-list").replaceChildren(el("li","empty","Reviewer API required. Open this file through the app server."));return;}
+    state.loading=true;$("reload").disabled=true;$("retry-bootstrap").disabled=true;show("page-error",false);
+    try{adopt(await request("/api/bootstrap"));announce("Saved project data loaded. No inference was run.");}
+    catch(error){pageError(explain(error));set("project-name",state.data?.project?.name??"Project not loaded");if(!state.data){$("queue-list").replaceChildren(el("li","empty","Saved rows could not be loaded. Use Retry loading above."));}}
+    finally{state.loading=false;$("reload").disabled=false;$("retry-bootstrap").disabled=false;}
+  }
+  function renderAll(){
+    const data=state.data;
+    set("project-name",data.project?.name??"Evidence review project");
+    set("queue-summary",`${data.rows.length} comparison ${data.rows.length===1?"row":"rows"} · ${data.findings.length} saved extraction candidates`);
+    set("row-count",data.rows.length);
+    const selectedFilter=$("status-filter").value;
+    $("status-filter").replaceChildren();
+    const allStatuses=el("option","","All statuses");allStatuses.value="";$("status-filter").append(allStatuses);
+    [...new Set(data.rows.map(row=>String(row.status).toLowerCase()))].sort().forEach(status=>{const option=el("option","",statusName(status));option.value=status;$("status-filter").append(option);});
+    $("status-filter").value=[...$("status-filter").options].some(option=>option.value===selectedFilter)?selectedFilter:"";
+    const benchmark=data.benchmark;
+    set("benchmark-badge",benchmark?`Benchmark ${statusName(benchmark.status)}${Number.isFinite(benchmark.sealed_cases)&&Number.isFinite(benchmark.total_cases)?` · ${benchmark.sealed_cases}/${benchmark.total_cases}`:""}`:"Benchmark · unavailable");
+    set("benchmark-claim",benchmark?.claim??"No benchmark claim supplied.");
+    set("model-alias",data.model?.alias??"Model alias unavailable");
+    set("model-status",statusName(data.model?.status??"unavailable"));
+    set("model-message",data.model?.message??"Model health was not supplied. Saved extraction records are independent of health checks.");
+    set("source-title",data.article.title??data.article.id);
+    set("article-mode",data.article.mode?`Article mode: ${statusName(data.article.mode)}`:"");
+    let safeURL=null;try{const url=new URL(data.article.url);if(["http:","https:"].includes(url.protocol))safeURL=url.href;}catch{}
+    $("article-link").hidden=!safeURL;if(safeURL)$("article-link").href=safeURL;else $("article-link").removeAttribute("href");
+    set("article-attribution",data.article.attribution??"Attribution not supplied.");
+    set("article-license",`License: ${text(data.article.license)}`);
+    set("article-hash",`SHA-256 · ${text(data.article.sha256)}`);
+    $("open-create").disabled=false;
+    renderQueue();renderDetail();renderSource(false);
+  }
+  function renderQueue(){
+    if(!state.data)return;
+    const query=$("search").value.trim().toLocaleLowerCase(),filter=$("status-filter").value;
+    const visible=state.data.rows.filter(row=>(!filter||String(row.status).toLowerCase()===filter)&&(!query||[row.id,...fieldNames.map(key=>row.current?.[key])].map(text).join(" ").toLocaleLowerCase().includes(query)));
+    const list=document.createDocumentFragment();
+    visible.forEach(row=>{
+      const item=el("li"),button=el("button","row-button");button.type="button";button.setAttribute("aria-pressed",String(row.id===state.rowId));button.dataset.rowId=row.id;
+      const top=el("span","row-top");top.append(el("span","row-number",row.id),el("span",`badge ${tone(row.status)}`,statusName(row.status)));
+      button.append(top,el("span","row-title",`${text(row.current?.intervention)} vs ${text(row.current?.comparator)}`),el("span","row-outcome",row.current?.outcome));button.addEventListener("click",()=>selectRow(row.id));item.append(button);list.append(item);
+    });
+    if(!visible.length){const empty=el("li","empty");empty.append(el("strong","",state.data.rows.length?"No matching comparisons.":"The queue is empty."),el("span","",state.data.rows.length?"Change the search or status filter.":"Add an existing row from this article to begin."));if(state.data.rows.length){const clear=el("button","btn small","Clear filters");clear.type="button";clear.addEventListener("click",()=>{$("search").value="";$("status-filter").value="";renderQueue();});empty.append(document.createElement("br"),clear);}list.append(empty);}
+    $("queue-list").replaceChildren(list);
+  }
+  function selectRow(id){state.rowId=id;state.findingId=currentRow()?.selected_finding_id??null;show("export-error",false);renderQueue();renderDetail();renderSource(false);announce(`Selected row ${id}. Current saved revision ${text(currentRow()?.revision)}.`);}
+  function renderFields(target,values){
+    const fragment=document.createDocumentFragment();
+    fieldNames.forEach(key=>{const line=el("div","field-line");line.append(el("dt","",labels[key]),el("dd",key==="direction"?"direction":"",values?.[key]));fragment.append(line);});
+    $(target).replaceChildren(fragment);
+  }
+  function depends(draft,rowId){return (Array.isArray(draft.dependent_row_ids)&&draft.dependent_row_ids.includes(rowId))||(Array.isArray(draft.depends_on_row)?draft.depends_on_row.includes(rowId):draft.depends_on_row===rowId);}
+  function renderDetail(){
+    const row=currentRow();show("detail-content",!!row);show("detail-empty",!row);if(!row)return;
+    set("detail-id",row.id);set("detail-title",`${text(row.current?.intervention)} vs ${text(row.current?.comparator)}`);set("detail-outcome",row.current?.outcome);set("detail-revision",`REV ${text(row.revision)}`);
+    $("detail-status").className=`badge ${tone(row.status)}`;set("detail-status",statusName(row.status));
+    renderFields("current-fields",row.current);renderFields("original-fields",row.original);
+    show("original-link",Object.prototype.hasOwnProperty.call(row,"original_selected_finding_id"));
+    set("original-link",`Original saved evidence link: ${row.original_selected_finding_id??"none"}`);
+    renderCandidates();renderHistory();renderDrafts();updateExport();renderTabs();
+  }
+  function renderCandidates(){
+    const fragment=document.createDocumentFragment(),findings=state.data.findings;
+    set("candidates-title","Selected evidence");
+    $("browse-candidates").textContent=$("candidate-list").closest(".candidate-section").classList.contains("alternatives-open")?"Close alternatives":`Browse all ${findings.length} extraction candidates`;
+    findings.forEach((finding,index)=>{
+      const button=el("button","candidate");button.type="button";button.setAttribute("aria-pressed",String(finding.id===state.findingId));button.dataset.findingId=finding.id;
+      const top=el("span","candidate-top");top.append(el("span","candidate-label",`Candidate ${String(index+1).padStart(2,"0")}`),el("span","badge saved","Unverified"));
+      button.append(top,el("span","candidate-line",`${text(finding.intervention)} vs ${text(finding.comparator)}`),el("span","candidate-line",`${text(finding.outcome)} · ${text(finding.direction)}`));
+      if(currentRow()?.selected_finding_id===finding.id)button.append(el("span","badge neutral","Saved row link"));
+      button.addEventListener("click",()=>{state.findingId=finding.id;renderCandidates();renderSource(true);announce("Saved candidate opened for reading. The row has not been changed.");});fragment.append(button);
+    });
+    if(!findings.length)fragment.append(el("p","tab-note","No saved extraction candidates were supplied for this article. You can still review the existing row against its source."));
+    $("candidate-list").replaceChildren(fragment);renderPath();
+  }
+  function renderPath(){
+    const finding=currentFinding();show("finding-path",!!finding);if(!finding)return;
+    const fragment=document.createDocumentFragment();
+    fragment.append(el("div","eyebrow","Saved native finding path"),el("p","tab-note","Stored graph paths are provenance records, not a clinical-validity check."));
+    const paths=Array.isArray(finding.native_paths)?finding.native_paths:[];
+    paths.forEach(path=>{
+      const details=el("details","path-item"),summary=el("summary","",`${text(path.kind)} · ${text(path.name)}`);
+      const chain=el("div","path-chain");chain.append(el("span","mono",`Finding · ${text(path.finding)}`),el("span","mono",`Comparison · ${text(path.comparison)}`),el("span","mono",`Role · ${text(path.role)}`));
+      details.append(summary,chain,el("p","path-edge",`Comparison edge: ${text(path.comparison_edge)}`),el("p","path-edge",`Role edge: ${text(path.role_edge)}`));fragment.append(details);
+    });
+    if(!paths.length)fragment.append(el("p","tab-note","No native path was supplied for this candidate. No path has been inferred in the browser."));
+    if(finding.binding_status)fragment.append(el("p","warning-note",`Saved binding status: ${statusName(finding.binding_status)}. No automatic semantic correction is implied.`));
+    if(Array.isArray(finding.warnings))finding.warnings.forEach(warning=>fragment.append(el("p","warning-note",warning)));
+    const characters=Array.from(state.data.article.text),citation=finding.citation;
+    const exact=citation&&Number.isInteger(citation.start)&&Number.isInteger(citation.end)&&citation.start>=0&&citation.end>citation.start&&citation.end<=characters.length&&characters.slice(citation.start,citation.end).join("")===citation.quote;
+    if(exact&&/\brespectively\b/i.test(citation.quote))fragment.append(el("p","warning-note","This exact source clause says “respectively”. Check the ordered arms, outcomes and directions yourself. No automatic binding fix has been applied."));
+    if(Array.isArray(finding.qualifiers)&&finding.qualifiers.length){const group=el("div","qualifiers");finding.qualifiers.forEach(item=>group.append(el("span","badge neutral",`${text(item.kind)}: ${text(item.value)}`)));fragment.append(group);}
+    if(Array.isArray(finding.missing_qualifiers)&&finding.missing_qualifiers.length){const group=el("div","qualifiers");finding.missing_qualifiers.forEach(item=>group.append(el("span","badge neutral",`${text(item.kind)} · ${statusName(item.state)}`)));fragment.append(group,el("p","section-note","An unknown or missing qualifier is not evidence of its absence."));}
+    $("finding-path").replaceChildren(fragment);
+  }
+  function renderHistory(){
+    const history=state.data.history.filter(item=>item.row_id===state.rowId);
+    set("history-count",history.length?`(${history.length})`:"");
+    const fragment=document.createDocumentFragment();
+    history.slice().sort((a,b)=>(Number(b.revision)-Number(a.revision))||(Date.parse(b.at)-Date.parse(a.at))||0).forEach(item=>{
+      const card=el("article","history-item"),heading=el("div","history-heading");heading.append(el("span","",statusName(item.action)),el("span","mono muted",`REV ${text(item.revision)}`));
+      let at=text(item.at);try{const date=new Date(item.at);if(!Number.isNaN(date.valueOf()))at=new Intl.DateTimeFormat(undefined,{dateStyle:"medium",timeStyle:"short"}).format(date);}catch{}
+      card.append(heading,el("p","history-meta",`${text(item.reviewer)} · ${at}`),el("p","history-rationale",item.rationale));
+      const details=el("details","history-details");details.append(el("summary","","View immutable event / before & after"),el("pre","",JSON.stringify(item,null,2)));card.append(details);fragment.append(card);
+    });
+    if(!history.length)fragment.append(el("p","tab-note","No saved review decisions for this row yet."));
+    $("history-list").replaceChildren(fragment);
+  }
+  function renderDrafts(){
+    const drafts=state.data.drafts.filter(item=>depends(item,state.rowId));set("draft-count",drafts.length?`(${drafts.length})`:"");
+    const fragment=document.createDocumentFragment();
+    drafts.forEach(item=>{const card=el("article","draft-item"),heading=el("div","history-heading");heading.append(el("span","",item.label),el("span",`badge ${tone(item.status)}`,statusName(item.status)));card.append(heading,el("p","draft-text",item.text));fragment.append(card);});
+    if(!drafts.length)fragment.append(el("p","tab-note","No dependent draft is linked to this row."));
+    $("draft-list").replaceChildren(fragment);
+  }
+  function renderTabs(){
+    ["history","drafts"].forEach(name=>{const selected=state.tab===name;$(name+"-tab").setAttribute("aria-selected",String(selected));$(name+"-tab").tabIndex=selected?0:-1;show(name+"-panel",selected);});
+  }
+  function renderSource(scroll){
+    if(!state.data)return;
+    const article=state.data.article,finding=currentFinding(),citation=finding?.citation,characters=Array.from(article.text);
+    $("article-text").replaceChildren();show("source-error",false);$("locate-source").disabled=true;
+    if(!citation){$("article-text").textContent=article.text;set("source-selection","Select a saved candidate to locate its quotation");set("citation-info","The article is shown in its original form. Selecting a draft candidate does not approve its interpretation.");return;}
+    const valid=Number.isInteger(citation.start)&&Number.isInteger(citation.end)&&citation.start>=0&&citation.end>citation.start&&citation.end<=characters.length&&characters.slice(citation.start,citation.end).join("")===citation.quote;
+    if(!valid){$("article-text").textContent=article.text;set("source-error","This saved citation does not exactly match the current article. No position has been guessed.");show("source-error");set("source-selection","Citation mismatch · manual source inspection required");set("citation-info","This candidate cannot be highlighted with the supplied exact offsets.");return;}
+    const mark=el("mark","",characters.slice(citation.start,citation.end).join(""));mark.id="source-highlight";
+    $("article-text").append(document.createTextNode(characters.slice(0,citation.start).join("")),mark,document.createTextNode(characters.slice(citation.end).join("")));
+    set("source-selection","Exact saved quotation · unverified interpretation");set("citation-info",`Saved citation · code points ${citation.start}–${citation.end} (end exclusive). Exact placement is not evidence that the candidate’s treatment roles or direction are correct.`);
+    $("locate-source").disabled=false;if(scroll)locateSource(true);else requestAnimationFrame(()=>locateSource(false));
+  }
+  function locateSource(mobileJump=false){
+    const mark=$("source-highlight"),paper=$("article-text");if(!mark)return;
+    const behavior=matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
+    if(mobileJump&&matchMedia("(max-width: 740px)").matches)$("source-panel").scrollIntoView({behavior,block:"start"});
+    const markBox=mark.getBoundingClientRect(),paperBox=paper.getBoundingClientRect();
+    paper.scrollTo({top:paper.scrollTop+markBox.top-paperBox.top-paper.clientHeight/2+Math.min(markBox.height,paper.clientHeight)/2,behavior});
+  }
+  function populateFindings(select,value){
+    select.replaceChildren();const none=el("option","","Choose a source candidate");none.value="";none.disabled=true;select.append(none);
+    state.data.findings.forEach((finding,index)=>{const option=el("option","",`${index+1}. ${text(finding.intervention)} vs ${text(finding.comparator)} · ${text(finding.outcome)}`);option.value=finding.id;select.append(option);});
+    if(value&&!state.data.findings.some(item=>item.id===value)){const unavailable=el("option","",`Previously linked candidate · ${value}`);unavailable.value=value;select.append(unavailable);}
+    select.value=value??"";
+  }
+  function openDecision(action){
+    const row=currentRow();if(!row)return;
+    state.decision={rowId:row.id,revision:row.revision,action,key:token(),previewSignature:null,scopeMismatches:[],conflict:false,busy:false,saving:false};
+    set("decision-title",{accept:"Accept this comparison.",correct:"Correct the reviewed row.",reject:"Reject this comparison."}[action]);
+    set("decision-row-id",row.id);set("expected-revision",`Expected revision ${row.revision}`);
+    fieldNames.forEach(key=>{$("decision-"+key).value=row.current?.[key]??"";if(key!=="direction")$("decision-"+key).readOnly=action!=="correct";});
+    $("decision-direction").disabled=action!=="correct";
+    $("decision-binding").checked=false;show("binding-check-field",action!=="reject");
+    $("decision-scope-override").checked=false;show("scope-override-field",false);
+    populateFindings($("decision-finding"),row.selected_finding_id);$("decision-reviewer").value=state.lastReviewer;$("decision-rationale").value="";
+    $("use-open-finding").disabled=!currentFinding();["decision-error","conflict-panel","latest-snapshot","impact-preview"].forEach(id=>show(id,false));
+    $("save-decision").disabled=true;$("save-decision").textContent="Save decision";$("preview-decision").disabled=false;$("preview-decision").textContent="Preview impact";
+    decisionBusy(false);
+    $("decision-dialog").showModal();
+  }
+  function decisionPayload(){
+    const draft=state.decision;
+    return {action:draft.action,expected_revision:draft.revision,fields:Object.fromEntries(fieldNames.map(key=>[key,draft.action==="correct"?$("decision-"+key).value.trim():$("decision-"+key).value])),selected_finding_id:$("decision-finding").value||null,rationale:$("decision-rationale").value.trim(),reviewer:$("decision-reviewer").value.trim(),binding_confirmed:draft.action!=="reject"&&$("decision-binding").checked,scope_override_confirmed:draft.action!=="reject"&&draft.scopeMismatches.length>0&&$("decision-scope-override").checked};
+  }
+  function decisionSignature(payload){const {scope_override_confirmed,...review}=payload;return JSON.stringify(review);}
+  function resetScopeOverride(){if(state.decision)state.decision.scopeMismatches=[];$("decision-scope-override").checked=false;show("scope-override-field",false);}
+  function validDecision(){
+    if(!$("decision-form").reportValidity())return false;
+    const payload=decisionPayload();
+    if(!payload.reviewer||!payload.rationale||fieldNames.some(key=>!payload.fields[key])||!directions.includes(payload.fields.direction)){set("decision-error","Complete all fields, reviewer, and a source-based rationale before previewing.");show("decision-error");return false;}return true;
+  }
+  function invalidateDecision(event){
+    if(!state.decision)return;
+    if(event?.target?.id==="decision-scope-override"){if(!state.decision.busy){state.decision.key=token();decisionBusy(false);}return;}
+    resetScopeOverride();state.decision.previewSignature=null;state.decision.key=token();show("impact-preview",false);$("save-decision").disabled=true;$("save-decision").textContent="Save decision";
+  }
+  function decisionBusy(busy,saving=false){
+    if(!state.decision)return;state.decision.busy=busy;state.decision.saving=saving;
+    $("decision-form").querySelectorAll("input,textarea,select").forEach(input=>{input.disabled=busy||(input.id==="decision-direction"&&state.decision.action!=="correct");});
+    $("preview-decision").disabled=busy||state.decision.conflict;$("close-decision").disabled=busy;$("refresh-revision").disabled=busy;$("use-open-finding").disabled=busy||!currentFinding();
+    $("save-decision").disabled=busy||state.decision.conflict||!state.decision.previewSignature||(state.decision.action!=="reject"&&!$("decision-binding").checked)||(state.decision.action!=="reject"&&state.decision.scopeMismatches.length>0&&!$("decision-scope-override").checked);
+  }
+  function decisionFailure(error){
+    set("decision-error",explain(error));show("decision-error");
+    if(error.status===409){state.decision.conflict=true;state.decision.previewSignature=null;show("conflict-panel");show("impact-preview",false);announce("Revision conflict. Your review draft has been retained.");}
+    if(error.status===409||error.status===422){resetScopeOverride();state.decision.previewSignature=null;show("impact-preview",false);}
+  }
+  async function previewDecision(){
+    if(!state.decision||state.decision.busy||state.decision.conflict||!validDecision())return;
+    resetScopeOverride();const payload=decisionPayload(),signature=decisionSignature(payload);show("decision-error",false);show("impact-preview",false);state.decision.previewSignature=null;decisionBusy(true);$("preview-decision").textContent="Requesting preview…";
+    try{
+      const impact=await post(`/api/rows/${encodeURIComponent(state.decision.rowId)}/preview`,payload);
+      if(!impact||!Array.isArray(impact.affected_drafts))throw new Error("The server returned an incomplete impact preview. Nothing has been saved.");
+      if(!Array.isArray(impact.scope_mismatches)||!Array.isArray(impact.validation_warnings)||impact.validation_warnings.some(warning=>typeof warning!=="string")||impact.scope_mismatches.some(item=>!item||typeof item.field!=="string"||!Object.prototype.hasOwnProperty.call(item,"reviewed_value")||!Object.prototype.hasOwnProperty.call(item,"candidate_value")))throw new Error("The server preview did not provide complete source-scope checks. No decision can be saved from this preview.");
+      const fragment=document.createDocumentFragment(),changed=Array.isArray(impact.changed_fields)?impact.changed_fields:Object.keys(impact.changed_fields||{});
+      state.decision.scopeMismatches=impact.scope_mismatches;
+      if(impact.scope_mismatches.length){
+        fragment.append(el("p","warning-note","Reviewed values differ from the selected machine draft. An exact citation does not establish the correct treatment roles. Review each difference against the source."));
+        const list=el("ul");
+        impact.scope_mismatches.forEach(item=>{const entry=el("li");entry.append(el("strong","",labels[item.field]||item.field),el("div","",`Reviewed value: ${text(item.reviewed_value)}`),el("div","",`Selected machine draft: ${text(item.candidate_value)}`));list.append(entry);});fragment.append(list);
+      }
+      impact.validation_warnings.forEach(warning=>fragment.append(el("p","warning-note",warning)));
+      show("scope-override-field",state.decision.action!=="reject"&&impact.scope_mismatches.length>0);
+      fragment.append(el("p","",changed.length?`Changed fields: ${changed.map(key=>labels[key]||key).join(", ")}.`:"No comparison fields change. This decision will still be recorded."));
+      fragment.append(el("p","",impact.affected_drafts.length?`${impact.affected_drafts.length} linked draft(s) will be marked stale:`:"No dependent drafts will be marked stale."));
+      if(impact.affected_drafts.length){const list=el("ul");impact.affected_drafts.forEach(item=>list.append(el("li","",item.label??item.id)));fragment.append(list);}
+      if(Number.isFinite(impact.unaffected_count))fragment.append(el("p","",`${impact.unaffected_count} other draft(s) unaffected.`));
+      $("impact-content").replaceChildren(fragment);state.decision.previewSignature=signature;show("impact-preview");$("impact-preview").scrollIntoView({block:"nearest"});$("impact-title").tabIndex=-1;$("impact-title").focus({preventScroll:true});announce("Server impact preview ready. Explicit save is still required.");
+    }catch(error){decisionFailure(error);}finally{decisionBusy(false);$("preview-decision").textContent="Preview impact";}
+  }
+  async function refreshRevision(){
+    if(!state.decision||state.decision.busy)return;
+    decisionBusy(true);show("decision-error",false);
+    try{
+      const data=validateData(await request("/api/bootstrap")),row=data.rows.find(item=>item.id===state.decision.rowId);
+      if(!row)throw new Error("This row is no longer available. Your draft is still shown; it cannot be saved against a missing row.");
+      adopt(data,row.id);state.decision.revision=row.revision;state.decision.conflict=false;state.decision.key=token();state.decision.previewSignature=null;resetScopeOverride();
+      set("expected-revision",`Expected revision ${row.revision}`);renderFields("latest-fields",row.current);show("latest-snapshot");$("latest-snapshot").open=true;show("conflict-panel",false);show("impact-preview",false);
+      set("decision-error","Your draft values were kept. Compare them with the latest saved projection, then request a new impact preview.");show("decision-error");
+    }catch(error){set("decision-error",explain(error));show("decision-error");}finally{decisionBusy(false);}
+  }
+  async function saveDecision(){
+    if(!state.decision||state.decision.busy||state.decision.conflict||!validDecision())return;
+    if(state.decision.action!=="reject"&&!$("decision-binding").checked){set("decision-error","Confirm that you checked the ordered arms, outcome and direction against the source before saving.");show("decision-error");$("decision-binding").focus();return;}
+    if(state.decision.action!=="reject"&&state.decision.scopeMismatches.length&&!$("decision-scope-override").checked){set("decision-error","Review the field mismatches against the source. Confirm an intentional difference, or change the reviewed fields or selected draft and preview again.");show("decision-error");$("decision-scope-override").focus();return;}
+    const payload=decisionPayload();if(state.decision.previewSignature!==decisionSignature(payload)){invalidateDecision();set("decision-error","The draft changed. Request a new server impact preview before saving.");show("decision-error");return;}
+    const rowId=state.decision.rowId,key=state.decision.key;decisionBusy(true,true);$("save-decision").textContent="Saving decision…";show("decision-error",false);
+    let result;
+    try{result=await post(`/api/rows/${encodeURIComponent(rowId)}/decisions`,{...payload,idempotency_key:key});}
+    catch(error){decisionFailure(error);decisionBusy(false);$("save-decision").textContent="Retry save safely";return;}
+    state.lastReviewer=payload.reviewer;
+    try{adopt(result?.rows?result:await request("/api/bootstrap"),rowId);notice("Decision saved. The current projection, history, and dependent draft statuses now reflect the server response.");}
+    catch(error){pageError(`The decision was saved, but updated records could not be loaded. ${explain(error)} Use Retry loading; do not submit a new decision to repeat this save.`);}
+    $("decision-dialog").close();state.decision=null;
+  }
+  function closeDecision(){if(state.decision?.busy)return;$("decision-dialog").close();state.decision=null;}
+  function openCreate(){
+    if(!state.data)return;$("create-form").reset();populateFindings($("create-finding"),null);show("create-error",false);$("create-dialog").showModal();
+  }
+  async function saveCreate(){
+    if(state.creating||!$("create-form").reportValidity())return;
+    const payload={...Object.fromEntries(fieldNames.map(key=>[key,$("create-"+key).value.trim()])),selected_finding_id:$("create-finding").value||null};
+    if(fieldNames.some(key=>!payload[key])){set("create-error","Complete all comparison fields before adding the row.");show("create-error");return;}
+    state.creating=true;$("save-create").disabled=true;$("close-create").disabled=true;$("save-create").textContent="Adding row…";show("create-error",false);
+    const previous=new Set(state.data.rows.map(row=>row.id));let result;
+    try{result=await post("/api/rows",payload);}
+    catch(error){set("create-error",`${explain(error)}${!error.status||error.status>=500?" The creation outcome may be unknown. Close this dialog and refresh the queue before trying to add the row again.":""}`);show("create-error");state.creating=false;$("save-create").disabled=false;$("close-create").disabled=false;$("save-create").textContent="Add row to queue";return;}
+    try{const data=validateData(result?.rows?result:await request("/api/bootstrap"));const added=data.rows.find(row=>!previous.has(row.id));adopt(data,added?.id);notice("Existing comparison row added. Review it against the saved article before making a decision.");}
+    catch(error){pageError(`The row was created, but the queue could not be refreshed. ${explain(error)} Retry loading instead of adding the same row again.`);}
+    state.creating=false;$("save-create").disabled=false;$("close-create").disabled=false;$("save-create").textContent="Add row to queue";$("create-dialog").close();
+  }
+  function updateExport(){
+    const row=currentRow(),allowed=row&&["accepted","corrected"].includes(String(row.status).toLowerCase());
+    $("export").disabled=!allowed||state.exporting;set("export-note",allowed?"Export the server-generated audit ZIP for this reviewed row.":"ZIP export is available only after an accepted or corrected decision.");
+  }
+  async function exportRow(){
+    const row=currentRow();if(!row||state.exporting||!["accepted","corrected"].includes(String(row.status).toLowerCase()))return;
+    state.exporting=true;updateExport();show("export-error",false);
+    try{
+      const response=await fetch(`/api/export?row_id=${encodeURIComponent(row.id)}`,{credentials:"same-origin",cache:"no-store"});
+      if(!response.ok)throw new Error(`Export failed (HTTP ${response.status}). Refresh the row or retry.`);
+      const type=response.headers.get("Content-Type")||"";if(!/zip|octet-stream/i.test(type))throw new Error("The export endpoint did not return a ZIP archive. No substitute file was generated.");
+      const blob=await response.blob();if(!blob.size)throw new Error("The server returned an empty export. Retry the export.");
+      const url=URL.createObjectURL(blob),link=document.createElement("a");link.href=url;link.download=`armature-review-${String(row.id).replace(/[^a-zA-Z0-9_-]/g,"-")}.zip`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);announce(`Audit ZIP downloaded for row ${row.id}.`);
+    }catch(error){set("export-error",explain(error));show("export-error");}finally{state.exporting=false;updateExport();}
+  }
+  function rememberImport(id){try{if(id)sessionStorage.setItem("armature-active-import",String(id));else sessionStorage.removeItem("armature-active-import");}catch{}}
+  function activeImport(){return state.importJob&&!["complete","failed"].includes(state.importJob.status);}
+  function importControls(){
+    const active=!!activeImport(),busy=state.importSubmitting;
+    $("import-fields").querySelectorAll("input,textarea,select").forEach(input=>{input.disabled=active||busy;});
+    show("import-fields",!active);$("submit-import").disabled=active||busy;
+    $("submit-import").textContent=busy?"Submitting import…":active?"Extraction running…":"Import & run local extraction";
+    $("close-import").disabled=busy;show("import-progress",!!state.importJob);
+    if(!state.importJob)return;
+    const job=state.importJob,message=typeof job.message==="string"?job.message:"Waiting for the server’s next status report.";
+    set("import-job-status",job.status?`Server status · ${statusName(job.status)}`:"Checking saved import");
+    set("import-job-id",`Import ${job.id}`);set("import-job-message",message);
+    const calls=Number.isFinite(job.source_calls)?`Source calls reported by server: ${job.source_calls}.`:"Source-call count has not been supplied.";
+    set("import-job-calls",calls);set("import-banner-text",`${job.status?`Import ${statusName(job.status)}`:"Checking import"} · ${message} ${calls}`);
+    if(state.importStatusError)set("import-banner-text",state.importStatusError);
+    show("import-banner");
+  }
+  function openImport(viewExisting=false){
+    if(!viewExisting&&state.importJob&&!activeImport()){state.importJob=null;show("import-banner",false);show("import-error",false);}
+    importControls();$("import-dialog").showModal();loadRecentImports();
+  }
+  async function loadRecentImports(){
+    $("refresh-imports").disabled=true;show("recent-imports-error",false);
+    try{
+      const response=await request("/api/imports"),jobs=Array.isArray(response)?response:response?.recentjobs??response?.jobs??response?.imports;
+      if(!Array.isArray(jobs))throw new Error("The API did not provide a readable recent-import list.");
+      const fragment=document.createDocumentFragment();
+      jobs.forEach(job=>{
+        const card=el("article","recent-job"),heading=el("div","history-heading");
+        heading.append(el("span","",job.title??job.id),el("span","badge neutral",statusName(job.status)));
+        card.append(heading,el("p","muted",job.message??"No status message supplied."),el("p","mono muted",`${text(job.id)} · finished source calls: ${Number.isFinite(job.source_calls)?job.source_calls:"not supplied"}`));
+        if(job.source_complete&&job.status!=="complete")card.append(el("p","warning-note","Source extraction is reported complete. Open can retry the saved workspace publication without re-extraction."));
+        const open=el("button","btn small","Open saved import");open.type="button";open.disabled=!(job.status==="complete"||job.source_complete===true);
+        open.addEventListener("click",async()=>{open.disabled=true;try{await openSavedImport(job.id);notice("Saved imported source opened without re-extraction. Findings remain unverified drafts.");}catch(error){set("recent-imports-error",explain(error));show("recent-imports-error");open.disabled=false;}});
+        card.append(open);fragment.append(card);
+      });
+      if(!jobs.length)fragment.append(el("p","tab-note","No imports have been reported by the server."));
+      $("recent-imports-list").replaceChildren(fragment);
+    }catch(error){set("recent-imports-error",explain(error));show("recent-imports-error");}finally{$("refresh-imports").disabled=false;}
+  }
+  async function openSavedImport(id){
+    const result=await post(`/api/imports/${encodeURIComponent(id)}/open`,{});
+    adopt(result?.rows?result:await request("/api/bootstrap"));
+    show("page-error",false);
+    if(String(state.importJob?.id)===String(id)||!activeImport()){state.importJob=null;state.importStatusError=null;rememberImport(null);show("import-banner",false);show("import-error",false);}
+    if($("import-dialog").open)$("import-dialog").close();
+  }
+  async function pollImport(){
+    if(!state.importJob||state.importPolling)return;
+    clearTimeout(state.importTimer);state.importPolling=true;show("retry-import-status",false);
+    try{
+      const job=await request(`/api/imports/${encodeURIComponent(state.importJob.id)}`);
+      if(!job||!["queued","extracting","complete","failed"].includes(job.status))throw new Error("The server returned an unrecognized import status. No completion has been assumed.");
+      state.importJob={...job,id:state.importJob.id};state.importStatusError=null;importControls();show("import-error",false);
+      if(job.status==="complete"){
+        rememberImport(null);
+        if(!$("decision-dialog").open&&!$("create-dialog").open){await openSavedImport(state.importJob.id);$("import-form").reset();set("import-char-count","0 / 60,000");notice("Local extraction completed according to the server. Imported findings are saved, unverified drafts; inspect their bindings against the new source.");}
+        else notice("The server reports your import complete. Finish or close the current review dialog, then Refresh to open the imported workspace.");
+      }else if(job.status==="failed"){
+        rememberImport(null);set("import-error",`The server reports an import failure: ${job.message||"No further detail supplied."} ${job.source_complete?"Source extraction is reported complete. Use Open saved import below to retry workspace publication without re-extraction.":"No successful source extraction is assumed. The saved example remains available."}`);show("import-error");announce("The server reports the import failed. Saved example remains available.");
+        loadRecentImports();
+      }else state.importTimer=setTimeout(pollImport,2000);
+    }catch(error){if(error.status===404){state.importJob=null;rememberImport(null);importControls();}set("import-error",`${explain(error)} Last reported status: ${state.importJob?.status??"unavailable"}. ${error.status===404?"This job is not present on the server. No completion is assumed; open a known saved import or return to the saved example.":"Retry the status check or use Recent imports to open a completed source; do not submit another import to check progress."}`);show("import-error");show("retry-import-status",error.status!==404);state.importStatusError="Import status or workspace cannot currently be read. Open the import dialog to recover without re-extraction.";set("import-banner-text",state.importStatusError);show("import-banner");loadRecentImports();}
+    finally{state.importPolling=false;}
+  }
+  async function submitImport(){
+    if(state.importSubmitting||activeImport()||!$("import-form").reportValidity())return;
+    const raw=$("import-text").value,count=Array.from(raw).length;
+    if(count>60000||!raw.trim()){set("import-error",count>60000?"Trial text exceeds 60,000 Unicode characters. Nothing was truncated or submitted.":"Provide nonempty trial text.");show("import-error");return;}
+    const payload={title:$("import-article-title").value.trim(),text:raw,rights_basis:$("import-rights-basis").value.trim(),rights_reference:$("import-rights-reference").value.trim(),rights_attested:$("import-attested").checked,row:Object.fromEntries(fieldNames.map(key=>[key,$("import-"+key).value.trim()]))};
+    if(!payload.title||!payload.rights_basis||!payload.rights_reference||!payload.rights_attested||fieldNames.some(key=>!payload.row[key])){set("import-error","Complete the title, permission information, attestation, and existing comparison row.");show("import-error");return;}
+    state.importSubmitting=true;show("import-error",false);importControls();
+    try{
+      const job=await post("/api/imports",payload);
+      if(!job?.id)throw new Error("The server did not provide an import ID. Submission outcome is unknown; refresh the workspace rather than resubmitting.");
+      state.importJob={...job,id:String(job.id)};state.importStatusError=null;rememberImport(job.id);state.importSubmitting=false;importControls();loadRecentImports();await pollImport();
+    }catch(error){set("import-error",`${explain(error)}${!error.status||error.status>=500?" Submission may have started without a readable response. Check the workspace before resubmitting.":""}`);show("import-error");}
+    finally{state.importSubmitting=false;importControls();}
+  }
+  async function openExample(){
+    $("load-example").disabled=true;show("page-error",false);
+    try{const result=await post("/api/workspaces/example",{});adopt(result?.rows?result:await request("/api/bootstrap"));notice(`Saved example opened without deleting review history.${activeImport()?" Your import is still running; this does not cancel it.":""}`);}
+    catch(error){pageError(explain(error));}finally{$("load-example").disabled=false;}
+  }
+  $("reload").addEventListener("click",load);$("retry-bootstrap").addEventListener("click",load);
+  $("search").addEventListener("input",renderQueue);$("status-filter").addEventListener("change",renderQueue);
+  document.querySelectorAll("[data-action]").forEach(button=>button.addEventListener("click",()=>openDecision(button.dataset.action)));
+  ["history","drafts"].forEach(name=>{$(name+"-tab").addEventListener("click",()=>{state.tab=name;renderTabs();});$(name+"-tab").addEventListener("keydown",event=>{if(["ArrowLeft","ArrowRight","Home","End"].includes(event.key)){event.preventDefault();state.tab=event.key==="Home"?"history":event.key==="End"?"drafts":name==="history"?"drafts":"history";renderTabs();$(state.tab+"-tab").focus();}});});
+  $("locate-source").addEventListener("click",()=>locateSource(true));
+  $("preview-decision").addEventListener("click",previewDecision);$("save-decision").addEventListener("click",saveDecision);$("close-decision").addEventListener("click",closeDecision);$("refresh-revision").addEventListener("click",refreshRevision);
+  $("decision-form").addEventListener("input",invalidateDecision);$("decision-form").addEventListener("change",invalidateDecision);
+  $("decision-form").addEventListener("submit",event=>event.preventDefault());
+  $("decision-form").addEventListener("keydown",event=>{if(event.key==="Enter"&&event.target instanceof HTMLInputElement){event.preventDefault();previewDecision();}});
+  $("decision-dialog").addEventListener("cancel",event=>{if(state.decision?.busy)event.preventDefault();else state.decision=null;});
+  $("use-open-finding").addEventListener("click",()=>{if(currentFinding()){$("decision-finding").value=state.findingId;invalidateDecision();}});
+  $("open-create").addEventListener("click",openCreate);$("save-create").addEventListener("click",saveCreate);
+  $("close-create").addEventListener("click",()=>{if(!state.creating)$("create-dialog").close();});
+  $("create-dialog").addEventListener("cancel",event=>{if(state.creating)event.preventDefault();});
+  $("create-form").addEventListener("submit",event=>event.preventDefault());
+  $("create-form").addEventListener("keydown",event=>{if(event.key==="Enter"&&event.target instanceof HTMLInputElement){event.preventDefault();saveCreate();}});
+  $("export").addEventListener("click",exportRow);
+  $("open-import").addEventListener("click",()=>openImport(false));$("view-import").addEventListener("click",()=>openImport(true));
+  $("close-import").addEventListener("click",()=>{if(!state.importSubmitting)$("import-dialog").close();});
+  $("import-dialog").addEventListener("cancel",event=>{if(state.importSubmitting)event.preventDefault();});
+  $("import-form").addEventListener("submit",event=>event.preventDefault());
+  $("import-form").addEventListener("keydown",event=>{if(event.key==="Enter"&&event.target instanceof HTMLInputElement){event.preventDefault();submitImport();}});
+  $("import-text").addEventListener("input",()=>{const count=Array.from($("import-text").value).length;set("import-char-count",`${count.toLocaleString()} / 60,000`);});
+  $("submit-import").addEventListener("click",submitImport);$("retry-import-status").addEventListener("click",pollImport);$("load-example").addEventListener("click",openExample);
+  $("refresh-imports").addEventListener("click",loadRecentImports);
+  (async()=>{await load();let id=null;try{id=sessionStorage.getItem("armature-active-import");}catch{}if(id){state.importJob={id,status:null};importControls();pollImport();}})();
+})();
+</script>
+</body>
+</html>
