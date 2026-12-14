@@ -9,29 +9,37 @@ do not depend on it. No new paid retry is authorized by this source import.
 
 The 2026-12-14 authenticated catalog request succeeded (72 models). The single
 small semantic retry to `Qwen/Qwen3-235B-A22B-Instruct-2507-FP8` returned HTTP 400
-in 2.72 seconds. No allowlisted error code or parameter was supplied. The route
-is **not verified healthy**, and no further call or blind correction was made.
+in 2.72 seconds. No allowlisted error code or parameter was retained. That model
+was absent from the catalog checked later on 2026-12-14.
+
+A separate Qwen3.5-35B plaintext control returned the expected response. A
+train-only source-grounded extraction request then timed out after 90 seconds,
+without usable output or usage. This does not establish a working extraction
+route. See [the finalization ledger](proofs/gmi-budget-finalization.json).
 
 ## Authoritative state to copy before any later call
 
 Copy `runtime/reviewer-gmi-budget.json` together with this adapter and its config.
-Do not initialize a replacement ledger. The guarded state is **$16.180951600**:
+Do not initialize a replacement ledger. The latest observed guarded state is
+**$16.705561100**:
 
 - $0.06395 earlier known catalog estimate, not a verified invoice.
 - $15.75 earlier unknown hold, unchanged.
-- $0.367001600 new unknown hold from this HTTP 400.
+- $0.367001600 unknown hold from the earlier HTTP 400.
+- $0.000321500 nominal estimate for the later plaintext control.
+- $0.524288000 unknown hold from the later extraction timeout.
 - Historical unguarded failed calls remain separately unquantified.
 
-The guarded phase ceiling remains $25. Filesystem locks coordinate only callers
-using the same machine-local ledger and lock path. Once the parent copies this
-ledger, the parent is the sole GMI operator; this child makes no further calls.
+The guarded phase ceiling remains $25, and its three-attempt ceiling is
+exhausted. Filesystem locks coordinate only callers using the same machine-local
+ledger and lock path. None of these figures is a verified invoice.
 
-The source archive includes its byte-identical safe snapshot at
-`reviewer/proofs/gmi-budget-ledger.json`, SHA-256
+The earlier historical snapshot is `reviewer/proofs/gmi-budget-ledger.json`, SHA-256
 `b262fa3b5585c19c34da26bd4db703d4b234b12f11c53025597ca189dedc3f1d`.
-On a new machine, restore it to `runtime/reviewer-gmi-budget.json` only if no
-ledger already exists. Never overwrite a newer ledger, discard an unknown hold,
-or run the frozen hosted benchmark adapter to evade this state. Restoration is
+The newer snapshot, `reviewer/proofs/gmi-budget-finalization.json`, has SHA-256
+`fddb087d515c348139b258a17146a0059c4cf5d08ad6b223af321887fdd8e78a`.
+Never restore the older snapshot over a newer ledger, discard an unknown hold,
+or run the frozen hosted benchmark adapter to evade this state. A snapshot is
 not permission to make another paid call.
 
 ## Implementation
