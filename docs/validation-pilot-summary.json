@@ -1,0 +1,121 @@
+{
+  "scope": "Exploratory frozen 12-case validation pilot across 11 articles; not the official test, a leaderboard result, clinical validation or a superiority proof.",
+  "denominator": 12,
+  "frozen_configuration_sha256": "fbec10324a7512645876764afe9970988b505cb7d406f824611d84dc4b4a0c8e",
+  "freeze_sha256": "aa3dbff952393f807bd4fa622eb62d8101f328bb696b20304d33de4e261d6f4f",
+  "summary_sha256": "d947830cd0cdf60b623d341c11b68f1cc6f42540d80cbb5fb2b856257d15a13d",
+  "arms": {
+    "dense": {
+      "classification_accuracy": 0.9166666666666666,
+      "grounded_classification_accuracy": 0.9166666666666666,
+      "classification_macro_f1": 0.8888888888888888,
+      "statuses": {
+        "ok": 11,
+        "abstention": 1,
+        "failure": 0,
+        "missing": 0
+      },
+      "citation_validity_rate": 1.0,
+      "token_rationale_micro_f1": 0.34348819497334354,
+      "historical_total_seconds_p50": 417.6556918614988,
+      "historical_total_seconds_p95": 633.8042279889996
+    },
+    "hybrid": {
+      "classification_accuracy": 1.0,
+      "grounded_classification_accuracy": 1.0,
+      "classification_macro_f1": 1.0,
+      "statuses": {
+        "ok": 12,
+        "abstention": 0,
+        "failure": 0,
+        "missing": 0
+      },
+      "citation_validity_rate": 1.0,
+      "token_rationale_micro_f1": 0.37614678899082576,
+      "historical_total_seconds_p50": 978.6240735764995,
+      "historical_total_seconds_p95": 1839.453791716
+    },
+    "full": {
+      "classification_accuracy": 0.9166666666666666,
+      "grounded_classification_accuracy": 0.9166666666666666,
+      "classification_macro_f1": 0.8888888888888888,
+      "statuses": {
+        "ok": 11,
+        "abstention": 1,
+        "failure": 0,
+        "missing": 0
+      },
+      "citation_validity_rate": 1.0,
+      "token_rationale_micro_f1": 0.4479166666666667,
+      "historical_total_seconds_p50": 605.2240352304989,
+      "historical_total_seconds_p95": 1382.5897717979997
+    },
+    "flat": {
+      "classification_accuracy": 0.6666666666666666,
+      "grounded_classification_accuracy": 0.6666666666666666,
+      "classification_macro_f1": 0.6888888888888888,
+      "statuses": {
+        "ok": 8,
+        "abstention": 1,
+        "failure": 3,
+        "missing": 0
+      },
+      "citation_validity_rate": 1.0,
+      "token_rationale_micro_f1": 0.39596602972399153,
+      "historical_total_seconds_p50": 1964.814230088501,
+      "historical_total_seconds_p95": 4317.869948501997
+    },
+    "flat_roles": {
+      "classification_accuracy": 0.75,
+      "grounded_classification_accuracy": 0.75,
+      "classification_macro_f1": 0.810966810966811,
+      "statuses": {
+        "ok": 9,
+        "abstention": 3,
+        "failure": 0,
+        "missing": 0
+      },
+      "citation_validity_rate": 1.0,
+      "token_rationale_micro_f1": 0.37656529516994636,
+      "historical_total_seconds_p50": 1895.8787430550012,
+      "historical_total_seconds_p95": 4729.313798000992
+    },
+    "graph": {
+      "classification_accuracy": 0.75,
+      "grounded_classification_accuracy": 0.75,
+      "classification_macro_f1": 0.810966810966811,
+      "statuses": {
+        "ok": 9,
+        "abstention": 3,
+        "failure": 0,
+        "missing": 0
+      },
+      "citation_validity_rate": 1.0,
+      "token_rationale_micro_f1": 0.37656529516994636,
+      "historical_total_seconds_p50": 1911.4623805274987,
+      "historical_total_seconds_p95": 4738.468917291
+    }
+  },
+  "actual_run_usage": {
+    "requests": 3419,
+    "tokens": {
+      "completion_tokens": 78616,
+      "prompt_tokens": 1253097,
+      "total_tokens": 1331713
+    },
+    "cost_usd": null,
+    "usage_complete": true,
+    "external_api_cost_usd": 0.0,
+    "model_request_wall_seconds": 60019.48333209896,
+    "machine_compute_cost_usd": null,
+    "uncached_catalog_estimate_usd": 0.0
+  },
+  "scoring": "Frozen-prediction replay; timing and costs historical, not remeasured. Evidence uses official-convention equivalent implementation, not official scorer execution.",
+  "timing_note": "Per-arm totals charge common cold preprocessing independently; startup, dataset verification, global case construction and scorer work excluded. Concurrent finalization worker schedule differs from the frozen sequential schedule.",
+  "limitations": [
+    "Graph and role-aware flat controls have identical selection semantics; no topology advantage is established.",
+    "Abstentions and failures remain in the full 12-case denominator.",
+    "Prior failed finalization attempts and interrupted original shard 08 are preserved and excluded, not represented as successful runs.",
+    "No official test run, clinical validation or general performance claim."
+  ]
+}

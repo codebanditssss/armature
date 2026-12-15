@@ -35,7 +35,7 @@ The included trial uses saved Qwen3-14B findings. Reviewing it needs no API key 
 
 - **Fresh local extraction:** import permitted trial text alongside an existing evidence row using pinned local Qwen models. CPU inference can take minutes per chunk. See [model setup and import limits](docs/development.md#fresh-local-extraction).
 - **Development:** see [test commands and source layout](docs/development.md#development-and-tests).
-- **Evaluation:** the [evaluation protocol](docs/evaluation.md) describes the separate experimental harness, not a demonstrated performance advantage.
+- **Evaluation:** see the [12-case pilot results](docs/validation-pilot.md) and [evaluation protocol](docs/evaluation.md). The graph did not outperform the dense or hybrid baselines in this pilot.
 
 ## Scope and attribution
 
